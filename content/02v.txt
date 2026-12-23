@@ -1,0 +1,440 @@
+@2v1
+T EKUB, EKUK
+G 24, 36, 60 uchun EKUK EKUBdan necha marta katta ekanini topamiz.
+H Uchala sonni tub ko'paytuvchilarga ajrating.
+M Ko'rsatkichlarning eng kattasi (EKUK) va eng kichigi (EKUB).
+- $24=2^3\cdot3$, $36=2^2\cdot3^2$, $60=2^2\cdot3\cdot5$ :: Tub ko'paytuvchilar. :: Bir xil "tilda" yozilgach solishtirish oson.
+- EKUB $=2^2\cdot3=12$, EKUK $=2^3\cdot3^2\cdot5=360$ :: Umumiylarning kichik darajasi, hammasining katta darajasi. :: 5 faqat 60 da bor, shuning uchun u EKUBga kirmaydi.
+- $360:12=30$ :: "Necha baravar" — bo'lish. :: Farqini emas, nisbatini topamiz.
+R C
+C r=Rational(ilcm(24,36,60),igcd(24,36,60))
+V 360 soni 24, 36, 60 ga bo'linadi: 15, 10, 6 — ularning EKUBi 1.
+E Uch son uchun ham EKUB·EKUK=ko'paytma deb o'ylash. Bu faqat ikki son uchun to'g'ri.
+B $\frac{2^3\cdot3^2\cdot5}{2^2\cdot3}=30$
+@2v2
+T EKUB, kvadratlarga bo'lish
+G $84\times108$ sm karton teng kvadratlarga bo'linadi, ularning eng kam soni kerak.
+H Kvadrat qancha katta bo'lsa, soni shuncha kam.
+M Tomon = EKUB.
+- EKUB$(84, 108)=12$ :: $84=12\cdot7$, $108=12\cdot9$; 7 va 9 o'zaro tub. :: Tomon ikkala o'lchamga butun son marta joylashishi kerak.
+- $7\cdot9=63$ :: Qatorlar × ustunlar. :: $84:12=7$ qator, $108:12=9$ ustun.
+R D
+C g=gcd(84,108); r=(84//g)*(108//g)
+V $63\cdot144=9072=84\cdot108$.
+E Kvadratlarni perimetr bo'yicha $2(7+9)=32$ deb sanash.
+B EKUB $=12$; $7\cdot9=63$
+@2v3
+T EKUB, kub, hajm
+G Ombor $15\times25\times35$ m. Eng katta teng kublar bilan to'ldiriladi.
+H Kub qirrasi uchala o'lchamni bo'lishi kerak.
+M Qirra = EKUB, son = uch yo'nalishdagi sonlar ko'paytmasi.
+- EKUB$(15, 25, 35)=5$ :: Eng katta qirra 5 m. :: 3, 5, 7 ning umumiy bo'luvchisi yo'q.
+- $15:5=3$, $25:5=5$, $35:5=7$ :: Har yo'nalishdagi qutilar soni. :: Eniga 3, bo'yiga 5, balandligiga 7.
+- $3\cdot5\cdot7=105$ :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Bir qavatda $3\cdot5$, shunday 7 qavat (yoki aksincha).
+R D
+C g=igcd(15,25,35); r=15*25*35//g**3
+V Hajm: $15\cdot25\cdot35=13125$, $13125:125=105$.
+E $3+5+7=15$ deb qo'shish.
+B $d=5$; $3\cdot5\cdot7=105$
+@2v4
+T EKUK, qoldiq
+G Gullarni 3, 4, 5 tadan bog'lasak har safar 2 ta ortadi. Soni 200 dan katta va eng kichik.
+H Ortiqcha 2 ta gulni olib qo'ying.
+M Qoldiqni ayirib, EKUKga karrali son izlash.
+- $N-2$ soni 3, 4, 5 ga bo'linadi :: 2 ta gulni olsak, hech narsa ortmaydi. :: Qoldiq bir xil bo'lgani uchun shu usul ishlaydi.
+- EKUK$(3, 4, 5)=60$, $N=60k+2$ :: O'zaro tub sonlar ko'paytmasi. :: 62, 122, 182, 242, ...
+- $N>200\Rightarrow N=242$ :: 182 kichik, keyingisi 242. :: $60\cdot4+2$.
+R C
+C r=next(q for q in range(201,999) if q%3==q%4==q%5==2)
+V $242=3\cdot80+2=4\cdot60+2=5\cdot48+2$.
+E 240 ni topib 2 ni qo'shmaslik.
+B $N=60k+2>200$; $N=242$
+@2v5
+T ketma-ket sonlar, o'zaro tub sonlar
+G Sonlar $n$ va $n+1$. EKUB+EKUK=111. Yig'indisi kerak.
+H Ketma-ket sonlarning EKUBi doim nimaga teng?
+M EKUB=1, EKUK=$n(n+1)$.
+- EKUB$(n,n+1)=1$ :: Umumiy bo'luvchi ayirmani, ya'ni 1 ni bo'ladi. :: 1 ning bitta natural bo'luvchisi bor.
+- $n(n+1)=111-1=110$ :: O'zaro tub sonlarda EKUK ko'paytmaga teng. :: Yig'indidan EKUB, ya'ni 1 ayirildi va ko'paytma qoldi.
+- $110=10\cdot11$, $10+11=21$ :: $n=10$. :: $10^2<110<11^2$, demak sonlar 10 va 11.
+R D
+C S=[2*q+1 for q in range(1,200) if gcd(q,q+1)+lcm(q,q+1)==111]; r=S[0]
+V EKUB$(10, 11)=1$, EKUK $=110$, $1+110=111$.
+E 111 ni ikkiga bo'lib 55 va 56 ni olish.
+B $1+n(n+1)=111$; $n=10$; $10+11=21$
+@2v6
+S $x$ va $y$ butun sonlari uchun EKUB$(x,y)=5$ va EKUK$(x,y)=60$ bo'lsa, nechta turli $(x,y)$ juftligi mavjud?
+O 7::6::5::4
+T EKUB, EKUK, juftliklar soni
+G Tartiblangan $(x;y)$ juftliklarni sanaymiz (natural sonlar).
+H $x=5p$, $y=5q$.
+M O'zaro tub ajratishlarni sanash.
+- $5pq=60\Rightarrow pq=12$ :: $p,q$ o'zaro tub. :: EKUK $=5pq$.
+- $12=1\cdot12=3\cdot4$ :: $2\cdot6$ yaramaydi. :: 2 va 6 ning EKUBi 2, unda $x,y$ EKUBi 10 bo'lardi.
+- $2\cdot2=4$ ta juftlik :: Har birini ikki tartibda yozamiz: $(5;60),(60;5),(15;20),(20;15)$. :: $(x;y)$ juftligida o'rin muhim.
+R D
+C r=sum(1 for p in range(1,61) for q in range(1,61) if gcd(p,q)==5 and lcm(p,q)==60)
+V EKUB$(15, 20)=5$, EKUK$(15, 20)=60$.
+E 12 ning 6 ta bo'luvchisini sanab, o'zaro tublikni tekshirmaslik (B variant).
+B $pq=12$: (1;12), (3;4) va o'rin almashgani — 4 ta
+@2v7
+S Yig'indisi 96 ga teng bo'lgan $x$ va $y$ butun sonlari uchun ($x>y$), EKUB$(x,y)=12$ bo'lsa, $x$ nechta turli qiymat qabul qilishi mumkin?
+O 2::3::4::5
+T EKUB, o'zaro tub sonlar
+G $x+y=96$, EKUB 12, $x>y$ (natural sonlar deb olamiz).
+H $x=12p$, $y=12q$; $p+q$ nechaga teng?
+M Yig'indini EKUBga bo'lish.
+- $12(p+q)=96\Rightarrow p+q=8$ :: $p$ va $q$ o'zaro tub, $p>q$. :: Ikkala sondan 12 ni ajratdik.
+- $(7;1)$, $(6;2)$, $(5;3)$ :: $(6;2)$ yaramaydi, EKUBi 2. $(4;4)$ da $x>y$ emas. :: O'zaro tublik buzilsa EKUB 12 dan katta bo'ladi.
+- $x=84$ yoki $x=60$ :: 2 ta qiymat. :: $12\cdot7$ va $12\cdot5$.
+R A
+N Shartda "butun sonlar" deyilgan. Manfiy sonlar ham olinsa javob cheksiz ko'p bo'lardi; variantlar natural sonlar nazarda tutilganini ko'rsatadi.
+C r=sum(1 for q in range(1,48) if gcd(q,96-q)==12)
+V EKUB$(84, 12)=12$, EKUB$(60, 36)=12$. EKUB$(72, 24)=24$ — yaramaydi.
+E $(6;2)$ ni ham sanab 3 deyish.
+B $p+q=8$: (7;1), (5;3) — 2 ta
+@2v8
+S $a,b,c$ o'zaro turli tub sonlar bo'lsin. $X=a^3\cdot b^2$ va $Y=a\cdot b^3\cdot c^2$ bo'lsa, $$\frac{\text{EKUK}(X,Y)}{\text{EKUB}(X,Y)}$$ nimaga teng?
+O $a^3\cdot b\cdot c^2$::$a^2\cdot b\cdot c^2$::$a^3\cdot b^2\cdot c^2$::$a^3\cdot b\cdot c$
+T harfiy EKUB va EKUK
+G Harflar — turli tub sonlar, ularni 2, 3, 5 kabi ko'ring.
+H Har harf uchun ikki ko'rsatkich farqini oling.
+M Nisbatda ko'rsatkich = katta − kichik.
+- EKUK $=a^3b^3c^2$ :: Katta darajalar. :: Ikkala songa bo'linadigan eng kichik son.
+- EKUB $=ab^2$ :: Kichik darajalar; $c$ faqat $Y$ da bor. :: $X$ da $c^0$.
+- $\frac{a^3b^3c^2}{ab^2}=a^2bc^2$ :: Ko'rsatkichlarni ayiramiz. :: $3-1=2$, $3-2=1$, $2-0=2$.
+R B
+C r=a**3*b**3*c**2/(a*b**2); assert Rational(lcm(8*9,2*27*25),gcd(8*9,2*27*25))==r.subs({a:2,b:3,c:5})
+V $a=2,b=3,c=5$: $X=72$, $Y=1350$; EKUK 5400, EKUB 18, nisbat $300=4\cdot3\cdot25$.
+E $c$ ni EKUBga ham kiritib, nisbatda $c$ ni yo'qotish.
+B $a^{3-1}b^{3-2}c^{2-0}=a^2bc^2$
+@2v9
+S 8, 12 va $x$ butun sonlari uchun EKUB$(8,12,x)=4$ va EKUK$(8,12,x)=120$ bo'lsa, $x$ ning eng kichik qiymati nechaga teng?
+O 20::24::40::48
+T uchta son, EKUB, EKUK
+G 8 va 12 berilgan, $x$ ga majburiy ko'paytuvchilarni topamiz.
+H 120 dagi qaysi ko'paytuvchi 8 va 12 da yo'q?
+M Tub ko'paytuvchilarni solishtirish.
+- $120=2^3\cdot3\cdot5$ :: $2^3$ ni 8, 3 ni 12 beradi, 5 ni faqat $x$ berishi mumkin. :: Demak $x$ 5 ga bo'linadi.
+- $x$ 4 ga bo'linadi :: EKUB 4 har uch sonni bo'ladi. :: Aks holda EKUB 4 bo'lolmaydi.
+- $x=4\cdot5=20$ :: Eng kichigi. :: 4 va 5 o'zaro tub, eng kam karrali 20.
+R A
+C r=min(q for q in divisors(120) if ilcm(8,12,q)==120 and igcd(8,12,q)==4)
+V EKUB$(8, 12, 20)=4$, EKUK$(8, 12, 20)=120$.
+E $x=5$ ni olib, EKUB shartini tekshirmaslik.
+B $5\mid x$, $4\mid x$; $x_{\min}=20$
+@2v10
+T EKUK, kvadrat tuzish
+G $18\times24$ sm to'g'ri to'rtburchaklardan eng kichik kvadrat yasaladi.
+H Endi kvadrat tomoni 18 ga ham, 24 ga ham karrali bo'lishi kerak.
+M Tomon = EKUK.
+- EKUK$(18, 24)=72$ :: $18=2\cdot3^2$, $24=2^3\cdot3$. :: Kichik shakllardan katta yig'ilyapti — karrali kerak, bo'luvchi emas.
+- $72:18=4$, $72:24=3$ :: Bir yo'nalishda 4 ta, ikkinchisida 3 ta. :: To'rtburchaklar bir tomonga qarab teriladi.
+- $4\cdot3=12$ :: Qismlarni qo'shib, umumiy qiymatni topdik. :: 4 qatorning har birida 3 tadan to'rtburchak turibdi.
+R A
+C l=lcm(18,24); r=(l//18)*(l//24)
+V Yuza: $72^2=5184$, $18\cdot24=432$, $5184:432=12$.
+E EKUB=6 ni topib, kvadratlarga bo'lish masalasi bilan adashtirish.
+B EKUK $=72$; $4\cdot3=12$
+@2v11
+S 90 kg uzum, 135 kg shakar va 180 kg guruch ortib qolmaydigan hamda bir-biriga aralashtirilmaydigan tarzda teng sig'imli qutilarga joylashtiriladi. Quyidagi fikrlardan qaysilari to'g'ri? I) Ishlatilishi mumkin bo'lgan eng katta quti sig'imi 45 kg bo'ladi. II) Bu ishni eng kamida 9 ta quti bilan bajarish mumkin. III) Har bir quti 10 kg sig'imli bo'lishi mumkin.
+O I::I, II::II::II, III
+T EKUB, mulohazalar
+G Uch mahsulot alohida, qoldiqsiz, teng qutilarga joylanadi. Uch fikrni tekshiramiz.
+H Quti sig'imi 90, 135 va 180 ning umumiy bo'luvchisi bo'lishi kerak.
+M EKUB va umumiy bo'luvchilar.
+- EKUB$(90, 135, 180)=45$ :: $90=45\cdot2$, $135=45\cdot3$, $180=45\cdot4$. I to'g'ri. :: 2, 3, 4 ning umumiy bo'luvchisi yo'q.
+- $2+3+4=9$ :: Sig'im eng katta bo'lganda quti eng kam. II to'g'ri. :: Sig'im va qutilar soni teskari bog'langan.
+- $135:10=13,5$ :: Butun emas, 5 kg shakar ortib qoladi. III noto'g'ri. :: 10 soni 90 va 180 ni bo'ladi, lekin uchala shart kerak.
+R B
+C g=igcd(90,135,180); T=(g==45,(90+135+180)//g==9,all(v%10==0 for v in(90,135,180))); pick='B' if T==(True,True,False) else ''
+V $9\cdot45=405=90+135+180$.
+E 10 ni faqat uzum va guruch bilan tekshirib, shakarni unutish.
+B EKUB $=45$; $2+3+4=9$; $135$ soni 10 ga bo'linmaydi
+@2v12
+S $k$ va $f$ natural sonlari uchun EKUB$(k,f)=6$ va $\frac kf=\frac35$ bo'lsa, ularning EKUKi nechaga teng?
+O 60::75::84::90
+T EKUB, EKUK, nisbat
+G Ikki natural sonning nisbati qisqargan $\frac35$, EKUBi 6. EKUKini topamiz.
+H 3 va 5 o'zaro tub. Nisbat saqlanishi uchun ikkalasini bir xil songa ko'paytiramiz.
+M Nisbatdan sonlarga o'tish: $k=3t$, $f=5t$.
+- $k=3t$, $f=5t$ :: Kasr qisqartirilgan, $k$ va $f$ natural bo'lgani uchun $t$ musbat butun son. :: $\frac{3t}{5t}=\frac35$ — bir xil songa ko'paytirilganda nisbat o'zgarmaydi.
+- EKUB$(3t,5t)=t\Rightarrow t=6$ :: Umumiy ko'paytuvchi aynan $t$. Shuning uchun 6 ga ko'paytiramiz. :: 3 va 5 ning 1 dan katta umumiy bo'luvchisi yo'q. $t$ dan tashqari umumiy narsa topilmaydi.
+- $k=18$, $f=30$ :: $3\cdot6$ va $5\cdot6$. :: Tekshirib ko'ring: $\frac{18}{30}=\frac35$.
+- EKUK $=\frac{18\cdot30}6=90$ :: Ikki natural sonning EKUB va EKUK ko'paytmasi shu sonlar ko'paytmasiga teng. :: Umumiy 6 ikkala sonda bor, ko'paytmada u ikki marta sanaladi; bir marta olib tashlaymiz.
+R D
+C S={lcm(3*q,5*q) for q in range(1,99) if gcd(3*q,5*q)==6}; assert len(S)==1; r=S.pop()
+V 18 ning karralilari: 18, 36, 54, 72, 90. Birinchi bo'lib 90 soni 30 ga ham bo'linadi.
+E 3 va 5 ni sonlarning o'zi deb olish. Bunda EKUB 1 chiqadi va shart buziladi.
+B $(k,f)=(3t,5t)\to t=6\to(18, 30)\to$ EKUK $=90$
+A Tezkor: EKUK $=3\cdot5\cdot t=15\cdot6=90$.
+@2v14
+S Quyidagi kasrlarning EKUBi nechaga teng? $$\text{EKUB}\left(\frac{12}5,\frac{18}{25}\right)$$
+O $\frac6{25}$::$\frac{36}{25}$::$\frac{12}5$::$\frac{18}5$
+T kasrlar EKUBi
+G Ikki qisqarmas kasrning eng katta umumiy bo'luvchisi.
+H Umumiy maxraj 25 ga keltiring.
+M Suratlar EKUBi : maxrajlar EKUKi.
+- $\frac{12}5=\frac{60}{25}$ :: Bir xil bo'laklarda yozdik. :: Endi 60 ta va 18 ta "yigirma beshdan bir" bor.
+- EKUB$(60, 18)=6$ :: Bo'laklarning EKUBi. :: $60=6\cdot10$, $18=6\cdot3$.
+- $\frac6{25}$ :: Bu savolda so'ralgan kattalikning o'zi. :: Formula bilan ham: $\frac{\text{EKUB}(12, 18)}{\text{EKUK}(5, 25)}$.
+R A
+C r=Rational(igcd(12,18),ilcm(5,25)); assert Rational(12,5)/r==10 and Rational(18,25)/r==3
+V $\frac{12}5:\frac6{25}=10$, $\frac{18}{25}:\frac6{25}=3$ — butun va o'zaro tub sonlar.
+E EKUKni topib $\frac{36}5$ ga yaqin variantni tanlash.
+B $\frac{60}{25}$ va $\frac{18}{25}$; EKUB $=\frac6{25}$
+@2v15
+S $a$ va $b$ o'zaro tub sonlar. EKUK$(a,b)=126$ va $\frac{18}a+b=16$ bo'lsa, $a+b$ yig'indining qiymatini toping.
+O 21::22::23::24
+T o'zaro tub sonlar, tenglama
+G $ab=126$ va $\frac{18}a+b=16$.
+H Tenglamani $a$ ga ko'paytiring.
+M $ab$ ni son bilan almashtirish.
+- $18+ab=16a$ :: Har hadni $a$ ga ko'paytirdik. :: Kasr yo'qoldi, $ab$ paydo bo'ldi.
+- $18+126=16a\Rightarrow a=9$ :: $144:16=9$. :: O'zaro tub sonlarda $ab=$ EKUK.
+- $b=126:9=14$, $a+b=23$ :: 9 va 14 o'zaro tub. :: $ab=126$ dan $b$ ni bo'lish bilan topamiz, so'ralgani esa yig'indi.
+R C
+C S=[p+126//p for p in divisors(126) if gcd(p,126//p)==1 and F(18,p)+126//p==16]; assert len(S)==1; r=S[0]
+V $\frac{18}9+14=16$.
+E $b$ ni $a$ ga ko'paytirmay $18+b=16a$ deb yozish.
+B $18+126=16a$; $a=9$, $b=14$; $23$
+@2v16
+S $a,b,c$ natural sonlar bo'lib, $M=5a-3=7b-1=8c-16$ bo'lsa, ushbu tenglikni qanoatlantiradigan uch xonali eng katta $M$ sonining raqamlari yig'indisi nechaga teng?
+O 13::14::15::16
+T qoldiqlar, EKUK
+G $M+3$ soni 5 ga, $M+1$ soni 7 ga, $M+16$ (demak $M$) soni 8 ga bo'linadi.
+H Avval 5 va 7 shartini birlashtiring.
+M Ketma-ket izlash, davr EKUK$(5, 7, 8)=280$.
+- $M$: 5 ga bo'lganda 2, 7 ga bo'lganda 6, 8 ga bo'lganda 0 qoldiq :: Shartni qoldiq tilida yozdik. :: $8c-16=8(c-2)$ — 8 ga karrali.
+- 5 va 7: $M=35t+27$ :: $27=5\cdot5+2=7\cdot3+6$. :: $7b-1$: 6, 13, 20, 27 — 27 da qoldiq 2.
+- $35t+27$ 8 ga bo'linadi: $3t+3$ 8 ga bo'linadi, $t=7$, $M=272$ :: $35=32+3$, $27=24+3$. :: $3(t+1)$ da 3 va 8 o'zaro tub, demak $t+1=8$.
+- $272+280\cdot2=832$ :: Eng katta uch xonali. :: Yana 280 qo'shsak 1112 — to'rt xonali.
+- $8+3+2=13$ :: Raqamlar yig'indisi. :: Savol $M$ ni emas, raqamlar yig'indisini so'raydi.
+R A
+C q=max(v for v in range(100,1000) if (v+3)%5==0 and (v+1)%7==0 and (v+16)%8==0); r=sum(map(int,str(q)))
+V $832=5\cdot167-3=7\cdot119-1=8\cdot106-16$.
+E $M+3$, $M+1$, $M+16$ ni bitta umumiy qo'shimcha deb o'ylash.
+B $M=280k+272$; $832$; $8+3+2=13$
+@2v17
+S Yig'indisi 10 ga teng bo'lgan noldan farqli $a,b$ va $c$ musbat sonlari uchun: EKUK$(a,b)$ – tub son, EKUK$(b,c)$ – toq son ekanligi ma'lum. Shunga ko'ra, $\overline{abc}$ uch xonali natural sonining raqamlari ko'paytmasi nechaga teng?
+O 14::16::18::20
+T toq-juftlik, tub son, EKUK
+G $a,b,c$ — raqamlar, yig'indisi 10.
+H EKUK toq bo'lsa, sonlarning o'zi qanday?
+M Toq-juftlik mulohazasi.
+- $b$ va $c$ toq :: Birortasi juft bo'lsa EKUK ham juft bo'lardi. :: EKUK sonlarning har biriga bo'linadi.
+- $a$ juft :: Yig'indi 10 juft, $b+c$ ham juft. :: toq + toq = juft.
+- EKUK$(a,b)$ juft tub son, ya'ni 2 :: $a$ juft, tub son faqat 2 bo'lishi mumkin. Demak $a=2$, $b=1$. :: Yagona juft tub son — 2.
+- $c=10-2-1=7$, $2\cdot1\cdot7=14$ :: Topilgan qiymatlarni ko'paytirdik. :: Son — 217.
+R A
+C S={p*q*w for p in range(1,10) for q in range(1,10) for w in range(1,10) if p+q+w==10 and isprime(lcm(p,q)) and lcm(q,w)%2}; assert len(S)==1; r=S.pop()
+V EKUK$(2, 1)=2$ — tub, EKUK$(1, 7)=7$ — toq, $2+1+7=10$.
+E 1 ni tub son deb hisoblash yoki $b=2$ ni olish.
+B $b,c$ toq, $a$ juft; $a=2$, $b=1$, $c=7$; $14$
+@2v18
+S Agar EKUB$(a;b)=9$ va EKUK$(a;b)=90$ bo'lsa, $a+b$ ning eng katta qiymatini toping?
+O 63::72::99::108
+T EKUB, EKUK, eng katta yig'indi
+G EKUB 9, EKUK 90, yig'indining eng katta qiymati.
+H $a=9p$, $b=9q$.
+M O'zaro tub ajratishlarni taqqoslash.
+- $9pq=90\Rightarrow pq=10$ :: $p,q$ o'zaro tub. :: $a=9p$, $b=9q$ bo'lsa EKUK $=9pq$, chunki umumiy 9 bir marta olinadi.
+- $(1;10)$ va $(2;5)$ :: Ikkalasi ham o'zaro tub. :: 2 va 5 — har xil tub sonlar, 1 esa hamma son bilan o'zaro tub.
+- $9(1+10)=99$, $9(2+5)=63$ :: Eng kattasi 99. :: Ko'paytma o'zgarmaganda sonlar uzoqlashsa yig'indi ortadi.
+R C
+C r=max(p+q for p in range(1,91) for q in range(1,91) if gcd(p,q)==9 and lcm(p,q)==90)
+V EKUB$(9, 90)=9$, EKUK$(9, 90)=90$.
+E $(2;5)$ ni olib 63 ni belgilash — bu eng kichik qiymat.
+B $pq=10$; $9\cdot(1+10)=99$
+@2v19
+S $a$ va $b$ o'zaro tub sonlar bo'lib, $$a(b+2)=2a+90$$ bo'lsa, EKUK$(a,b)$ ni toping.
+O 84::90::108::100
+T o'zaro tub sonlar, qavs ochish
+G Tenglik va o'zaro tublik berilgan.
+H Qavsni oching.
+M Soddalashtirish.
+- $ab+2a=2a+90$ :: $a$ ni qavs ichidagi har hadga ko'paytirdik. :: $a\cdot b+a\cdot2$ — taqsimot qonuni.
+- $ab=90$ :: $2a$ ikkala tomondan yo'qoladi. :: Tarozining ikki pallasidan bir xil yukni oldik.
+- EKUK$(a,b)=ab=90$ :: O'zaro tub sonlar uchun. :: EKUB 1, shuning uchun EKUK $=\frac{ab}1$.
+R B
+C S={lcm(p,90//p) for p in divisors(90) if gcd(p,90//p)==1}; assert S=={90}; r=90
+V $a=9,b=10$: $9\cdot12=108=18+90$, EKUK 90.
+E $a$ va $b$ ni alohida topishga urinish — ular bir qiymatli emas, lekin EKUK bir xil.
+B $ab+2a=2a+90$; $ab=90$
+@2v20
+S $a$ va $b$ natural sonlar bo'lib, EKUB$(a,b)=6$ va EKUK$(a,b)=120$ bo'lsa, $a+b$ quyidagilardan qaysi biriga teng bo'lishi mumkin?
+O 48::54::78::96
+T EKUB, EKUK
+G Mumkin bo'lgan yig'indilardan variantdagisini topamiz.
+H $a=6p$, $b=6q$, $pq=?$
+M O'zaro tub ajratishlar.
+- $6pq=120\Rightarrow pq=20$ :: $p$ va $q$ o'zaro tub. :: Umumiy 6 ni ajratsak, qolgan ko'paytuvchilarda umumiylik bo'lmaydi.
+- $(1;20)$, $(4;5)$ :: $(2;10)$ yaramaydi. :: 2 va 10 da umumiy 2 bor.
+- $6\cdot21=126$, $6\cdot9=54$ :: Variantlarda 54 bor. :: "Mumkin" so'ralgani uchun variantlarda uchragan bittasi yetarli.
+R B
+C S={p+q for p in range(1,121) for q in range(1,121) if gcd(p,q)==6 and lcm(p,q)==120}; pick={l:v in S for l,v in zip('ABCD',(48,54,78,96))}
+V 24 va 30: EKUB 6, EKUK 120, yig'indi 54.
+E $(2;10)$ dan $6\cdot12=72$ ni olish.
+B $pq=20$; $(4;5)$; $24+30=54$
+@2v21
+S $A$ va $B$ o'zaro tub sonlar bo'lib, $$A+\frac{24}B=18$$ va EKUK$(A,B)=120$ bo'lsa, $B$ ni toping.
+O 10::12::6::8
+T o'zaro tub sonlar, tenglama
+G $AB=120$, $A+\frac{24}B=18$.
+H Tenglamani $B$ ga ko'paytiring.
+M $AB$ ni 120 bilan almashtirish.
+- $AB+24=18B$ :: Kasrdan qutuldik. :: $A\cdot B$ paydo bo'ldi, uning qiymati ma'lum.
+- $120+24=18B\Rightarrow B=8$ :: $144:18=8$. :: $18\cdot8=144$ ekanini og'zaki tekshirish mumkin.
+- $A=15$ :: 15 va 8 o'zaro tub, shart bajariladi. :: $120:8=15$.
+R D
+C S=[120//p for p in divisors(120) if gcd(p,120//p)==1 and p+F(24,120//p)==18]; assert len(S)==1; r=S[0]
+V $15+\frac{24}8=15+3=18$.
+E $24$ ni ham $B$ ga ko'paytirib $24B$ yozish.
+B $120+24=18B$; $B=8$
+@2v22
+S 1 dan katta turli $a,b$ va $c$ butun sonlar uchun $$\text{EKUB}(a,2b)=c,\quad\text{EKUK}(a,3c)=b$$ tengliklar berilgan. Shunga ko'ra, $a+b+c$ yig'indisining eng kichik qiymatini toping.
+O 9::10::12::14
+T EKUB, EKUK, bo'linish munosabati
+G Uch son EKUB va EKUK orqali o'zaro bog'langan. Eng kichik yig'indi kerak.
+H EKUK ikkala songa bo'linadi: $b$ soni $a$ ga bo'linadi. Bundan EKUB haqida nima deysiz?
+M Bo'linishdan foydalanib noma'lumlarni kamaytirish.
+- EKUK$(a,3c)=b\Rightarrow b$ soni $a$ ga bo'linadi :: Karrali ta'rifidan. :: Demak $2b$ ham $a$ ga bo'linadi.
+- EKUB$(a,2b)=a\Rightarrow c=a$ :: $a$ soni $2b$ ni bo'lsa, ularning EKUBi $a$ ning o'zi. :: EKUB$(4, 12)=4$ kabi.
+- $b=$ EKUK$(a,3a)=3a$ :: $c$ o'rniga $a$. :: $3a$ ikkalasiga ham bo'linadi.
+- $a+b+c=5a$, $a=2$: $5\cdot2=10$ :: 1 dan katta eng kichik son 2. :: $a=2,b=6,c=2$.
+R B
+N ! Shartdan doim $a=c$ kelib chiqadi, ya'ni uch son bir-biridan farqli bo'la olmaydi. "Turli" so'zini "ixtiyoriy" deb tushunsak, javob 10 (B). Shart matnini ustoz aniqlashtirishi kerak.
+C S=[(p+q+w,p,q,w) for p in range(2,30) for q in range(2,99) for w in range(2,30) if gcd(p,2*q)==w and lcm(p,3*w)==q]; assert all(s_[1]==s_[3] for s_ in S); r=min(S)[0]
+V $a=2,b=6,c=2$: EKUB$(2, 12)=2$, EKUK$(2, 6)=6$.
+E $a,b,c$ ni 2, 3, 4 deb tanlab, tengliklarni tekshirmaslik.
+B $a\mid b$; $c=a$; $b=3a$; $5a=10$
+@2v23
+S Bir-biridan farqli ikki xonali $\overline{AA}$ va $\overline{BB}$ natural sonlari uchun $$\text{EKUB}(\overline{AA},\overline{BB})>11,\quad\text{EKUK}(\overline{AA},\overline{BB})>44$$ tengsizliklar berilgan. Shunga ko'ra, EKUK$(A,B)$ ifoda nechta turli qiymat qabul qilishi mumkin?
+O 3::4::5::6
+T EKUB, EKUK, raqamlar
+G $\overline{AA}=11A$, $\overline{BB}=11B$; $A\ne B$ — 1 dan 9 gacha raqamlar.
+H 11 ni umumiy ko'paytuvchi qilib chiqaring.
+M Shartni $A,B$ tiliga o'tkazib, sanash.
+- EKUB$(A,B)>1$, EKUK$(A,B)>4$ :: 11 ga bo'ldik. :: EKUB va EKUK umumiy ko'paytuvchiga proporsional.
+- Juftliklar: (2;4), (2;6), (2;8), (3;6), (3;9), (4;6), (4;8), (6;8), (6;9) :: O'zaro tub bo'lmagan raqamlar. :: Umumiy bo'luvchisi 2 yoki 3 bo'lganlar.
+- EKUKlar: 4, 6, 8, 6, 9, 12, 8, 24, 18 :: (2;4) dan 4 chiqadi, u 4 dan katta emas — tashlaymiz. :: Tengsizlik qat'iy.
+- $\{6, 8, 9, 12, 18, 24\}$ — 6 ta :: Takrorlarini bir marta sanaymiz. :: 6 va 8 ikki martadan uchradi, "turli qiymat" esa bir marta sanaladi.
+R D
+C r=len({lcm(p,q) for p in range(1,10) for q in range(1,10) if p!=q and gcd(11*p,11*q)>11 and lcm(11*p,11*q)>44})
+V (4;6): $\overline{AA}=44$, $\overline{BB}=66$, EKUB 22, EKUK 132 — shartga mos.
+E Juftliklar sonini (8 ta) javob deb olish; turli qiymatlar soni so'ralgan.
+B EKUB $>1$, EKUK $>4$: $6, 8, 9, 12, 18, 24$
+@2v24
+S $a$ va $b$ musbat butun sonlar bo'lib, $$\text{EKUK}(a,b)=2^3\cdot3^4\cdot5,\quad\text{EKUK}(a^2,4b)=2^5\cdot3^8\cdot5^2$$ bo'lsa, $\frac ab$ nisbatning eng kichik qiymatini toping.
+O $\frac1{24}$::$\frac18$::$\frac16$::$\frac12$
+T EKUK, ko'rsatkichlar
+G Ikki EKUK berilgan. Har tub son bo'yicha ko'rsatkichlarni topamiz.
+H 3 ning 8-darajasi qayerdan kelishi mumkin: $a^2$ danmi yoki $4b$ danmi?
+M Ko'rsatkichlarni tub sonlar bo'yicha alohida tahlil qilish.
+- 3: $a$ da $3^4$, $b$ da ko'pi bilan $3^4$ :: $3^8$ ni $b$ bera olmaydi, demak $a^2$ da $3^8$. :: Birinchi EKUKda 3 ning darajasi 4 dan oshmaydi.
+- 5: $a$ da $5^1$, $b$ da ko'pi bilan $5^1$ :: $5^2$ ham faqat $a^2$ dan. :: Birinchi EKUKda 5 ning darajasi 1, shuning uchun $b$ da $5^2$ bo'lolmaydi.
+- 2: $4b$ da $2^5$, demak $b$ da $2^3$ :: $a^2$ dagi ko'rsatkich juft, 5 bo'lolmaydi. $a$ da 2 ning darajasi 0, 1 yoki 2. :: $2\cdot3=6>5$ bo'lgani uchun $a$ da $2^3$ ham mumkin emas.
+- $a=3^4\cdot5$, $b=2^3\cdot3^4\cdot5$, $\frac ab=\frac18$ :: $a$ ni eng kichik, $b$ ni eng katta olamiz. :: 3 va 5 qisqaradi.
+R B
+C D=divisors(3240); r=min(Rational(p,q) for p in D for q in D if lcm(p,q)==3240 and lcm(p*p,4*q)==32*3**8*25)
+V $a=405$, $b=3240$: EKUK 3240; $a^2=3^8\cdot5^2$, $4b=2^5\cdot3^4\cdot5$ — EKUK $2^5\cdot3^8\cdot5^2$.
+E $a$ da ham 2 bo'lishi shart deb o'ylash.
+B $a_{\min}=3^4\cdot5$; $b_{\max}=2^3\cdot3^4\cdot5$; $\frac18$
+@2v25
+S Noldan farqli $a$ va $b$ butun sonlar uchun $$\text{EKUB}(18^a,27^b)=9^a,\quad\text{EKUK}(18^a,27^b)=2^a\cdot9^{2a-b}$$ tengliklar berilgan. Shunga ko'ra, $\frac ab$ ifodaning qiymatini toping.
+O $\frac32$::$\frac54$::1::$\frac45$
+T daraja, EKUB, EKUK
+G Sonlar daraja ko'rinishida, $\frac ab$ kerak.
+H Hammasini 2 va 3 ning darajalari qilib yozing.
+M EKUK · EKUB = sonlar ko'paytmasi yoki ko'rsatkichlarni solishtirish.
+- $18^a=2^a\cdot3^{2a}$, $27^b=3^{3b}$ :: Tub asoslarga o'tdik. :: $18=2\cdot9$, $27=3^3$.
+- EKUB $=9^a=3^{2a}$, demak $2a\le3b$ :: Kichik daraja $2a$ ekan, kattasi $3b$. :: EKUBda 3 ning ko'rsatkichlaridan kichigi turadi.
+- EKUK $=2^a\cdot3^{3b}=2^a\cdot3^{4a-2b}$ :: $9^{2a-b}=3^{4a-2b}$. :: Bir xil asosda ko'rsatkichlar teng bo'ladi.
+- $3b=4a-2b\Rightarrow5b=4a\Rightarrow\frac ab=\frac54$ :: Nisbatni topdik. :: $4a=5b$ ni $4b$ ga bo'lamiz.
+R B
+C p,q=5,4; assert gcd(18**p,27**q)==9**p and lcm(18**p,27**q)==2**p*9**(2*p-q); s=symbols('s'); r=solve(Eq(3,4*s-2),s)[0]
+V $a=5,b=4$: EKUB$(18^5, 27^4)=3^{10}=9^5$, EKUK $=2^5\cdot3^{12}=2^5\cdot9^6$.
+E $4a=5b$ dan $\frac ab=\frac45$ deb teskarisini yozish (D variant).
+B $3b=4a-2b$; $\frac ab=\frac54$
+@2v26
+S $A$ va $B$ musbat butun sonlar, $k$ esa 1 dan katta natural son bo'lib, $$\text{EKUB}(A,B)=k!,\quad\text{EKUK}(A,B)=(k+1)!$$ tengliklar berilgan. $k!$ soni $A$ va $B$ sonlaridan farqli bo'lsa, $A+B$ yig'indisi qabul qilishi mumkin bo'lgan eng kichik qiymatini toping.
+O 480::540::600::720
+T faktorial, EKUB, EKUK
+G EKUB va EKUK faktoriallar. $A$ ham, $B$ ham $k!$ ga teng emas.
+H $A=k!\cdot p$, $B=k!\cdot q$ deb yozing.
+M O'zaro tub ko'paytuvchilarga ajratish.
+- $k!\cdot pq=(k+1)!\Rightarrow pq=k+1$ :: $p,q$ o'zaro tub. :: $(k+1)!=(k+1)\cdot k!$.
+- $p\ne1$, $q\ne1$ :: $A,B\ne k!$. :: $p=1$ bo'lsa $A=k!$ bo'lib qoladi.
+- $k+1=6=2\cdot3$, $k=5$ :: Ikki xil tub ko'paytuvchisi bor eng kichik son 6. 4 yaramaydi: $2\cdot2$ o'zaro tub emas. :: 2, 3, 5 — tub sonlar, 4 — tub son darajasi.
+- $5!\cdot(2+3)=120\cdot5=600$ :: $A=240$, $B=360$. :: $k$ kattalashsa faktorial tez o'sadi.
+R C
+C r=min(factorial(q)*(p+(q+1)//p) for q in range(2,12) for p in divisors(q+1) if 1<p<q+1 and gcd(p,(q+1)//p)==1)
+V EKUB$(240, 360)=120=5!$, EKUK$(240, 360)=720=6!$.
+E $k+1=4$, $p=q=2$ ni olish: unda EKUB $k!$ emas, $2k!$ bo'ladi.
+B $pq=k+1=6$; $120(2+3)=600$
+@2v27
+S $a,b$ va $c$ bir-biridan farqli tub sonlar bo'lib, $$\text{EKUB}(a,a\cdot b)+\text{EKUB}(b\cdot c,a\cdot b\cdot c)=32$$ tenglik berilgan. Shunga ko'ra, I. $a+b+c=21$. II. $a+b+c=25$. III. EKUK$(a,b)+$EKUK$(a,c)=110$ tengliklardan qaysilari to'g'ri bo'lishi mumkin?
+O Faqat II::I va II::I va III::I, II va III
+T tub sonlar, EKUB
+G Uch xil tub son, shartdan $a+bc=32$.
+H Bir son ikkinchisini bo'lsa, EKUB kichigining o'ziga teng.
+M Tub sonlarni saralash.
+- $a+bc=32$ :: $a\mid ab$, $bc\mid abc$. :: EKUB$(5, 15)=5$ kabi.
+- $a=11$: $bc=21=3\cdot7$; $a=17$: $bc=15=3\cdot5$ :: Boshqa $a$ larda $32-a$ ikki xil tub son ko'paytmasi bo'lmaydi. :: $a=7$ da $25=5\cdot5$ — sonlar bir xil; $a=5$ da 27; $a=23$ da 9.
+- $11+3+7=21$, $17+3+5=25$ :: I va II mumkin. :: Har bir uchlik shartdagi 32 tenglikni qanoatlantiradi.
+- $a(b+c)=11\cdot10=110$ :: Turli tub sonlar EKUKi — ko'paytma. III ham mumkin. :: $33+77=110$.
+R D
+C P=list(primerange(2,33)); S=[(p,q,w) for p in P for q in P for w in P if len({p,q,w})==3 and gcd(p,p*q)+gcd(q*w,p*q*w)==32]
+T=(any(sum(s_)==21 for s_ in S),any(sum(s_)==25 for s_ in S),any(lcm(s_[0],s_[1])+lcm(s_[0],s_[2])==110 for s_ in S)); pick='D' if all(T) else ''
+V $11+21=32$ va $17+15=32$.
+E Birinchi topilgan yechimda to'xtab, ikkinchisini izlamaslik.
+B $a+bc=32$: $(11;3;7)$, $(17;3;5)$
+@2v28
+S $a$ va $b$ musbat butun sonlar bo'lib, $$\text{EKUB}(a+3,2b-5)=13,\quad\frac{a+3}{2b-5}=\frac23$$ tengliklar berilgan. Shunga ko'ra, $a-b$ ayirmani toping.
+O 1::7::5::3
+T EKUB, nisbat
+G Ikki ifodaning nisbati va EKUBi ma'lum.
+H $a+3=2t$, $2b-5=3t$.
+M Nisbatdan sonlarga o'tish.
+- $a+3=2t$, $2b-5=3t$, $t=13$ :: 2 va 3 o'zaro tub, EKUB $t$ ga teng. :: $2t$ va $3t$ da $t$ dan boshqa umumiy ko'paytuvchi yo'q.
+- $a=26-3=23$ :: Birinchi ifodadan. :: $2\cdot13=26$.
+- $2b=39+5=44\Rightarrow b=22$ :: Ikkinchi ifodadan. :: $3\cdot13=39$.
+- $23-22=1$ :: Ikki qiymatni ayirdik. :: Savol $a$ yoki $b$ ni emas, ular farqini so'raydi.
+R A
+C S=[p-q for p in range(1,99) for q in range(3,99) if gcd(p+3,2*q-5)==13 and 3*(p+3)==2*(2*q-5)]; assert len(S)==1; r=S[0]
+V EKUB$(26, 39)=13$, $\frac{26}{39}=\frac23$.
+E $a=2\cdot13$, $b=3\cdot13$ deb, $+3$ va $-5$ ni unutish.
+B $a+3=26$, $2b-5=39$; $23-22=1$
+@2v29
+S $a,b$ va $c$ musbat butun sonlar bo'lib, $$p=2^a\cdot3^b,\quad q=2^b\cdot3^c\cdot5^{2a}$$ tengliklar berilgan. Agar EKUK$(p,q)=2700$ bo'lsa, $a+b+c$ yig'indisini toping.
+O 5::6::7::8
+T EKUK, ko'rsatkichlar
+G EKUK 2700 ga teng, ko'rsatkichlar noma'lum.
+H 5 ning darajasidan boshlang — u faqat bitta sonda bor.
+M Tub sonlar bo'yicha solishtirish.
+- $2700=2^2\cdot3^3\cdot5^2$ :: $27\cdot100$. :: $27=3^3$, $100=2^2\cdot5^2$.
+- $2a=2\Rightarrow a=1$ :: 5 faqat $q$ da. :: $p$ da 5 yo'q, demak EKUKdagi $5^2$ to'liq $q$ dan keladi.
+- 2 bo'yicha: $a$ va $b$ ning kattasi 2, $a=1$, demak $b=2$ :: EKUKda katta daraja. :: 1 kattasi bo'lolmaydi, chunki 2 kerak.
+- 3 bo'yicha: $b$ va $c$ ning kattasi 3, $b=2$, demak $c=3$ :: Xuddi shunday. :: 2 o'zi 3 ga teng emas, shuning uchun 3 ni $c$ beradi.
+- $1+2+3=6$ :: Topilgan qiymatlarni qo'shdik. :: Uchala ko'rsatkich topildi, faqat qo'shish qoldi.
+R B
+C S={u+v+w for u in range(1,6) for v in range(1,6) for w in range(1,6) if lcm(2**u*3**v,2**v*3**w*5**(2*u))==2700}; assert len(S)==1; r=S.pop()
+V $p=2\cdot9=18$, $q=4\cdot27\cdot25=2700$: EKUK 2700.
+E EKUKda darajalarni qo'shish ($a+b=2$).
+B $a=1$, $b=2$, $c=3$; $6$
+@2v30
+S $a$ va $b$ musbat butun sonlar bo'lib, $$5a=3b,\quad\text{EKUK}(3a,5b)+\text{EKUB}(3a,5b)=678$$ tengliklar berilgan. Shunga ko'ra, $a+b$ yig'indisini toping.
+O 8::16::24::32
+T proporsiya, EKUB, EKUK
+G $5a=3b$ va EKUK+EKUB=678.
+H $a=3t$, $b=5t$.
+M Bitta parametr orqali ifodalash.
+- $5a=3b\Rightarrow a=3t$, $b=5t$ :: 5 va 3 o'zaro tub, $a$ 3 ga, $b$ 5 ga bo'linadi. :: $5\cdot3t=3\cdot5t$.
+- $3a=9t$, $5b=25t$: EKUB $=t$, EKUK $=225t$ :: 9 va 25 o'zaro tub. :: $9\cdot25=225$.
+- $226t=678\Rightarrow t=3$ :: Shartdagi bog'lanishdan tenglama tuzib, uni soddalashtirdik. :: $226\cdot3=678$.
+- $a+b=8t=24$ :: $a=9$, $b=15$. :: $8\cdot3=24$; bu $9+15$ ga ham teng.
+R C
+C S={8*q for q in range(1,99) if lcm(9*q,25*q)+gcd(9*q,25*q)==678}; r=S.pop()
+V EKUB$(27, 75)=3$, EKUK$(27, 75)=675$, yig'indi 678.
+E $a=5t$, $b=3t$ deb teskari yozish.
+B $225t+t=678$; $t=3$; $a+b=8t=24$

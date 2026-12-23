@@ -1,0 +1,455 @@
+@5v1
+S Quyidagi ifodalardan nechtasi ko'phadni ifodalaydi? I. $P(x)=x^2+x+1$ II. $P(x)=3x^2+2\sqrt x+1$ III. $P(x)=x^2+\sqrt3x+4$ IV. $P(x)=\frac{x^2+1}x$ V. $P(x)=0$
+O 1::2::3::4
+T ko'phad ta'rifi
+G Beshta ifodadan ko'phadlarini sanaymiz.
+H $x$ ning ko'rsatkichlariga qarang: ular 0, 1, 2, ... bo'lishi kerak.
+M Ko'phad ta'rifi: $x$ ning ko'rsatkichlari manfiy bo'lmagan butun sonlar.
+- I — ko'phad; III — ko'phad :: III da ildiz ostida faqat 3 turibdi, u koeffitsiyent. :: Koeffitsiyent istalgan haqiqiy son, jumladan $\sqrt3$ bo'lishi mumkin.
+- II — yo'q: $\sqrt x=x^{\frac12}$; IV — yo'q: $\frac{x^2+1}x=x+x^{-1}$ :: Ko'rsatkichlar $\frac12$ va $-1$. :: Kasr yoki manfiy ko'rsatkich ko'phadda bo'lmaydi.
+- V — nol ko'phad; jami 3 ta :: 0 ham ko'phad, faqat darajasi aniqlanmagan. :: Barcha koeffitsiyentlari nol bo'lgan ko'phad.
+R C
+C L_=[x**2+x+1,3*x**2+2*sqrt(x)+1,x**2+sqrt(3)*x+4,(x**2+1)/x,Integer(0)]; r=sum(1 for e in L_ if expand(e).is_polynomial(x))
+V I, III, V — ko'phad; II va IV — emas.
+E III ni $\sqrt3$ tufayli chiqarib tashlash yoki V ni unutish.
+B I ✓ II ✗ III ✓ IV ✗ V ✓ — 3 ta
+@5v2
+S $P(x)=3x^4-2x^5+5x-1$ ko'phadida, bosh koeffitsiyenti $a$, ko'phad darajasi $b$, doimiy hadi $c$. Bunga ko'ra, $a+b+c$ yig'indisi nechaga teng?
+O $-1$::0::1::2
+T bosh koeffitsiyent, daraja, ozod had
+G Hadlar tartibsiz yozilgan ko'phaddan uch kattalikni ajratamiz.
+H Avval hadlarni daraja kamayishi bo'yicha yozing.
+M Standart shaklga keltirish.
+- $P(x)=-2x^5+3x^4+5x-1$ :: Eng katta daraja birinchi. :: Tartib o'zgarsa ham ko'phad o'zgarmaydi.
+- $a=-2$, $b=5$, $c=-1$ :: Bosh koeffitsiyent — eng katta darajali had oldidagi son. :: Birinchi yozilgan 3 emas!
+- $-2+5-1=2$ :: Topilgan qiymatlarni qo'shdik. :: Ishoralarni saqlaymiz.
+R D
+C q=Poly(3*x**4-2*x**5+5*x-1,x); r=q.LC()+q.degree()+q.eval(0)
+V $x^5$ dan katta daraja yo'q, demak $b=5$.
+E Birinchi yozilgan hadga qarab $a=3,b=4$ deb olish.
+B $a=-2,b=5,c=-1$; $2$
+@5v3
+S $P(x)=(k-2)x+(k+1)\sqrt x+(2k+1)$ ifodasi ko'phadni ifodalaydi. Bunga ko'ra, $P(x)$ ko'phadining koeffitsiyentlari yig'indisi nechaga teng?
+O $-4$::$-3$::$-2$::$-1$
+T ko'phad ta'rifi, parametr
+G $\sqrt x$ li had yo'qolishi kerak.
+H $\sqrt x$ oldidagi koeffitsiyentni nolga tenglang.
+M Parametrni topib, koeffitsiyentlarni qo'shish.
+- $k+1=0\Rightarrow k=-1$ :: $\sqrt x$ ko'phadda bo'lolmaydi. :: $\sqrt x=x^{\frac12}$, ko'rsatkich butun emas.
+- $P(x)=-3x-1$ :: $k=-1$ ni qo'ydik. :: $k-2=-3$, $2k+1=-1$.
+- $-3-1=-4$ :: Koeffitsiyentlar yig'indisi. :: $P(1)$ ham $-4$.
+R A
+C K=solve(k+1,k)[0]; r=(K-2)+(2*K+1)
+V $P(1)=-3-1=-4$.
+E $k-2=0$ dan $k=2$ deb olish.
+B $k=-1$; $P(x)=-3x-1$; $-4$
+@5v4
+S $P(x)=x^{\frac n8}+2x^{\frac{64}n}+x^n+1$ ifodasi ko'phadni ifodalaydi. Bunga ko'ra, $P(x)$ ko'phadining darajasi eng ko'pi bilan nechaga teng?
+O 1::4::8::64
+T ko'phad darajasi, bo'linish
+G $\frac n8$, $\frac{64}n$, $n$ — natural bo'lishi kerak.
+H $n$ 8 ga bo'linadi va 64 ni bo'ladi.
+M Mumkin bo'lgan $n$ lar.
+- $n\in\{8, 16, 32, 64\}$ :: 8 ga karrali va 64 ning bo'luvchisi. :: $\frac n8$ butun — $n=8k$; $\frac{64}n$ butun — $n\mid64$.
+- $n>\frac n8$ va $n\ge\frac{64}n$ :: Eng katta ko'rsatkich $n$ ning o'zi. :: $n\ge8$ bo'lgani uchun $\frac{64}n\le8$.
+- $\max n=64$ :: Eng katta daraja. :: $n=64$: $x^8+2x+x^{64}+1$.
+R D
+C r=max(max(q//8,64//q,q) for q in divisors(64) if q%8==0)
+V $n=64$ da uchala ko'rsatkich 8, 1, 64 — natural.
+E Faqat $\frac n8$ ga qarab 8 deb javob berish.
+B $n\in\{8, 16, 32, 64\}$; daraja $=n$; 64
+@5v5
+S $P(x)=(a+b+4)x^2+(a-b-2)x+a\cdot b$ ko'phadi o'zgarmas ko'phaddir. Bunga ko'ra, $P(2020)$ nechaga teng?
+O 1::2::3::4
+T o'zgarmas ko'phad, sistema
+G O'zgarmas ko'phadda $x$ li hadlar yo'q.
+H Ikki koeffitsiyentni nolga tenglang.
+M Chiziqli sistema.
+- $a+b=-4$, $a-b=2$ :: $x^2$ va $x$ koeffitsiyentlari nol. :: Aks holda qiymat $x$ ga bog'liq bo'lardi.
+- $2a=-2\Rightarrow a=-1$, $b=-3$ :: Tenglamalarni qo'shdik. :: $b=-4-a$.
+- $P(2020)=ab=3$ :: Har qanday $x$ da qiymat bir xil. :: 2020 soni hisobga ta'sir qilmaydi.
+R C
+C s_=solve([a+b+4,a-b-2],[a,b]); r=s_[a]*s_[b]
+V $-1-3+4=0$, $-1+3-2=0$, $(-1)(-3)=3$.
+E $ab=-3$ deb ishorada adashish.
+B $a=-1,b=-3$; $ab=3$
+@5v6
+S $P(3x-5)=x^4+ax^3-12x-5$ ko'phadi berilgan. $P(x)$ ko'phadining koeffitsiyentlari yig'indisi 11 bo'lsa, $a$ nechaga teng?
+O 5::4::3::2
+T koeffitsiyentlar yig'indisi, almashtirish
+G $P(1)=11$.
+H $3x-5=1$ bo'ladigan $x$ ni toping.
+M Argumentni tenglashtirish.
+- $3x-5=1\Rightarrow x=2$ :: $P(1)$ ni hosil qilamiz. :: Koeffitsiyentlar yig'indisi $P(1)$, $P(3\cdot1-5)$ emas.
+- $16+8a-24-5=8a-13$ :: $x=2$ ni qo'ydik. :: $2^4=16$, $2^3=8$.
+- $8a-13=11\Rightarrow a=3$ :: Shartdagi bog'lanishdan tenglama tuzib, uni soddalashtirdik. :: $8a=24$.
+R C
+C r=solve((x**4+a*x**3-12*x-5).subs(x,2)-11,a)[0]
+V $a=3$: $16+24-24-5=11$.
+E O'ng tomonga $x=1$ qo'yish.
+B $x=2$; $8a-13=11$; $a=3$
+@5v7
+S $P(x)=x^3+x^2+4$ va $Q(x)=x^2-2x+2$ ko'phadlari berilgan. $P(x)$ ko'phadining koeffitsiyentlari yig'indisi $a$, $Q(x)$ ko'phadining doimiy hadi $b$ bo'lsa, $a+b$ yig'indisi nechaga teng?
+O 4::5::6::8
+T koeffitsiyentlar yig'indisi, ozod had
+G $a=P(1)$, $b=Q(0)$.
+H Ikkalasini ham bitta qo'yish bilan toping.
+M $P(1)$ va $Q(0)$.
+- $a=1+1+4=6$ :: $P(1)$. :: Har had koeffitsiyenti qo'shiladi, ozod had ham.
+- $b=2$ :: $Q(0)$. :: $x$ siz had.
+- $6+2=8$ :: Topilgan qiymatlarni qo'shdik. :: Ikki qiymatni qo'shdik.
+R D
+C r=(x**3+x**2+4).subs(x,1)+(x**2-2*x+2).subs(x,0)
+V $Q(1)=1$ bilan adashtirmaslik uchun $Q(0)=2$ ni alohida tekshirdik.
+E $b$ uchun ham $Q(1)=1$ ni olish.
+B $6+2=8$
+@5v8
+S $a$ va $b$ haqiqiy sonlar bo'lib, $x^3+2x^2+3x-11=(x+2)\cdot(x^2-a)+b$ tengligi berilgan. Bunga ko'ra, $a+b$ yig'indisi nechaga teng?
+O $-20$::$-19$::$-18$::$-17$
+T ko'phadlar tengligi
+G Tenglik barcha $x$ da o'rinli.
+H Qavsni ochib, koeffitsiyentlarni solishtiring.
+M Koeffitsiyentlarni tenglash.
+- $(x+2)(x^2-a)+b=x^3+2x^2-ax-2a+b$ :: Qavsni ochdik. :: Har had har hadga ko'paytiriladi.
+- $-a=3\Rightarrow a=-3$ :: $x$ oldidagi koeffitsiyentlar. :: Teng ko'phadlarning mos koeffitsiyentlari teng.
+- $-2a+b=-11\Rightarrow6+b=-11\Rightarrow b=-17$ :: Ozod hadlar. :: $-2\cdot(-3)=6$.
+- $-3+(-17)=-20$ :: Topilgan qiymatlarni qo'shdik. :: Ikkala son manfiy.
+R A
+C s_=solve(Poly(expand(x**3+2*x**2+3*x-11-((x+2)*(x**2-a)+b)),x).coeffs(),[a,b]); r=s_[a]+s_[b]
+V $x=-2$: chap tomon $-8+8-6-11=-17$, o'ng tomon $b$.
+E $a=3$ deb ishorani yo'qotish.
+B $a=-3$, $b=-17$; $-20$
+A $x=-2$ qo'yilsa $b=-17$ darrov chiqadi.
+@5v9
+S $P(x)=(x^3-2mx^2+3x-4)^8$ ko'phadining koeffitsiyentlari yig'indisi 256 ga teng. Bunga ko'ra, $m$ ning qiymati quyidagilardan qaysi biri bo'lishi mumkin?
+O 2::1::0::$-2$
+T koeffitsiyentlar yig'indisi, juft daraja
+G $P(1)=256$.
+H $256=2^8$.
+M $P(1)$ ni hisoblash.
+- $1-2m+3-4=-2m$ :: Qavs ichi $x=1$ da. :: $1+3-4=0$.
+- $(-2m)^8=256=2^8$ :: Shartdagi bog'lanishdan tenglama tuzib, uni soddalashtirdik. :: Juft darajada ishora yo'qoladi.
+- $|2m|=2\Rightarrow m=\pm1$ :: Variantlarda 1 bor. :: $m=-1$ ham yechim, lekin ro'yxatda yo'q.
+R B
+C pick={l:(1-2*v+3-4)**8==256 for l,v in zip('ABCD',(2,1,0,-2))}
+V $m=1$: $(-2)^8=256$.
+E $2m=256$ kabi tenglama tuzish.
+B $(-2m)^8=2^8$; $m=\pm1$
+@5v10
+S $P(3x)+P(x+4)=5x^2+4x+8$ bo'lsa, $P(6)$ nechaga teng?
+O 12::16::18::24
+T almashtirish
+G $P(6)$ ni ikkala qo'shiluvchidan hosil qilish mumkinmi?
+H $3x=x+4$ tenglamani yeching.
+M Argumentlarni tenglashtirish.
+- $3x=x+4\Rightarrow x=2$ :: Ikkala argument 6 bo'ladi. :: $3\cdot2=6$, $2+4=6$.
+- $2P(6)=5\cdot4+4\cdot2+8=36$ :: $x=2$ ni qo'ydik. :: $20+8+8$.
+- $P(6)=18$ :: 2 ga bo'ldik. :: Ikki bir xil qo'shiluvchi bor edi.
+R C
+C r=(5*x**2+4*x+8).subs(x,solve(3*x-x-4,x)[0])/2
+V $P(6)+P(6)=36$.
+E 36 ni 2 ga bo'lishni unutish.
+B $x=2$; $2P(6)=36$; $18$
+@5v11
+S $P(x)=x^3-2x^2+3x+8$ ko'phadining $(x-1)$ ga bo'lgandagi qoldiq nechaga teng?
+O 8::9::10::11
+T Bezu teoremasi
+G $x-1$ ga bo'lgandagi qoldiq — $P(1)$.
+H $x=1$ ni qo'ying.
+M Bezu teoremasi.
+- $P(x)=(x-1)Q(x)+r$, $x=1$: $r=P(1)$ :: $x=1$ da birinchi had nol. :: Shuning uchun uzun bo'lish shart emas.
+- $1-2+3+8=10$ :: Sonlarni o'rniga qo'yib hisobladik. :: Koeffitsiyentlar yig'indisi bilan bir xil.
+R C
+C r=rem(x**3-2*x**2+3*x+8,x-1,x)
+V Gorner: $1, -1, 2, 10$ — oxirgi son qoldiq.
+E $x=-1$ ni qo'yish.
+B $P(1)=10$
+@5v12
+S $P(x-1)=x^3+2x^2-2x+1$ ko'phadi berilgan. $P(x+1)$ ko'phadni $(x+2)$ ga bo'lgandagi qoldig'i nechaga teng?
+O 0::1::2::3
+T Bezu teoremasi, argumentni almashtirish
+G Ikki xil argument bor: $x-1$ va $x+1$. $P(x+1)$ ni $x+2$ ga bo'lgandagi qoldiq so'ralgan.
+H $Q(x)=P(x+1)$ deb belgilang va Bezu teoremasini eslang.
+M Bezu teoremasi va argumentni tenglashtirish.
+- $Q(x)=P(x+1)$, $Q(x)=(x+2)S(x)+r$ :: Bo'lish formulasini yozdik. $S(x)$ — bo'linma, $r$ — son. :: Bo'luvchi 1-darajali, shuning uchun qoldiq o'zgarmas son.
+- $r=Q(-2)=P(-1)$ :: $x=-2$ qo'ysak birinchi had nol bo'ladi. :: $-2+2=0$ va $-2+1=-1$.
+- $x-1=-1\Rightarrow x=0$ :: Berilgan tenglikning chap tomonida $P(x-1)$ turibdi, $P(-1)$ chiqishi kerak. :: Bu yerdagi $x$ avvalgi $-2$ emas: har tenglikda $x$ alohida tanlanadi.
+- $P(-1)=0^3+2\cdot0^2-2\cdot0+1=1$ :: O'ng tomonga 0 ni qo'ydik. :: Faqat ozod had qoladi.
+R B
+C q=expand((x**3+2*x**2-2*x+1).subs(x,x+2)); r=rem(q,x+2,x)
+V Berilgan formulada $x$ o'rniga $x+2$ yozamiz: $Q(x)=(x+2)^3+2(x+2)^2-2(x+2)+1$. Birinchi uchta had $x+2$ ga bo'linadi, 1 qoladi.
+E Ikki xil argumentni aralashtirish: $x=-2$ ni berilgan tenglikka qo'yib yuborish.
+B $Q(-2)=P(-1)$; $\;x-1=-1\Rightarrow x=0$; $\;P(-1)=1$
+A Tezkor: $x\to x+2$ almashtirish darrov $P(x+1)$ ni beradi va oxirgi 1 qoldiq ekani ko'rinadi.
+@5v13
+S Bir $P(x)$ ko'phadi uchun, $P(x)=3x^2-2x-4$ va $P(x+1)-P(x-1)=mx+n$ ekanligi ma'lum. Bunga ko'ra, $m+n$ yig'indisi nechaga teng?
+O 12::10::8::$-9$
+T ko'phadlar tengligi, qulay qiymat
+G $m+n$ — $mx+n$ ning $x=1$ dagi qiymati.
+H $x=1$ ni qo'ying.
+M Qulay $x$ ni tanlash.
+- $x=1$: $m+n=P(2)-P(0)$ :: $m$ va $n$ ni alohida topish shart emas. :: $1+1=2$, $1-1=0$.
+- $P(2)=12-4-4=4$, $P(0)=-4$ :: Qiymatlar. :: $3\cdot4=12$.
+- $4-(-4)=8$ :: Ikki qiymatni ayirdik. :: Manfiyni ayirish — qo'shish.
+R C
+C q=expand((3*(x+1)**2-2*(x+1)-4)-(3*(x-1)**2-2*(x-1)-4)); r=q.subs(x,1)
+V To'liq: $P(x+1)-P(x-1)=12x-4$; $12-4=8$.
+E $P(0)$ ishorasini yo'qotib 0 olish.
+B $P(2)-P(0)=4+4=8$
+@5v14
+S $P(x)$ va $Q(x)$ – ikkita ko'phad. $P(x)=x^3+x+3$ va $Q(x)=x^2-1$ ekanligi ma'lum. Bunda, $\left[\frac{Q^3(x)\cdot P^2(x)}{P(x)-Q(x)}\right]$ ning darajasi necha?
+O 1::4::6::9
+T ko'phad darajasi
+G Bo'linma (butun qismi) darajasi so'ralgan.
+H Darajalar: ko'paytmada qo'shiladi, bo'linmada ayriladi.
+M Darajalar qoidasi.
+- $Q^3$: $2\cdot3=6$, $P^2$: $3\cdot2=6$ :: Darajaga ko'tarilsa daraja ko'paytiriladi. :: $(x^2)^3=x^6$, $(x^3)^2=x^6$.
+- Surat darajasi $6+6=12$ :: Ko'paytmada darajalar qo'shiladi. :: $x^6\cdot x^6=x^{12}$.
+- $P-Q$ darajasi 3 :: $x^3$ yo'qolmaydi. :: $Q$ ning darajasi 2, u $x^3$ ga ta'sir qilmaydi.
+- $12-3=9$ :: Bo'linma darajasi. :: $\frac{x^{12}}{x^3}=x^9$.
+R D
+C P_=x**3+x+3;Q_=x**2-1; r=degree(expand(Q_**3*P_**2),x)-degree(expand(P_-Q_),x)
+V Kvadrat qavs — bo'linmaning ko'phad (butun) qismi; uning darajasi ham 9.
+E $P-Q$ darajasini $3-2=1$ deb olish.
+B $6+6-3=9$
+@5v15
+S $f(x)=x^{2021}+2x^{2020}+19x-6$ ko'phadni $(x+2)$ ga bo'lgandagi qoldig'ini toping.
+O $-38$::$-40$::$-42$::$-44$
+T Bezu teoremasi, umumiy ko'paytuvchi
+G $f(-2)$ kerak.
+H Birinchi ikki haddan $x^{2020}$ ni chiqaring.
+M Bezu teoremasi.
+- $x^{2021}+2x^{2020}=x^{2020}(x+2)$ :: Umumiy ko'paytuvchi. :: Bu qism $x+2$ ga qoldiqsiz bo'linadi.
+- $f(-2)=0+19\cdot(-2)-6$ :: Katta darajalarni hisoblash kerak bo'lmadi. :: $x+2=0$ bo'lgani uchun.
+- $-38-6=-44$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: Ikkala son manfiy, yig'indi yanada kichik.
+R D
+C r=(-2)**2021+2*(-2)**2020+19*(-2)-6
+V $(-2)^{2021}+2\cdot2^{2020}=-2^{2021}+2^{2021}=0$.
+E $-6$ ni unutib $-38$ ni belgilash (A variant).
+B $f(-2)=-38-6=-44$
+@5v16
+S $P(x)=(x-1)\cdot Q(x)-4$ va $Q(x)=(x+1)\cdot K(x)+9$ ko'phadlari berilgan. $P(x)$ ko'phadni $(x+1)$ ga bo'lgandagi qoldiq nechaga teng?
+O 16::14::12::$-22$
+T Bezu teoremasi
+G $P(-1)$ kerak, buning uchun $Q(-1)$ ni topamiz.
+H Avval $Q(-1)$ ni hisoblang.
+M Ketma-ket qo'yish.
+- $Q(-1)=0\cdot K(-1)+9=9$ :: $K$ noma'lum, lekin u nolga ko'paytirildi. :: $x+1=0$.
+- $P(-1)=(-2)\cdot9-4=-22$ :: $x-1=-2$. :: Qoldiq manfiy son bo'lishi mumkin — ko'phadlarda faqat darajasi cheklangan.
+R D
+C q=(x+1)*(a*x+b)+9; r=expand(((x-1)*q-4)).subs(x,-1); r=simplify(r)
+V $K=0$: $Q=9$, $P=9x-13$, $P(-1)=-22$.
+E $x-1$ ga $x=-1$ qo'yganda 0 yoki 2 olish.
+B $Q(-1)=9$; $P(-1)=-18-4=-22$
+@5v17
+S Bir $P(x)$ ko'phadini $(x-2)$ ga bo'lganda bo'linma $Q(x)$, qoldiq 1 ga teng. $Q(x)$ ko'phadini $(x+1)$ ga bo'lganda qoldiq 3 ga teng. Bunga ko'ra, $P(x)$ ko'phadni $(x+1)$ ga bo'lgandagi qoldig'i nechaga teng?
+O $-4$::$-5$::$-6$::$-8$
+T Bezu teoremasi
+G $P(-1)$ kerak; $Q(-1)=3$ ma'lum.
+H $P(x)$ ni $Q(x)$ orqali yozing.
+M Bo'lish formulasi.
+- $P(x)=(x-2)Q(x)+1$ :: Birinchi shart. :: Bo'linuvchi = bo'luvchi × bo'linma + qoldiq.
+- $Q(-1)=3$ :: Ikkinchi shart va Bezu teoremasi. :: $x+1$ ning ildizi $-1$.
+- $P(-1)=(-3)\cdot3+1=-8$ :: Sonlarni o'rniga qo'yib hisobladik. :: $-1-2=-3$.
+R D
+C q=(x+1)*(a*x+b)+3; r=simplify(expand((x-2)*q+1).subs(x,-1))
+V $Q=3$ (o'zgarmas) bo'lsa: $P=3x-5$, $P(-1)=-8$.
+E Qoldiqlarni qo'shish yoki ko'paytirish.
+B $P(-1)=-3\cdot3+1=-8$
+@5v18
+S $P(x)=(x-9)^{4n+1}-2(3x-5)^n+8^{m+3}$ ko'phadi $(x-7)$ ga qoldiqsiz bo'linadi. Bunga ko'ra, $m$ va $n$ orasidagi bog'lanish quyidagilardan qaysi biri?
+O $m-2n=5$::$4n-3m=9$::$4n-3m=7$::$3m-4n=5$
+T Bezu teoremasi, darajalar
+G $P(7)=0$.
+H Hamma hadni 2 ning darajasi qilib yozing.
+M Bezu teoremasi va bir xil asos.
+- $(-2)^{4n+1}=-2^{4n+1}$, $2\cdot16^n=2^{4n+1}$ :: $7-9=-2$, $21-5=16$. :: $4n+1$ toq, minus saqlanadi; $16^n=2^{4n}$.
+- $8^{m+3}=2^{3m+9}$ :: $8=2^3$. :: Ko'rsatkichlar ko'paytiriladi.
+- $-2\cdot2^{4n+1}+2^{3m+9}=0\Rightarrow4n+2=3m+9$ :: Asoslar teng — ko'rsatkichlar teng. :: $2\cdot2^{4n+1}=2^{4n+2}$.
+- $4n-3m=7$ :: Ikki kattalik orasidagi bog'lanishni ajratdik. :: 9 dan 2 ni ayirdik.
+R C
+C S=[(p,q) for p in range(0,12) for q in range(1,12) if (-2)**(4*q+1)-2*16**q+8**(p+3)==0]; assert len(S)>=2; pick={'A':all(p-2*q==5 for p,q in S),'B':all(4*q-3*p==9 for p,q in S),'C':all(4*q-3*p==7 for p,q in S),'D':all(3*p-4*q==5 for p,q in S)}
+V $n=4,m=3$: $-2^{17}-2^{17}+2^{18}=0$, $16-9=7$.
+E Birinchi had ishorasini musbat olib, hadlarni o'zaro yo'qotish.
+B $2^{4n+2}=2^{3m+9}$; $4n-3m=7$
+@5v19
+S $(x^2-2x+1)^{2020}=a_nx^{4040}+\cdots+a_2x^2+a_1x+a_0$ bo'lsa, $a_1+a_3+a_5+\cdots+a_{n-1}$ yig'indisi nechaga teng?
+O $-2^{4040}$::$-2^{4039}$::$-2^{2020}$::$-2^{2019}$
+T toq darajali koeffitsiyentlar yig'indisi
+G Toq indeksli koeffitsiyentlar yig'indisi kerak.
+H $x=1$ va $x=-1$ ni qo'yib, ayiring.
+M $\frac{P(1)-P(-1)}2$.
+- $P(1)=(1-2+1)^{2020}=0$ :: Barcha koeffitsiyentlar yig'indisi. :: $J+T$: juft va toq indekslilar yig'indisi.
+- $P(-1)=(1+2+1)^{2020}=4^{2020}=2^{4040}$ :: Toq darajalilar minus bilan: $J-T$. :: $(-1)^{toq}=-1$.
+- $T=\frac{0-2^{4040}}2=-2^{4039}$ :: Ayirib 2 ga bo'ldik. :: $(J+T)-(J-T)=2T$.
+R B
+C g=lambda N_:sum(c_ for (e_,),c_ in Poly(expand((x**2-2*x+1)**N_),x).terms() if e_%2); assert all(g(q)==-2**(2*q-1) for q in(1,2,3,5)); pick='B' if Rational(0-4**2020,2)==-2**4039 else ''
+V Kichik holat: $(x^2-2x+1)^1$ da toq koeffitsiyent $-2=-2^1$; formula $-2^{2\cdot1-1}$.
+E 2 ga bo'lishni unutib A variantni tanlash.
+B $\frac{P(1)-P(-1)}2=-2^{4039}$
+@5v20
+S Quyida $P(x)$ ko'phadining $Q(x)$ ga bo'linishi ko'rsatilgan. Bo'linishda qoldiq $x^3+x+1$ ga teng. $Q(x)$ va bo'linma $B(x)$ ko'phadlarining darajalari o'zaro teng bo'lsa, $P(x)\cdot Q(x)$ ifodasining eng kichik darajasi nechaga teng?
+O 8::9::10::12
+T qoldiq darajasi
+G Chizmada: bo'linuvchi $P$, bo'luvchi $Q$, bo'linma $B$, qoldiq $x^3+x+1$. $Q$ va $B$ darajalari teng.
+H Qoldiq darajasi bo'luvchi darajasidan kichik bo'lishi kerak.
+M Darajalar qoidasi.
+- $d(Q)>3\Rightarrow d(Q)\ge4$ :: Qoldiq 3-darajali. :: Aks holda bo'lishni davom ettirish mumkin bo'lardi.
+- $d(B)=d(Q)=4$, $d(P)=4+4=8$ :: $P=Q\cdot B+$ qoldiq. :: Qoldiq darajasi 3, u 8-darajali hadga ta'sir qilmaydi.
+- $d(P\cdot Q)=8+4=12$ :: Ko'paytmada darajalar qo'shiladi. :: Eng kichik imkoniyatni oldik.
+R D
+C q=next(d_ for d_ in range(1,20) if d_>3); r=(q+q)+q
+V $Q=x^4$, $B=x^4$: $P=x^8+x^3+x+1$, $PQ$ darajasi 12.
+E $d(Q)=3$ deb olib 9 topish (B variant).
+B $d(Q)=4$, $d(P)=8$; $8+4=12$
+@5v21
+S $P(2x-1)=x^2+2x-1$ ko'phadi berilgan. $P(x)$ ko'phadni $(x-3)$ ga bo'lgandagi qoldig'i nechaga teng?
+O 5::6::7::8
+T Bezu teoremasi, almashtirish
+G $P(3)$ kerak.
+H $2x-1=3$.
+M Argumentni tenglashtirish.
+- $P(3)$ — qoldiq :: Bezu teoremasi. :: $x-3$ ning ildizi 3.
+- $2x-1=3\Rightarrow x=2$ :: Berilgan tenglikda. :: Qavs ichi 3 bo'lishi kerak.
+- $4+4-1=7$ :: Sonlarni o'rniga qo'yib hisobladik. :: $x=2$ ni o'ng tomonga qo'ydik.
+R C
+C r=(x**2+2*x-1).subs(x,solve(2*x-1-3,x)[0])
+V $P(t)=\left(\frac{t+1}2\right)^2+(t+1)-1$; $P(3)=4+4-1=7$.
+E $x=3$ ni to'g'ridan-to'g'ri qo'yib 14 olish.
+B $x=2$; $P(3)=7$
+@5v22
+S Quyidagi ko'phadni bo'lish amali berilgan: $x^{11}-2x^8+x+7$ ko'phadi $x+1$ ga bo'lingan, bo'linma $Q(x)$, qoldiq $A$. Bunga ko'ra, $Q(x)$ ko'phadining koeffitsiyentlari yig'indisi nechaga teng?
+O 2::3::4::5
+T Bezu teoremasi, koeffitsiyentlar yig'indisi
+G $Q(1)$ kerak. Chizmada bo'luvchi $x+1$, qoldiq $A$.
+H Avval $A$ ni toping: $x=-1$.
+M $P(x)=(x+1)Q(x)+A$ ga ikki qiymat qo'yish.
+- $x=-1$: $A=-1-2-1+7=3$ :: Bezu teoremasi. :: $(-1)^{11}=-1$, $(-1)^8=1$.
+- $x=1$: $P(1)=1-2+1+7=7$ :: Koeffitsiyentlar yig'indisi. :: 1 ning darajalari 1.
+- $7=2Q(1)+3\Rightarrow Q(1)=2$ :: Bu savolda so'ralgan kattalikning o'zi. :: $x+1=2$.
+R A
+C q,A_=div(x**11-2*x**8+x+7,x+1,x); r=q.subs(x,1)
+V $2\cdot2+3=7$.
+E $Q(1)$ o'rniga $P(1)$ yoki $A$ ni javob deb olish.
+B $A=3$; $7=2Q(1)+3$; $Q(1)=2$
+@5v23
+S Bosh koeffitsiyenti 1 bo'lgan ikkinchi darajali $P(x)$ ko'phadining doimiy hadi ham, koeffitsiyentlari yig'indisi ham 0 ga teng. Bunga ko'ra, $P(x)$ ko'phadni $(x-2)$ ga bo'lgandagi qoldig'i nechaga teng?
+O $-1$::$-2$::2::1
+T ildizlar, Bezu teoremasi
+G $P(0)=0$ va $P(1)=0$.
+H 0 va 1 — ko'phadning ildizlari.
+M Ildizlar bo'yicha ko'paytuvchilarga ajratish.
+- $P(0)=0$, $P(1)=0$ :: Doimiy had va koeffitsiyentlar yig'indisi. :: Ikki ildiz topildi, daraja 2 — boshqa ildiz yo'q.
+- $P(x)=x(x-1)$ :: Bosh koeffitsiyent 1. :: $a(x-x_1)(x-x_2)$, $a=1$.
+- $P(2)=2\cdot1=2$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: Bezu teoremasi.
+R C
+C r=(x*(x-1)).subs(x,2)
+V $P(x)=x^2-x$: ozod had 0, yig'indi $1-1=0$, $P(2)=4-2=2$.
+E $P(x)=x^2+x$ deb olish: uning koeffitsiyentlari yig'indisi 2.
+B $P(x)=x^2-x$; $P(2)=2$
+@5v24
+S $P(2x+1)=2x^2+k$ ko'phadi berilgan. $P(x+1)$ ko'phadni $(x-2)$ ga bo'lgandagi qoldig'i 6 bo'lsa, $k$ nechaga teng?
+O 2::3::4::5
+T Bezu teoremasi, parametr
+G $x=2$ da $P(x+1)=P(3)=6$.
+H $2x+1=3$.
+M Argumentni tenglashtirish.
+- $P(2+1)=P(3)=6$ :: Qoldiq sharti. :: Bo'luvchining ildizi 2.
+- $2x+1=3\Rightarrow x=1$ :: Berilgan formulada. :: Ikki tenglikdagi $x$ lar har xil.
+- $2+k=6\Rightarrow k=4$ :: $2\cdot1^2=2$. :: Tenglamani yechdik.
+R C
+C r=solve((2*x**2+k).subs(x,1)-6,k)[0]
+V $k=4$: $P(3)=2+4=6$.
+E $x=2$ ni qo'yib $8+k=6$ dan $-2$ topish.
+B $P(3)$; $x=1$; $2+k=6$; $k=4$
+@5v25
+S $P(x-1)+P(x+1)=2x+6$ tengligi berilgan. Bunga ko'ra, $P(x)$ ko'phadining koeffitsiyentlari yig'indisi nechaga teng?
+O 1::2::3::4
+T ko'phadni tiklash
+G O'ng tomon chiziqli, demak $P$ ham chiziqli.
+H $P(x)=ax+b$ deb oling.
+M Noma'lum koeffitsiyentlar usuli.
+- $a(x-1)+b+a(x+1)+b=2ax+2b$ :: Qo'ydik. :: $-a$ va $+a$ yo'qoladi.
+- $2a=2$, $2b=6\Rightarrow a=1,b=3$ :: Koeffitsiyentlarni solishtirdik. :: $P(x)=x+3$.
+- $P(1)=1+3=4$ :: Koeffitsiyentlar yig'indisi. :: $a+b$.
+R D
+C s_=solve(Poly(expand(a*(x-1)+b+a*(x+1)+b-2*x-6),x).coeffs(),[a,b]); r=s_[a]+s_[b]
+V $(x+2)+(x+4)=2x+6$.
+E O'ng tomonga $x=1$ qo'yib 8 olish: u $P(0)+P(2)$.
+B $P(x)=x+3$; $P(1)=4$
+@5v26
+S $(4x^5-3x^4+x^2-2x+1)\cdot(3x^3-5x^2-4x+5)$ ko'paytmasida $x^5$ ning koeffitsiyenti nechaga teng?
+O 25::30::35::40
+T koeffitsiyent, ko'paytma
+G Faqat $x^5$ li hadlar kerak.
+H Ko'rsatkichlari yig'indisi 5 bo'lgan juftliklar.
+M Tanlab ko'paytirish.
+- $4x^5\cdot5=20x^5$ :: $5+0$. :: Ikkinchi qavsning ozod hadi.
+- $-3x^4\cdot(-4x)=12x^5$ :: $4+1$. :: Minusga minus — plus.
+- $x^2\cdot3x^3=3x^5$ :: $2+3$. :: Birinchi qavsda $x^3$ yo'q, shuning uchun $3+2$ juftligi yo'q.
+- $20+12+3=35$ :: Topilgan qiymatlarni qo'shdik. :: O'xshash hadlar.
+R C
+C r=Poly(expand((4*x**5-3*x**4+x**2-2*x+1)*(3*x**3-5*x**2-4*x+5)),x).coeff_monomial(x**5)
+V Juftliklar: (5;0), (4;1), (3;2) — yo'q, (2;3). Boshqasi mumkin emas.
+E $-2x$ ni $x^4$ bilan juftlash: ikkinchi qavsda $x^4$ yo'q.
+B $20+12+3=35$
+@5v27
+S $a_{10}x^{10}+a_9x^9+a_8x^8+\cdots+a_1x+a_0=(x^2+x+1)^3$. Shunga ko'ra, $a_1+a_3+\cdots+a_9$ yig'indisi nechaga teng?
+O 11::13::15::17
+T toq darajali koeffitsiyentlar yig'indisi
+G O'ng tomon 6-darajali, demak $a_{10}=\ldots=a_7=0$. Toq indekslilar yig'indisi kerak.
+H $P(1)$ va $P(-1)$ ni toping.
+M $\frac{P(1)-P(-1)}2$.
+- $P(1)=3^3=27$ :: Hammasining yig'indisi. :: $1+1+1=3$.
+- $P(-1)=(1-1+1)^3=1$ :: Juftlar minus toqlar. :: Toq darajada $-1$ chiqadi.
+- $\frac{27-1}2=13$ :: Toqlar yig'indisi. :: Ayirganda juftlar yo'qoladi.
+R B
+C r=sum(c_ for (e_,),c_ in Poly(expand((x**2+x+1)**3),x).terms() if e_%2)
+V Yoyilma: $x^6+3x^5+6x^4+7x^3+6x^2+3x+1$; $3+7+3=13$.
+E $27:2$ ni yaxlitlash yoki juftlar yig'indisi 14 ni olish.
+B $\frac{27-1}2=13$
+@5v28
+S $K(x)=ax^5-bx^4+2x^3-x^2+3$ ko'phadi $x^2+1$ ga qoldiqsiz bo'linsa, u holda $a+b$ ning qiymatini toping.
+O 3::7::5::6
+T qoldiqsiz bo'linish, almashtirish
+G Qoldiq nol bo'lishi kerak.
+H $x^2=-1$ deb almashtiring.
+M Darajani pasaytirish.
+- $x^2=-1$, $x^3=-x$, $x^4=1$, $x^5=x$ :: Bo'luvchi nol bo'lgandagi munosabat. :: $x^4=(x^2)^2=1$.
+- $ax-b-2x+1+3=(a-2)x+(4-b)$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: $-x^2=+1$.
+- $a=2$, $b=4$, $a+b=6$ :: Qoldiq nol ko'phad. :: Har koeffitsiyent alohida nol bo'lishi kerak.
+R D
+C q=Poly(rem(a*x**5-b*x**4+2*x**3-x**2+3,x**2+1,x),x); s_=solve(q.coeffs(),[a,b]); r=s_[a]+s_[b]
+V $2x^5-4x^4+2x^3-x^2+3=(x^2+1)(2x^3-4x^2+3)$.
+E $x^3$ ni $x$ deb olish.
+B $(a-2)x+(4-b)=0$; $2+4=6$
+@5v29
+S $P(x)$ ko'phadini $(x-a)$ ga bo'lgandagi qoldiq nol bo'lsa, ya'ni $P(a)=0$ bo'lsa, $(x-a)$ ifoda $P(x)$ ko'phadining ko'paytuvchisi deyiladi. $P(x)$ va $Q(x)$ ko'phadlari uchun: $P(1)=P(3)=2$, $Q(x)-x\cdot P(x+2)=2$ tengliklari berilgan. Shunga ko'ra, I. $x+1$, II. $x-1$, III. $x-3$ ko'phadlaridan qaysilari $Q(x)$ ko'phadning ko'paytuvchisi hisoblanadi?
+O Faqat I::Faqat II::I va II::II va III
+T ko'paytuvchi, Bezu teoremasi
+G $Q(-1)$, $Q(1)$, $Q(3)$ nolga tengmi?
+H $Q(x)=x\cdot P(x+2)+2$.
+M Ildizlarni tekshirish.
+- $Q(-1)=-P(1)+2=-2+2=0$ :: I — ko'paytuvchi. :: $-1+2=1$, $P(1)=2$ berilgan.
+- $Q(1)=P(3)+2=4\ne0$ :: II — ko'paytuvchi emas. :: $1+2=3$, $P(3)=2$.
+- $Q(3)=3P(5)+2$ :: $P(5)$ berilmagan, III ni tasdiqlab bo'lmaydi. :: Masalan, $P(x)=2$ bo'lsa $Q(3)=8\ne0$.
+R A
+C p_=2; T=(-1*p_+2==0,1*p_+2==0,3*p_+2==0); pick='A' if T==(True,False,False) else ''
+V $P(x)=2$: $Q(x)=2x+2=2(x+1)$ — faqat $x+1$ ga bo'linadi.
+E $P(1)=2$ dan $x-1$ ko'paytuvchi deb xulosa qilish.
+B $Q(-1)=0$, $Q(1)=4$, $Q(3)$ — noma'lum
+@5v30
+S Bosh koeffitsiyenti 1 bo'lgan uchinchi darajali $P(x)$ va $Q(x)$ uchun $-2$ va 6 umumiy ildizlar. $P(x)-Q(x)$ ning $(x-2)$ ga bo'lgandagi qoldiq 36 bo'lsa, $P(0)-Q(0)$ nechaga teng?
+O 27::$-24$::12::24
+T umumiy ildizlar, Bezu teoremasi
+G $P$ va $Q$ faqat uchinchi ildizi bilan farq qiladi.
+H Ayirmani umumiy ko'paytuvchi orqali yozing.
+M Ko'paytuvchilarga ajratish.
+- $P(x)-Q(x)=(x+2)(x-6)\left((x-p)-(x-q)\right)=k(x+2)(x-6)$ :: $k=q-p$ — son. :: Uchinchi qavslar ayirmasida $x$ yo'qoladi.
+- $x=2$: $k\cdot4\cdot(-4)=36\Rightarrow k=-\frac94$ :: Qoldiq sharti. :: $36:(-16)=-\frac94$.
+- $x=0$: $-\frac94\cdot2\cdot(-6)=27$ :: Bu savolda so'ralgan kattalikning o'zi. :: $2\cdot(-6)=-12$, $-\frac94\cdot(-12)=27$.
+R A
+C q=solve(k*(2+2)*(2-6)-36,k)[0]; r=q*2*(-6)
+V $27:36=\frac{-12}{-16}=\frac34$ — nisbat mos.
+E $k$ ni butun son deb taxmin qilish.
+B $k(x+2)(x-6)$; $-16k=36$; $-12k=27$

@@ -1,0 +1,422 @@
+@8a1
+T ish unumdorligi, kvadrat tenglama
+G Birinchi ishchi soatiga 9 ta ko'p yasaydi, 112 detalni 4 soat tezroq bajaradi. Ikkinchisining unumi kerak.
+H Vaqt = ish : unumdorlik.
+M Vaqtlar farqi bo'yicha tenglama.
+- $\frac{112}x-\frac{112}{x+9}=4$ :: $x$ — ikkinchi ishchining bir soatlik detali. :: Sekin ishchi ko'proq vaqt sarflaydi, shuning uchun uning vaqtidan ayiramiz.
+- $112\cdot9=4x(x+9)\Rightarrow x(x+9)=252$ :: Umumiy maxrajga keltirdik. :: Suratda $112(x+9)-112x=1008$.
+- $12\cdot21=252\Rightarrow x=12$ :: Manfiy ildiz $-21$ yaramaydi. :: Farqi 9 bo'lgan va ko'paytmasi 252 bo'lgan sonlar 12 va 21.
+R D
+C r=[v for v in solve(112/x-112/(x+9)-4,x) if v>0][0]
+V $112:12-112:21=9\frac13-5\frac13=4$ soat.
+E Birinchi ishchining 21 ta detalini javob deb olish.
+B $x(x+9)=252$; $x=12$
+@8a2
+T qismlarga bo'lish, tenglama
+G Uch brigada 114 detal. Ikkinchisi birinchisidan 3 marta ko'p, uchinchisidan 16 ta kam.
+H Birinchi brigadani $x$ deb oling.
+M Bitta noma'lum orqali ifodalash.
+- I: $x$, II: $3x$, III: $3x+16$ :: II uchinchidan 16 ta kam — uchinchi 16 ta ko'p. :: "Kam" so'zini teskari o'girdik.
+- $7x+16=114\Rightarrow x=14$ :: Topilgan qiymatlarni qo'shdik. :: $114-16=98$, $98:7=14$.
+- $3\cdot14+16-14=58-14=44$ :: III va I farqi. :: Savol "birinchisidan nechta ko'proq".
+R C
+C q=solve(7*x+16-114,x)[0]; r=3*q+16-q
+V $14+42+58=114$.
+E "16 ta kam" ni uchinchi brigadaga qo'llab $3x-16$ yozish.
+B $7x+16=114$; $x=14$; $58-14=44$
+@8a3
+T birgalikda ishlash
+G Birinchi usta 12, ikkinchisi 6 soatda bajaradi. Birga necha soat?
+H 1 soatda har biri ishning qancha qismini bajaradi?
+M Unumdorliklarni qo'shish.
+- $\frac1{12}+\frac16=\frac3{12}=\frac14$ :: 1 soatlik umumiy ish. :: Butun ishni 1 deb olamiz; soatiga $\frac1{12}$ va $\frac2{12}$.
+- $1:\frac14=4$ soat :: Butun ish hajmini shu birlikda ifodaladik. :: Har soatda chorak ish — 4 soat.
+R B
+C r=1/(Rational(1,12)+Rational(1,6))
+V 4 soatda: $\frac4{12}+\frac46=\frac13+\frac23=1$.
+E Vaqtlarni qo'shib yoki o'rtachasini (9) olish. Birga vaqt eng tez ustanikidan ham kam bo'ladi.
+B $\frac1{12}+\frac16=\frac14$; 4 soat
+@8a4
+T birgalikda ishlash
+G Birga 20 daqiqa, Sevara yolg'iz 45 daqiqa. Sevinch yolg'iz necha daqiqa?
+H Umumiy unumdorlikdan Sevaranikini ayiring.
+M Unumdorliklar ayirmasi.
+- $\frac1{20}-\frac1{45}=\frac{9-4}{180}=\frac1{36}$ :: Sevinchning bir daqiqalik ishi. :: Birga ish = Sevara + Sevinch.
+- $1:\frac1{36}=36$ :: Butun beda uchun vaqt. :: Har daqiqada $\frac1{36}$ qism.
+R C
+C r=1/(Rational(1,20)-Rational(1,45))
+V $\frac1{45}+\frac1{36}=\frac{4+5}{180}=\frac1{20}$.
+E $45-20=25$ deb vaqtlarni ayirish.
+B $\frac1{20}-\frac1{45}=\frac1{36}$; 36 daqiqa
+@8a5
+T ish unumdorligi, kvadrat tenglama
+G Birinchi usta soatiga 5 ta kam. 250 detalni ikkinchi ustaning 230 detaliga qaraganda 2 soat 20 daqiqa ko'p vaqtda bajaradi.
+H 2 soat 20 daqiqa — $\frac73$ soat.
+M Vaqtlar farqi.
+- $\frac{250}x-\frac{230}{x+5}=\frac73$ :: $x$ — birinchi ustaning unumi. :: Daqiqani soatga o'tkazdik: $20:60=\frac13$.
+- $3(20x+1250)=7x(x+5)\Rightarrow7x^2-25x-3750=0$ :: Umumiy maxraj. :: $250(x+5)-230x=20x+1250$.
+- $x=\frac{25+325}{14}=25$ :: Musbat ildiz. :: $D=625+105000=105625=325^2$.
+R D
+C r=[v for v in solve(250/x-230/(x+5)-Rational(7,3),x) if v>0][0]
+V $250:25=10$ soat, $230:30=7\frac23$ soat, farq $2\frac13$.
+E 2 soat 20 daqiqani 2,2 deb yozish.
+B $\frac{250}x-\frac{230}{x+5}=\frac73$; $x=25$
+@8a6
+T ish unumdorligi, kvadrat tenglama
+G Birinchi ishchi 345 detalga, ikkinchisi 483 detalga ishlaydi; birinchisi 8 soat kam sarflaydi va soatiga 2 ta ko'p yasaydi.
+H Birinchining unumi $x$, ikkinchiniki $x-2$.
+M Vaqtlar farqi.
+- $\frac{483}{x-2}-\frac{345}x=8$ :: Ikkinchi ishchi ko'proq vaqt sarflaydi. :: Katta vaqtdan kichigini ayiramiz.
+- $483x-345x+690=8x(x-2)\Rightarrow8x^2-154x-690=0$ :: Umumiy maxraj. :: $138x+690=8x^2-16x$.
+- $4x^2-77x-345=0\Rightarrow x=\frac{77+107}8=23$ :: Musbat ildiz. :: $D=5929+5520=11449=107^2$.
+R B
+C r=[v for v in solve(483/(x-2)-Rational(345)/x-8,x) if v>2][0]
+V $345:23=15$, $483:21=23$, farq 8 soat.
+E Ikkinchi ishchining 21 tasini belgilash (A variant).
+B $\frac{483}{x-2}-\frac{345}x=8$; $x=23$
+@8a7
+T birgalikda ishlash, nasos
+G Birinchi nasos 4 daqiqada 8 l, ikkinchisi 8 l ni 6 daqiqada haydaydi. 60 l uchun birga vaqt.
+H Har birining 1 daqiqalik suvini toping.
+M Unumdorliklarni qo'shish.
+- $8:4=2$, $8:6=\frac43$ l/daq :: Unumlar. :: "Shu hajmni" — ya'ni yana 8 l.
+- $2+\frac43=\frac{10}3$ l/daq :: Birga. :: $\frac63+\frac43$.
+- $60:\frac{10}3=18$ daqiqa :: Vaqt. :: $60\cdot\frac3{10}$.
+R C
+C r=60/(Rational(8,4)+Rational(8,6))
+V $18\cdot2+18\cdot\frac43=36+24=60$.
+E Vaqtlarni qo'shib $4+6=10$ daqiqada 16 l deb hisoblash.
+B $\frac{10}3$ l/daq; $60:\frac{10}3=18$
+@8a8
+T quvur, kvadrat tenglama
+G Birinchi quvur daqiqasiga 1 l kam. Ikkinchisi 432 l ni birinchisining 552 l idan 6 daqiqa tez to'ldiradi.
+H Ikkinchi quvur unumi $x$, birinchisiniki $x-1$.
+M Vaqtlar farqi.
+- $\frac{552}{x-1}-\frac{432}x=6$ :: Birinchi quvur vaqti ko'proq. :: "Tezroq" — vaqti kam.
+- $120x+432=6x(x-1)\Rightarrow x^2-21x-72=0$ :: 6 ga bo'lib soddalashtirdik. :: $552x-432x+432$.
+- $x=24$ yoki $x=-3$ :: Musbatini olamiz. :: $24\cdot(-3)=-72$, $24-3=21$.
+R D
+C r=[v for v in solve(552/(x-1)-432/x-6,x) if v>1][0]
+V $552:23=24$, $432:24=18$, farq 6 daqiqa.
+E Birinchi quvur unumi 23 ni izlash.
+B $x^2-21x-72=0$; $x=24$
+@8a9
+T birgalikda ishlash, bosqichli ish
+G Birga 8 kun. 2 kun birga ishlab, qolganini Islom 9 kunda tugatdi. Ilhom yolg'iz necha kun?
+H 2 kunda ishning qancha qismi bajarildi?
+M Bajarilgan va qolgan ish.
+- $2\cdot\frac18=\frac14$, qolgani $\frac34$ :: Birga bajarilgan ish. :: Kuniga $\frac18$ qism.
+- Islom: $\frac34:9=\frac1{12}$ :: Bir kunlik unumi. :: U yolg'iz 12 kunda bajaradi.
+- Ilhom: $\frac18-\frac1{12}=\frac1{24}$ :: Ayirma. 24 kun. :: Birga unumdan Islomnikini oldik.
+R D
+C isl=Rational(3,4)/9; r=1/(Rational(1,8)-isl)
+V $\frac2{24}+\frac{11}{12}=\frac1{12}+\frac{11}{12}=1$.
+E Islomning 12 kunini belgilash (A variant).
+B Islom $\frac1{12}$; Ilhom $\frac18-\frac1{12}=\frac1{24}$
+@8a10
+S Bir gilam ustaxonasida ishlovchi usta standart bir gilamni $t$ soatda to'qisa, shogird esa xuddi shu gilamni $t+30$ soatda to'qiy oladi. Ikkisi birgalikda bir gilamni 20 soatda to'qiy olganiga ko'ra, shogird bu gilamni yakka o'zi necha soatda to'qiy oladi? (Rasmda: Usta — $t$ soat, Shogird — $(t+30)$ soat.)
+O 40::50::60::70
+T birgalikda ishlash, kvadrat tenglama
+G Rasmda usta $t$, shogird $t+30$ soat. Birga 20 soat.
+H $\frac1t+\frac1{t+30}=\frac1{20}$.
+M Unumdorliklar tenglamasi.
+- $\frac1t+\frac1{t+30}=\frac1{20}$ :: Unumlar yig'indisi. :: Birga 20 soatda bitta gilam.
+- $20(2t+30)=t(t+30)\Rightarrow t^2-10t-600=0$ :: Umumiy maxraj. :: $40t+600=t^2+30t$.
+- $t=30$ (yoki $-20$) :: Musbat ildiz. :: $30\cdot(-20)=-600$, $30-20=10$.
+- $t+30=60$ :: Shogirdning vaqti. :: Savol usta emas, shogird haqida.
+R C
+C q=[v for v in solve(1/t+1/(t+30)-Rational(1,20),t) if v>0][0]; r=q+30
+V $\frac1{30}+\frac1{60}=\frac3{60}=\frac1{20}$.
+E Ustaning 30 soatini javob deb izlash.
+B $t^2-10t-600=0$; $t=30$; $60$
+@8a11
+T ish unumdorligi, nisbat
+G Anvar Fotihdan 3 marta tez. 3 kun birga, keyin Fotih yana 3 kun yolg'iz.
+H Fotihning bir kunlik ishini 1 qism deb oling.
+M Ishni "qism" larda o'lchash.
+- Fotih 1 qism, Anvar 3 qism, birga kuniga 4 qism :: Tezlik nisbati. :: "3 barobar katta" — 3 marta ko'p ish.
+- $3\cdot4+3\cdot1=15$ qism :: Butun ish hajmini shu birlikda ifodaladik. :: Avval birga 3 kun, keyin Fotih 3 kun.
+- $15:1=15$ kun :: Fotih yolg'iz. :: Kuniga 1 qism bajaradi.
+R C
+C r=3*(1+3)+3*1
+V Fotih 6 kun ishlab 6 qism, Anvar 3 kunda 9 qism: jami 15.
+E Fotihning birga ishlagan 3 kunini unutish.
+B $3\cdot4+3=15$ kun
+@8a12
+S Xonasining to'g'ri to'rtburchak shaklidagi bir xil o'lchamlarga ega ikkita devorini quyida ko'rsatilganidek bo'yagan Dilshod, I. devorni 10 ta teng qismga ajratgandan so'ng, bu qismlarning to'rttasini yakka o'zi 6 soatda bo'yay oladi. Dilshod, II. devorni ishlash tezligini yarmiga tushirib bo'yaganiga ko'ra, II. devorning pushti rangli qismlarini necha soatda bo'yagan?
+O 10::12::14::15
+T ish unumdorligi, yuza, chizmali masala
+G Chizmada I devor 10 ta teng katakka bo'lingan, 4 tasi pushti. II devorda oq uchburchakning asosi — butun pastki tomon, uchi — yuqori tomonda; qolgan ikki burchak pushti.
+H II devorning qancha qismi pushti?
+M Yuza ulushi va tezlik.
+- Oq uchburchak yuzi $\frac12\cdot a\cdot b$ — devorning yarmi :: Demak pushti qism ham $\frac12$ devor. :: Uchburchak va to'rtburchakning asosi va balandligi bir xil. Uchining yuqori tomondagi joyi ahamiyatsiz.
+- $\frac12$ devor — I devordagi 5 ta katak :: Devorlar bir xil o'lchamda. :: 10 katakning yarmi.
+- $6:4=1,5$ soat — bitta katak; tezlik yarim bo'lsa 3 soat :: Tezlik 2 marta kamaysa, vaqt 2 marta ortadi. :: Vaqt va tezlik teskari proporsional.
+- $5\cdot3=15$ soat :: Bu savolda so'ralgan kattalikning o'zi. :: Kataklar soni × bitta katak vaqti.
+R D
+C rate=Rational(4,10)/6; r=Rational(1,2)/(rate/2)
+V Oddiy tezlikda $5\cdot1,5=7,5$ soat, yarim tezlikda $7,5\cdot2=15$.
+E Tezlik yarmiga tushganda vaqtni ham yarmiga tushirish (3,75) yoki pushti qismni 4 katak deb olish (12 — B variant).
+B pushti $=\frac12$ devor $=5$ katak; $5\cdot1,5\cdot2=15$ soat
+A Tezkor: $\frac{0,5}{0,4}\cdot6\cdot2=15$.
+@8a12-2
+T ish unumdorligi, birgalikda ishlash
+G 3 erkak 2 soatda, 4 ayol 3 soatda bir xil ishni bajaradi. 1 erkak va 1 ayol birga necha soatda bajaradi?
+H 1 erkak yolg'iz necha soatda bajaradi?
+M Bir kishining unumini topish.
+- 1 erkak: $3\cdot2=6$ soat, unumi $\frac16$ :: Kishi kamaysa vaqt ortadi. :: 3 kishining 2 soatlik ishi — 6 kishi-soat.
+- 1 ayol: $4\cdot3=12$ soat, unumi $\frac1{12}$ :: Xuddi shunday. :: 12 kishi-soat.
+- $\frac16+\frac1{12}=\frac3{12}=\frac14$ :: Birga 1 soatda chorak ish. :: Unumlar qo'shiladi, vaqtlar emas.
+- $1:\frac14=4$ soat :: Bu savolda so'ralgan kattalikning o'zi. :: Har soatda chorak ish bajarilsa, to'rt soatda tugaydi.
+R D
+C r=1/(Rational(1,3*2)+Rational(1,4*3))
+V 4 soatda erkak $\frac46$, ayol $\frac4{12}$: $\frac23+\frac13=1$.
+E $3+4=7$ kishi va $2+3=5$ soatni qo'shib yuborish.
+B $\frac16+\frac1{12}=\frac14$; 4 soat
+@8a13
+S Bir binoning tashqi fasadini birgalikda bo'yamoqchi bo'lgan uch ishchidan: birinchisi yakka o'zi 22 kunda, ikkinchisi yakka o'zi 44 kunda, uchinchisi yakka o'zi 66 kunda bo'yay oladi. Ishchilarning kunlik ishlash vaqtlari 8 soatdir va birinchi kuni turli sabablarga ko'ra ishchilarning uchovi ham bir xil miqdordagi vaqt davomida ishlay olmaganlar (teng miqdorda vaqt yo'qotganlar). Birinchi kunning oxirida binoning faqat $\frac1{24}$ qismi bo'yalganiga ko'ra, ishchilarning ishlamasdan o'tkazgan vaqti necha soat?
+O 2::3::4::5
+T birgalikda ishlash, vaqt
+G Uch ishchi 22, 44, 66 kunda. Kun 8 soat. Birinchi kuni $\frac1{24}$ qism bajarilgan.
+H To'liq kunda birga qancha ish bajariladi?
+M Rejadagi va haqiqiy ish nisbati.
+- $\frac1{22}+\frac1{44}+\frac1{66}=\frac{6+3+2}{132}=\frac1{12}$ :: To'liq kunlik ish. :: 22, 44, 66 uchun umumiy maxraj 132.
+- $\frac1{24}:\frac1{12}=\frac12$ :: Yarim kunlik ish bajarilgan. :: Ish ikki marta kam — vaqt ham.
+- $8\cdot\frac12=4$ soat ishlangan, $8-4=4$ soat ishlanmagan :: Bu savolda so'ralgan kattalikning o'zi. :: Uchovi bir xil vaqt yo'qotgan.
+R C
+C d_=Rational(1,22)+Rational(1,44)+Rational(1,66); r=8-8*Rational(1,24)/d_
+V 4 soatda: $\frac12\cdot\frac1{12}=\frac1{24}$.
+E Ishlangan va ishlanmagan vaqtni farqlamaslik (bu yerda ular tasodifan teng).
+B kunlik $\frac1{12}$; $\frac1{24}$ — yarim kun; $8-4=4$
+@8a14
+T teskari proporsionallik, birgalikda ishlash
+G Yoshlar 15, 20, 30; tezliklar yoshga teskari proporsional. Birga 12 soat. 30 yoshlisi yolg'iz necha soat?
+H Tezliklar nisbatini toping.
+M Qismlar usuli.
+- $\frac1{15}, \frac1{20}, \frac1{30}\to4:3:2$ :: 60 ga ko'paytirdik. :: Yoshi katta — tezligi kichik.
+- $(4+3+2)\cdot12=108$ qism :: Butun ish hajmini shu birlikda ifodaladik. :: Soatiga 9 qism.
+- $108:2=54$ soat :: 30 yoshli ishchi. :: Uning tezligi 2 qism.
+R D
+C r=Rational((4+3+2)*12,2)
+V $\frac1{27}+\frac1{36}+\frac1{54}=\frac{4+3+2}{108}=\frac1{12}$.
+E Tezliklarni to'g'ri proporsional ($15:20:30$) deb olish.
+B $4:3:2$; $9\cdot12:2=54$
+@8a15
+S Ali bir ishning $\frac13$ qismini bajarganidan so'ng, ishlash tezligi Alining ishlash tezligidan 3 barobar katta bo'lgan Vali, Aliga yordamga keladi. Ikkisi birgalikda qolgan ishni 9 kunda tugatishadi. Vali bu ishni yakka o'zi necha kunda tugata oladi?
+O 10::12::15::18
+T birgalikda ishlash, nisbat
+G Qolgan $\frac23$ ishni Ali va Vali 9 kunda tugatdi. Vali 3 marta tez.
+H Birga kuniga 4 qism.
+M Tezliklar nisbati.
+- $\frac23:9=\frac2{27}$ :: Birga bir kunlik ish. :: $1-\frac13=\frac23$.
+- Vali ulushi $\frac34$: $\frac2{27}\cdot\frac34=\frac1{18}$ :: Ali 1 qism, Vali 3 qism. :: 4 qismdan 3 tasi.
+- 18 kun :: Vali yolg'iz. :: Kuniga $\frac1{18}$ ish.
+R D
+C r=1/(Rational(2,3)/9*Rational(3,4))
+V Ali $\frac1{54}$: $9\left(\frac1{18}+\frac1{54}\right)=\frac12+\frac16=\frac23$.
+E Qolgan ishni 1 deb olib 12 topish (B variant).
+B $\frac23:9\cdot\frac34=\frac1{18}$; 18 kun
+@8a16
+O $\frac23$::$\frac32$::2::3
+T birgalikda ishlash, tenglamalar sistemasi
+G Ali ikkala ishni $a$ soatda, Vali birinchisini ikkinchisidan 6 marta ko'p vaqtda bajaradi. Birga: 9 soat va 4 soat.
+H Vali ikkinchi ishni $v$, birinchisini $6v$ soatda bajarsin.
+M Tenglamalarni ayirish.
+- $\frac1a+\frac1{6v}=\frac19$, $\frac1a+\frac1v=\frac14$ :: Ikki ish uchun tenglamalar. :: Alining unumi ikkalasida bir xil.
+- $\frac1v-\frac1{6v}=\frac5{6v}=\frac14-\frac19=\frac5{36}\Rightarrow v=6$ :: Ayirganda $\frac1a$ yo'qoldi. :: $6v=36$.
+- $\frac1a=\frac14-\frac16=\frac1{12}\Rightarrow a=12$ :: Alining vaqti. :: Ikkinchi tenglamadan.
+- $\frac{6v}a=\frac{36}{12}=3$ :: Bu savolda so'ralgan kattalikning o'zi. :: Vali birinchi ishni 36 soatda bajaradi.
+R D
+C s_=solve([x+y/6-Rational(1,9),x+y-Rational(1,4)],[x,y]); r=(6/s_[y])*s_[x]
+V $\frac1{12}+\frac1{36}=\frac4{36}=\frac19$.
+E Ikkinchi ish vaqti 6 ni birinchisi deb olib $\frac{12}6=2$ topish (C variant).
+B $v=6$, $6v=36$, $a=12$; $36:12=3$
+@8a17
+S Ishlash tezliklari doim o'zgarmas bo'lgan Ali, Vali va G'ani bir kunda mos ravishda 9 m², 10 m² va $x$ m² kafel yotqizadilar. Bu uch kishi bir ishni birgalikda bajarganlarida ishning 36% qismini Ali bajaradi. Ali va G'ani birgalikda 6 soatda bajargan bir ishni Vali yakka o'zi necha soatda bajara oladi?
+O 7,5::9::10::12
+T ish unumdorligi, foiz
+G Unumlar 9, 10, $x$. Alining ulushi 36%.
+H Ulush = o'z unumi : umumiy unum.
+M Ulushdan $x$ ni topish.
+- $\frac9{19+x}=0,36\Rightarrow19+x=25\Rightarrow x=6$ :: Umumiy unum. :: Birga ishlaganda ulushlar unumlarga proporsional.
+- Ali va G'ani: $9+6=15$ :: 6 soatlik ish $15\cdot6=90$ shartli birlik. :: Kun va soat nisbati ikkala tomonda bir xil, qisqaradi.
+- $90:10=9$ soat :: Vali. :: Uning unumi 10.
+R B
+C q=solve(Rational(9)/(19+x)-Rational(36,100),x)[0]; r=(9+q)*6/10
+V $9:25=0,36$; $10\cdot9=15\cdot6$.
+E $x$ ni 36% dan to'g'ridan-to'g'ri 3,6 deb olish.
+B $x=6$; $15\cdot6=10t$; $t=9$
+@8a18
+T sham yonishi, chiziqli tenglama
+G Teng uzunlikdagi shamlar 3 va 4 soatda yonib tugaydi. Qachon biri ikkinchisidan 2 marta uzun?
+H $t$ soatdan keyin har birining qancha qismi qoladi?
+M Qolgan uzunliklar tenglamasi.
+- Qolgan qismlar: $1-\frac t3$ va $1-\frac t4$ :: Uzunlikni 1 deb oldik. :: Birinchi sham soatiga uchdan bir qism qisqaradi.
+- $1-\frac t4=2\left(1-\frac t3\right)$ :: Sekin yonadigani uzunroq qoladi. :: Katta = 2 × kichik.
+- $\frac{2t}3-\frac t4=1\Rightarrow\frac{5t}{12}=1\Rightarrow t=2,4$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: $\frac{8-3}{12}=\frac5{12}$.
+R D
+C r=solve(1-t/4-2*(1-t/3),t)[0]
+V $1-0,8=0,2$ va $1-0,6=0,4$: 2 marta.
+E Tez yonadigan shamni uzun deb olish.
+B $1-\frac t4=2\left(1-\frac t3\right)$; $t=2,4$
+@8a19
+T birgalikda ishlash, bosqichli ish
+G Birga 12 soat. 4 soatdan keyin Elyor qolganini 32 soatda tugatdi. Usta yolg'iz necha soat?
+H 4 soatda ishning qancha qismi bajarildi?
+M Qolgan ish → Elyor → usta.
+- $4\cdot\frac1{12}=\frac13$, qolgani $\frac23$ :: Birga bajarilgani. :: Soatiga $\frac1{12}$.
+- Elyor: $\frac23:32=\frac1{48}$ :: Bir soatlik unumi. :: U yolg'iz 48 soatda yasaydi.
+- Usta: $\frac1{12}-\frac1{48}=\frac3{48}=\frac1{16}$ :: 16 soat. :: Umumiy unumdan Elyornikini ayirdik.
+R B
+C e_=Rational(2,3)/32; r=1/(Rational(1,12)-e_)
+V $\frac4{16}+\frac{36}{48}=\frac14+\frac34=1$.
+E Elyorning 48 soatini yoki qolgan 8 soatni aralashtirish.
+B Elyor $\frac1{48}$; usta $\frac1{16}$; 16 soat
+@8a20
+T birgalikda ishlash, bosqichli ish
+G Ali 10, Vali 20 kunda. Ali 4 kun yolg'iz, keyin birga.
+H 4 kunda Ali qancha qismini artadi?
+M Qolgan ish : umumiy unum.
+- $4\cdot\frac1{10}=\frac25$, qolgani $\frac35$ :: Alining ishi. :: Kuniga o'ndan bir.
+- $\frac1{10}+\frac1{20}=\frac3{20}$ :: Birga unum. :: $\frac2{20}+\frac1{20}$.
+- $\frac35:\frac3{20}=4$ kun :: Qolgan ish. :: $\frac35\cdot\frac{20}3$.
+R C
+C r=(1-Rational(4,10))/(Rational(1,10)+Rational(1,20))
+V Ali 8 kun: $\frac8{10}$, Vali 4 kun: $\frac4{20}$; jami 1.
+E Jami 8 kunni yoki qolgan 6 kunni (Ali yolg'iz) belgilash.
+B $\frac35:\frac3{20}=4$
+@8a21
+T birgalikda ishlash, kvadrat tenglama
+G Birinchi mashina 18 daqiqa tez, birga 12 daqiqa. Ikkinchi mashinaning vaqti?
+H Birinchisi $x$, ikkinchisi $x+18$.
+M Unumdorliklar tenglamasi.
+- $\frac1x+\frac1{x+18}=\frac1{12}$ :: Birga ishlaganda unumdorliklar qo'shiladi. :: Unumlar qo'shiladi.
+- $12(2x+18)=x(x+18)\Rightarrow x^2-6x-216=0$ :: Umumiy maxraj. :: $24x+216=x^2+18x$.
+- $x=18$, $x+18=36$ :: Ikkinchi mashina. :: $18\cdot(-12)=-216$, $18-12=6$.
+R D
+C q=[v for v in solve(1/x+1/(x+18)-Rational(1,12),x) if v>0][0]; r=q+18
+V $\frac1{18}+\frac1{36}=\frac3{36}=\frac1{12}$.
+E Birinchi mashinaning 18 daqiqasini belgilash (A variant).
+B $x^2-6x-216=0$; $18$ va $36$
+@8a22
+T kompyuter-soat, qolgan ish
+G 15 kompyuter 8 soatda bajaradi. 2 soatdan keyin bir qismi buzilib, qolganlari 10 soatda tugatdi.
+H Butun ishni kompyuter-soatlarda o'lchang.
+M Ish hajmi = soni × vaqt.
+- $15\cdot8=120$ kompyuter-soat :: Butun ish hajmini shu birlikda ifodaladik. :: Bitta kompyuterning bir soatlik ishi — 1 birlik.
+- $120-15\cdot2=90$ :: Qolgan ish. :: 2 soatda 30 birlik bajarilgan.
+- $90:10=9$ kompyuter ishlagan, $15-9=6$ tasi buzilgan :: Bu savolda so'ralgan kattalikning o'zi. :: Savol buzilganlar soni haqida.
+R C
+C r=15-Rational(15*8-15*2,10)
+V $30+9\cdot10=120$.
+E Ishlagan 9 tani belgilash (D variant).
+B $120-30=90$; $90:10=9$; $15-9=6$
+@8a23
+T foiz, ish unumi
+G 5760 namuna 3 haftada. Soatlik unum har hafta 60% ga oshadi. 1-hafta: 3000 ta, 40 soat; 3-hafta: 5 soat.
+H 1-haftadagi soatlik unumni toping.
+M Unum × vaqt.
+- $3000:40=75$; $75\cdot1,6=120$; $120\cdot1,6=192$ :: Uch haftaning soatlik unumlari. :: 60% oshish — 1,6 ga ko'paytirish.
+- 3-hafta: $192\cdot5=960$ ta :: Tekshirilgan namuna. :: Unum × soat.
+- 2-hafta: $5760-3000-960=1800$ ta, $1800:120=15$ soat :: Bu savolda so'ralgan kattalikning o'zi. :: Qolgan namunalarni unumga bo'ldik.
+R C
+C v=Rational(3000,40); r=(5760-3000-v*Rational(256,100)*5)/(v*Rational(16,10))
+V $40>15>5$ — vaqt kamayib borgan, shartga mos.
+E 3-hafta unumini $75\cdot2,2$ deb olish (60% ni ikki marta qo'shish).
+B $75; 120; 192$; $1800:120=15$
+@8a24
+T birgalikda ishlash, sistema
+G Ahmad+Mahmud 12, Mahmud+Ali 8, Ahmad+Ali 6 kun. Ahmad yolg'iz?
+H Uchala juftlik unumini qo'shing.
+M Yig'indidan ayirish.
+- $\frac1{12}+\frac16-\frac18=\frac{2+4-3}{24}=\frac18$ :: Ahmad qatnashgan ikki juftdan uchinchisini ayirdik. :: $(A+M)+(A+L)-(M+L)=2A$.
+- $2A=\frac18\Rightarrow A=\frac1{16}$ :: Ahmadning unumi. :: 2 ga bo'ldik.
+- 16 kun :: Bu savolda so'ralgan kattalikning o'zi. :: Kuniga o'n oltidan bir qism.
+R D
+C r=2/(Rational(1,12)+Rational(1,6)-Rational(1,8))
+V $M=\frac1{12}-\frac1{16}=\frac1{48}$, $L=\frac16-\frac1{16}=\frac5{48}$; $M+L=\frac6{48}=\frac18$.
+E $2A$ ni $A$ deb olib 8 kun topish.
+B $2A=\frac1{12}+\frac16-\frac18=\frac18$; 16 kun
+@8a25
+T unumlar nisbati, kishi-kun
+G 1 usta = 3 kalfa = 8 shogird. 5 usta va 6 kalfa 15 kunda. 3 kalfa va 7 shogird necha kunda?
+H Hammani bitta birlikda yozing: 24 ni tanlang.
+M Umumiy birlik (EKUK).
+- Usta 24, kalfa 8, shogird 3 birlik :: 3 va 8 ga bo'linadigan son 24. :: $24=3\cdot8=8\cdot3$.
+- $(5\cdot24+6\cdot8)\cdot15=168\cdot15=2520$ :: Buyurtma hajmi. :: Kunlik unum × kunlar.
+- $3\cdot8+7\cdot3=45$, $2520:45=56$ kun :: Bu savolda so'ralgan kattalikning o'zi. :: Yangi guruh unumiga bo'ldik.
+R D
+C r=Rational((5*24+6*8)*15,3*8+7*3)
+V $45\cdot56=2520$.
+E 1 usta = 3 kalfa bo'lsa, kalfa ustadan 3 marta kuchli deb teskari tushunish.
+B $168\cdot15=45t$; $t=56$
+@8a26
+S Bir fabrikada ishlab chiqarilgan mahsulotlar ikkita yuklash lentasi yordamida yuk mashinalariga yuklanadi. Bir yuk mashinasi birinchi yuklash lentasi yordamida $x$ soatda, ikkinchi yuklash lentasi yordamida esa $y$ soatda yuklanadi. $x$ va $y$ orasida quyidagi bog'lanish mavjud: $(3x+8)y=15x+23y$. Shunga ko'ra, ikkala yuklash lentasi birgalikda ishlasa, 4 ta yuk mashinasini necha soatda yuklay oladi?
+O 12::16::20::24
+T birgalikda ishlash, ifoda almashtirish
+G Birga bitta mashina uchun vaqt $\frac{xy}{x+y}$.
+H Tenglikdan $\frac{xy}{x+y}$ ni ajrating.
+M Berilgan bog'lanishni soddalashtirish.
+- $3xy+8y=15x+23y\Rightarrow3xy=15(x+y)$ :: Qavsni ochib yig'dik. :: $23y-8y=15y$.
+- $\frac{xy}{x+y}=5$ :: Bitta mashina uchun birga vaqt. :: $\frac1x+\frac1y=\frac{x+y}{xy}=\frac15$.
+- $4\cdot5=20$ soat :: 4 ta mashina. :: Ish 4 marta ko'p.
+R C
+C yy=solve((3*x+8)*y-15*x-23*y,y)[0]; r=simplify(4*x*yy/(x+yy))
+V $x=y=10$: $38\cdot10=380=150+230$; birga 5 soat.
+E $x$ va $y$ ni alohida topishga urinish — ular bir qiymatli emas.
+B $3xy=15(x+y)$; $\frac{xy}{x+y}=5$; $20$
+@8a27
+T kishi-kun, arifmetik ketma-ketlik
+G 13 ishchi boshladi, har 3 kunda 2 tadan ketdi, ish 18 kun davom etdi. Hammasi 6 kunda tugashi uchun yana nechta ishchi kerak?
+H 18 kun — 6 ta uch kunlik.
+M Kishi-kunlarni hisoblash.
+- Ishchilar: 13, 11, 9, 7, 5, 3 — har biri 3 kundan :: $18:3=6$ ta davr. :: Har davr oxirida 2 kishi ketadi.
+- $(13+11+9+7+5+3)\cdot3=48\cdot3=144$ kishi-kun :: Butun ish hajmini shu birlikda ifodaladik. :: 24 kg hamma uchun bir xil, u qisqaradi.
+- $144:6=24$ ishchi, $24-13=11$ :: Qo'shimcha ishchilar. :: Savol jami emas, qo'shimcha haqida.
+R D
+C r=Rational(3*sum(range(3,14,2)),6)-13
+V $24\cdot6=144$.
+E Birinchi 3 kunda 11 kishi ishlagan deb boshlash.
+B $48\cdot3=144$; $24-13=11$
+@8a28
+S Bir bosmaxonada bir xil turdagi testlar to'plamini chop etadigan uch xil turdagi mashina mavjud. Ushbu mashinalarning bir kunlik ishlab chiqarish hajmi quyidagi jadvalda keltirilgan: 1-mashina — 1500, 2-mashina — 3000, 3-mashina — $x$. Agar 1-mashinaning quvvati 20% ga oshirilsa, 2-mashinaning quvvati 10% ga oshirilsa, 3-mashinaning quvvati esa 30% ga kamaytirilsa, umumiy kunlik ishlab chiqarish hajmi o'zgarmasa, $x$ ning qiymati nechaga teng?
+O 1400::1800::2000::2200
+T foiz, jadval, tenglama
+G Jadvalda: 1500, 3000, $x$. O'zgarishlar +20%, +10%, −30%; jami o'zgarmaydi.
+H Oshgan miqdor kamaygan miqdorga teng.
+M O'zgarishlar balansi.
+- $1500\cdot0,2=300$, $3000\cdot0,1=300$ :: Oshgan qism. :: Har foiz o'z mashinasidan.
+- $0,3x=300+300$ :: Kamaygan qism shunga teng. :: Aks holda jami o'zgarib qolardi.
+- $x=2000$ :: Bu savolda so'ralgan kattalikning o'zi. :: $600:0,3$.
+R C
+C r=solve(1500*Rational(12,10)+3000*Rational(11,10)+x*Rational(7,10)-4500-x,x)[0]
+V $1800+3300+1400=6500=1500+3000+2000$.
+E $20+10-30=0$ bo'lgani uchun $x$ ixtiyoriy deb o'ylash.
+B $0,3x=600$; $x=2000$
+@8a29
+T birgalikda ishlash, sistema
+G 1-qavatni Jamil 21, 2-qavatni Temur 28 daqiqada. Birga ikkala qavat 23 daqiqada. 2-qavatni birga necha daqiqada?
+H Qavatlar har xil kattalikda bo'lishi mumkin.
+M Tezliklarni $j$ va $t$ deb belgilash.
+- 1-qavat $=21j$, 2-qavat $=28t$ :: Ish = tezlik × vaqt. :: $j$, $t$ — bir daqiqalik tozalash.
+- $21j+28t=23(j+t)\Rightarrow5t=2j$ :: Birga ikki qavat. :: $28t-23t=5t$, $23j-21j=2j$.
+- $\frac{28t}{j+t}=\frac{28t}{2,5t+t}=8$ :: 2-qavat birga. :: $j=2,5t$.
+R B
+C j=solve(21*x+28*y-23*(x+y),x)[0]; r=simplify(28*y/(j+y))
+V 1-qavat birga: $\frac{21\cdot2,5}{3,5}=15$; $15+8=23$.
+E Qavatlarni teng deb olib $\frac{21\cdot28}{49}=12$ topish.
+B $5t=2j$; $\frac{28t}{3,5t}=8$
+@8a30
+T birgalikda ishlash, kvadrat tenglama
+G Komila $x$ kun, Lobar $x-4$, Muattar $2x$. Birga 4 kun.
+H Uch unumni qo'shing.
+M Unumdorliklar tenglamasi.
+- $\frac1x+\frac1{x-4}+\frac1{2x}=\frac14$ :: Birga ishlaganda unumdorliklar qo'shiladi. :: $x>4$ bo'lishi kerak.
+- $\frac3{2x}+\frac1{x-4}=\frac14\Rightarrow4(5x-12)=2x(x-4)$ :: Umumiy maxraj $2x(x-4)$. :: $3(x-4)+2x=5x-12$.
+- $x^2-14x+24=0\Rightarrow x=12$ (2 yaramaydi) :: $x=2$ da Lobar vaqti manfiy. :: $12\cdot2=24$, $12+2=14$.
+- $2x=24$ :: Muattar. :: Savol Muattar haqida.
+R D
+C q=[v for v in solve(1/x+1/(x-4)+1/(2*x)-Rational(1,4),x) if v>4][0]; r=2*q
+V $\frac1{12}+\frac18+\frac1{24}=\frac{2+3+1}{24}=\frac14$.
+E Komilaning 12 kunini belgilash (B variant).
+B $x^2-14x+24=0$; $x=12$; $24$

@@ -1,0 +1,405 @@
+@9v1
+T uzoqlashish, tezlik
+G Bir nuqtadan qarama-qarshi tomonga 35 va 25 km/soat, 4 soat.
+H Har soatda oraliq qanchaga oshadi?
+M Uzoqlashish tezligi.
+- $35+25=60$ km/soat :: Uzoqlashish tezligi. :: Biri chapga, biri o'ngga — masofalar qo'shiladi.
+- $60\cdot4=240$ km :: Oraliq. :: Boshida oraliq 0 edi.
+R D
+C r=(35+25)*4
+V $35\cdot4+25\cdot4=140+100=240$.
+E Tezliklarni ayirib 40 olish (A variant).
+B $(35+25)\cdot4=240$
+@9v2
+T poyezd uzunligi
+G Tezlik 100 m/s, ko'prik 250 m, 4 soniyada to'liq o'tadi.
+H Poyezd oldi ko'prikka kirgandan dumi chiqquncha qancha yuradi?
+M Yo'l = ko'prik + poyezd.
+- $100\cdot4=400$ m :: Bosib o'tilgan yo'l. :: Tezlik × vaqt.
+- $400-250=150$ m :: Poyezd uzunligi. :: To'liq o'tish uchun poyezd o'z uzunligini ham yuradi.
+R B
+C r=100*4-250
+V $\frac{250+150}{100}=4$.
+E Yo'lni faqat ko'prik uzunligi deb olish.
+B $L=400-250=150$
+@9v3
+S Rasmda ko'rsatilgan ikki yuguruvchi bir vaqtda bir xil yo'nalishda harakatni boshlaydi. A nuqtadagi yuguruvchi B nuqtadagi yuguruvchini necha daqiqadan keyin quvib yetadi? (Rasmda: $AB=315$ m, A dan 60 m/min, B dan 25 m/min.)
+O 4::5::7::9
+T quvib yetish, chizmali masala
+G Chizmada $AB=315$ m, tezliklar 60 va 25 m/min.
+H Oraliq har daqiqada qanchaga qisqaradi?
+M Quvib yetish vaqti = oraliq : tezliklar farqi.
+- $60-25=35$ m/min :: Yaqinlashish tezligi. :: Bir yo'nalishda — ayiramiz.
+- $315:35=9$ daqiqa :: Quvib yetish. :: $35\cdot9=315$.
+R D
+C r=Rational(315,60-25)
+V $60\cdot9=540=315+225$.
+E Tezliklarni qo'shib $315:85$ hisoblash.
+B $315:(60-25)=9$
+@9v4
+T daryo harakati, borib-qaytish
+G Oqim bo'yicha 18, qarshi 6 km/soat, jami 8 soat.
+H Masofani $s$ deb oling.
+M Vaqtlar yig'indisi.
+- $\frac s{18}+\frac s6=8$ :: Borish va qaytish. :: Masofa bir xil.
+- $\frac{4s}{18}=8\Rightarrow s=36$ :: $\frac s6=\frac{3s}{18}$. :: $8\cdot18:4$.
+R C
+C r=solve(x/18+x/6-8,x)[0]
+V $36:18+36:6=2+6=8$.
+E O'rtacha tezlik 12 bilan $12\cdot4=48$ olish.
+B $\frac{4s}{18}=8$; $s=36$
+@9v5
+S Rasmda ko'rsatilgan ikki harakatlanuvchi bir vaqtda bir-biriga qarab harakatlanganda 8 soatdan keyin uchrashadilar. Agar ular bir vaqtda bir xil yo'nalishda harakatlanganlarida, tezroq harakatlanuvchi ikkinchisini necha soatdan keyin quvib yetardi? (Rasmda: $V_1=15$ km/soat, $V_2=7$ km/soat.)
+O 8::14::17::22
+T uchrashish, quvib yetish, chizmali masala
+G Chizmada $V_1=15$, $V_2=7$ km/soat. Bir-biriga qarab 8 soatda uchrashadi.
+H Avval oraliqni toping.
+M Uchrashish → masofa → quvib yetish.
+- $(15+7)\cdot8=176$ km :: Boshlang'ich oraliq. :: Bir-biriga qarab — tezliklar qo'shiladi.
+- $15-7=8$ km/soat :: Bir yo'nalishda. :: Oraliq soatiga 8 km ga qisqaradi.
+- $176:8=22$ soat :: Quvib yetish. :: Masofa o'sha.
+R D
+C r=Rational((15+7)*8,15-7)
+V $15\cdot22-7\cdot22=176$.
+E Ikkala holda bitta tezlikni ishlatish.
+B $176:8=22$
+@9v6
+T harakat, sistema
+G Tezlik +10 bo'lsa 0,5 soat erta, −20 bo'lsa 1,5 soat kech. Masofa?
+H $s=vt$; ikki shartni ham $vt$ ga tenglang.
+M Chiziqli sistema.
+- $(v+10)(t-0,5)=vt\Rightarrow10t-0,5v=5$ :: Birinchi shart. :: $vt$ ikkala tomondan yo'qoladi.
+- $(v-20)(t+1,5)=vt\Rightarrow1,5v-20t=30$ :: Ikkinchi shart. :: 30 daqiqa $=0,5$ soat.
+- $v=20t-10$; $30t-15-20t=30\Rightarrow t=4,5$, $v=80$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: Birinchi tenglamadan $v$ ni qo'ydik.
+- $80\cdot4,5=360$ km :: Shu yerdan yo'l uzunligi topiladi. :: $s=vt$.
+R C
+C s_=solve([(x+10)*(t-Rational(1,2))-x*t,(x-20)*(t+Rational(3,2))-x*t],[x,t],dict=True)[0]; r=s_[x]*s_[t]
+V $90\cdot4=360$, $60\cdot6=360$.
+E Ishoralarni almashtirib, tezlik oshganda vaqtni ham oshirish.
+B $v=80$, $t=4,5$; $s=360$
+@9v7
+T poyezd uzunligi, sistema
+G Svetofordan 6 s da, 240 m tunneldan 24 s da o'tadi. 160 m bekat yonidan?
+H Svetofordan o'tish — poyezdning o'z uzunligini yurishi.
+M $L=6v$.
+- $L=6v$ :: Svetofor — nuqta. :: Poyezd faqat o'z uzunligini yuradi.
+- $240+6v=24v\Rightarrow v=\frac{240}{18}=\frac{40}3$ m/s :: Tunnel. :: 240 m ni $24-6=18$ s da yurgan.
+- $160:\frac{40}3=12$, $12+6=18$ s :: Bekat. :: Bekat uzunligi va o'z uzunligi.
+R C
+C v_=Rational(240,24-6); r=160/v_+6
+V $L=80$ m; $(160+80):\frac{40}3=18$.
+E 12 ga 6 ni qo'shmaslik.
+B $240\to18$ s; $160\to12$ s; $12+6=18$
+@9v8
+S A va B shaharlari orasidagi masofa 180 km. A shahardan poyezd, B shahardan esa elektropoyezd yo'lga tushdi. Ular A shahardan 120 km uzoqlikda uchrashdi. Agar poyezdning tezligi 80 km/soat bo'lsa, elektropoyezdning tezligini aniqlang.
+O 30 km/soat::40 km/soat::60 km/soat::80 km/soat
+T uchrashma harakat, chizmali masala
+G Chizmada $AB=180$ km. Uchrashuv A dan 120 km da, poyezd 80 km/soat.
+H Uchrashguncha vaqt ikkalasi uchun bir xil.
+M Vaqtlar tengligi.
+- $120:80=1,5$ soat :: Poyezd vaqti. :: U A dan 120 km yurgan.
+- $180-120=60$ km :: Elektropoyezd yo'li. :: Qolgan qism.
+- $60:1,5=40$ km/soat :: Tezligi. :: Vaqt bir xil — bir vaqtda chiqqan.
+R B
+C r=Rational(180-120)/Rational(120,80)
+V $120:60=80:40=2$.
+E 120 km ni elektropoyezd yo'li deb olish.
+B $1,5$ soat; $60:1,5=40$
+@9v9
+T daryo harakati, kvadrat tenglama
+G 80 km, borib-kelish 8 soat 20 daqiqa, oqim 4 km/soat.
+H 8 soat 20 daqiqa — $\frac{25}3$ soat.
+M Vaqtlar yig'indisi.
+- $\frac{80}{v+4}+\frac{80}{v-4}=\frac{25}3$ :: Oqim bo'yicha va qarshi. :: $20:60=\frac13$.
+- $480v=25(v^2-16)\Rightarrow5v^2-96v-80=0$ :: Soddalashtirdik. :: $160v\cdot3=480v$; 5 ga bo'ldik.
+- $v=\frac{96+104}{10}=20$ :: Musbat ildiz. :: $D=9216+1600=10816=104^2$.
+R B
+C r=[v for v in solve(80/(x+4)+80/(x-4)-Rational(25,3),x) if v>4][0]
+V $80:24+80:16=3\frac13+5=8\frac13$.
+E 8 soat 20 daqiqani 8,2 deb yozish.
+B $5v^2-96v-80=0$; $v=20$
+@9v10
+T harakat, vaqtlar farqi
+G Qayiq 12 km/soat, kema 0,5 soat keyin 20 km/soat bilan chiqib, 1,5 soat oldin yetgan.
+H Kema necha soat kam yurgan?
+M Vaqtlar farqi.
+- $0,5+1,5=2$ soat :: Yurish vaqtlari farqi. :: Keyin chiqqan va oldin kelgan — farqlar qo'shiladi.
+- $\frac s{12}-\frac s{20}=2\Rightarrow\frac{2s}{60}=2$ :: Shartdagi bog'lanishdan tenglama tuzib, uni soddalashtirdik. :: $\frac{5s-3s}{60}$.
+- $s=60$ km :: Shu yerdan yo'l uzunligi topiladi. :: $2\cdot60:2$.
+R B
+C r=solve(x/12-x/20-2,x)[0]
+V $60:12=5$, $60:20=3$, farq 2.
+E Farqni $1,5-0,5=1$ deb olish.
+B $\frac s{30}=2$; $s=60$
+@9v11
+T quvib yetish, sakrashlar
+G Oraliq 30 m. It sakrashi 2 m, tulkiniki 1 m; it 2 marta sakraganda tulki 3 marta sakraydi.
+H Bir xil vaqtda har biri necha metr yuradi?
+M Bir "tsikl"dagi yo'llar.
+- It: $2\cdot2=4$ m, tulki: $3\cdot1=3$ m :: Bir tsikl. :: Vaqt birligi — itning 2 sakrashi.
+- $4-3=1$ m ga yaqinlashadi, $30:1=30$ tsikl :: Quvib yetish. :: Har tsiklda oraliq 1 m qisqaradi.
+- $30\cdot4=120$ m :: Itning yo'li — A dan masofa. :: It A nuqtadan boshlagan.
+R C
+C r=Rational(30,2*2-3*1)*4
+V Tulki $90$ m yuradi: $30+90=120$.
+E Tulkining 90 m yo'lini belgilash (A variant).
+B $4:3$; 30 tsikl; $120$ m
+@9v12
+T harakat, kechikishni qoplash
+G 840 km, yarmida 0,5 soat to'xtab, qolganida 2 km/soat tez yurgan (o'z vaqtida yetgan). Umumiy vaqt?
+H Ikkinchi yarmida tejalgan vaqt 0,5 soat.
+M Vaqtlar farqi.
+- $\frac{420}v-\frac{420}{v+2}=\frac12$ :: Tejalgan vaqt to'xtashni qoplagan. :: "Ma'lum vaqt ichida o'tishi kerak edi" — reja bajarilgan.
+- $v(v+2)=1680\Rightarrow v=40$ :: $40\cdot42=1680$. :: $420\cdot2\cdot2$.
+- $840:40=21$ soat :: Rejadagi vaqt = haqiqiy vaqt. :: To'xtash ham shu 21 soat ichida.
+R A
+C q=[v for v in solve(420/x-420/(x+2)-Rational(1,2),x) if v>0][0]; r=840/q
+V $10,5+0,5+10=21$.
+E To'xtash vaqtini 21 ga yana qo'shish.
+B $v=40$; $840:40=21$
+@9v13
+T harakat, to'g'ri to'rtburchak
+G Perimetr 400 m, qisqa tomon 60 m. Qisqa tomonlarda tezlik 5 m/s kam; ikki qisqa tomon jami 8 s.
+H Qisqa tomondagi tezlikni toping.
+M Tomonlar bo'yicha vaqt.
+- $2\cdot60:8=15$ m/s :: Qisqa tomonlardagi tezlik. :: Ikki qisqa tomon — 120 m.
+- $15+5=20$ m/s, uzun tomonlar $400-120=280$ m :: Uzun tomonlar. :: Uzun tomonda tezroq.
+- $280:20=14$ s, $14+8=22$ s :: To'liq aylana. :: Ikki qism vaqti.
+R B
+C r=8+Rational(400-120)/(Rational(120,8)+5)
+V $120+280=400$; $8+14=22$.
+E Uzun tomonda tezlikni $15-5=10$ deb olish.
+B $15$ va $20$ m/s; $8+14=22$
+@9v14
+S Bir avtomobil $A$ nuqtadan o'zgarmas tezlik bilan yo'lga chiqib $B$ nuqtaga 8 soatda yetib bordi. Vaqt yo'qotmasdan xuddi shu tezlikda $B$ nuqtadan ortga qaytib, $C$ nuqtaga 2 soatda yetib keldi. Bunga ko'ra, $\frac{|BC|}{|AC|}$ nisbati nechaga teng?
+O $\frac16$::$\frac15$::$\frac14$::$\frac13$
+T harakat, nisbat, chizmali masala
+G Chizmada C nuqta A va B orasida. $AB$ — 8 soat, $BC$ — 2 soat.
+H Tezlik o'zgarmas — masofalar vaqtlarga proporsional.
+M Vaqtlar nisbati.
+- $BC=2v$, $AB=8v$ :: Masofalar. :: Bir xil tezlik.
+- $AC=8v-2v=6v$ :: C orada. :: Chizmada $AC+CB=AB$.
+- $\frac{BC}{AC}=\frac{2v}{6v}=\frac13$ :: Birini ikkinchisiga bo'lib, nisbatni topdik. :: $v$ qisqaradi.
+R D
+C r=Rational(2,8-2)
+V $6v+2v=8v$.
+E $\frac{BC}{AB}=\frac14$ ni olish (C variant).
+B $\frac2{8-2}=\frac13$
+@9v15
+T harakat, nisbat
+G 600 km. Birinchi poyezd 3 soat oldin yetadi. Bir xil vaqtda 250 va 200 km o'tishadi.
+H Tezliklar nisbati 5:4.
+M Nisbat va vaqtlar farqi.
+- $250:200=5:4$, $v_1=5k$, $v_2=4k$ :: Bir xil vaqtda yo'llar nisbati — tezliklar nisbati. :: $v=\frac st$, $t$ bir xil.
+- $\frac{600}{4k}-\frac{600}{5k}=3\Rightarrow\frac{30}k=3$ :: Vaqtlar farqi. :: $150-120=30$.
+- $k=10$, $v_1=50$ km/soat :: Birinchi poyezd. :: $5\cdot10$.
+R D
+C q=solve(600/(4*k)-600/(5*k)-3,k)[0]; r=5*q
+V $600:50=12$, $600:40=15$, farq 3.
+E Ikkinchi poyezdning 40 ini belgilash (C variant).
+B $\frac{30}k=3$; $v_1=50$
+@9v16
+O 12 va 42::15 va 45::14 va 44::10 va 40
+T harakat, kvadrat tenglama
+G Suv yo'li 80,5 km, temiryo'l 66 km. Poyezd 4 soat keyin chiqib, 15 daqiqa oldin yetadi, tezligi 30 km/soat ko'p.
+H Yurish vaqtlari farqi necha soat?
+M Vaqtlar farqi.
+- $4+0,25=4,25$ soat :: Kema shuncha ko'p yurgan. :: Keyin chiqqan va oldin yetgan — farqlar qo'shiladi.
+- $\frac{80,5}x-\frac{66}{x+30}=4,25$ :: $x$ — kema tezligi. :: Yo'llar har xil uzunlikda.
+- $17x^2+452x-9660=0\Rightarrow x=\frac{-452+928}{34}=14$ :: Poyezd 44. :: 4 ga ko'paytirib soddalashtirdik; $D=204304+656880=861184=928^2$.
+R C
+C q=[v for v in solve(Rational(161,2)/x-66/(x+30)-Rational(17,4),x) if v>0][0]; pick={l:q==v for l,v in zip('ABCD',(12,15,14,10))}
+V $80,5:14=5,75$; $66:44=1,5$; farq $4,25$.
+E Vaqtlar farqini $4-0,25=3,75$ deb olish.
+B $5,75-1,5=4,25$; 14 va 44
+@9v17
+T harakat, kechikishni qoplash
+G 240 km, o'rtasida 30 daqiqa to'xtab, tezlikni 20 km/soat oshirgan va o'z vaqtida yetgan. Ikkinchi yarmi vaqti?
+H Tejalgan vaqt 0,5 soat.
+M Vaqtlar farqi.
+- $\frac{120}v-\frac{120}{v+20}=\frac12$ :: Ikkinchi yarmida. :: To'xtash qoplangan.
+- $v(v+20)=4800\Rightarrow v=60$ :: $60\cdot80=4800$. :: $120\cdot20\cdot2$.
+- $120:80=1,5$ soat :: Ikkinchi yarmi. :: Yangi tezlik 80.
+R A
+C q=[v for v in solve(120/x-120/(x+20)-Rational(1,2),x) if v>0][0]; r=120/(q+20)
+V $120:60=2$, $1,5+0,5=2$.
+E Rejadagi 2 soatni belgilash (B variant).
+B $v=60$; $120:80=1,5$
+@9v18
+T uchrashma harakat, tenglama
+G Bir xil $v$ tezlikda o'rtadagi C da 5,5 soatda uchrashadi. Biri 10 km/soat oshirsa, C dan 25 km narida uchrashadi.
+H Ikkinchi holatda biri ikkinchisidan necha km ko'p yuradi?
+M Yo'llar farqi.
+- $5,5v+25$ va $5,5v-25$: farq 50 km :: Uchrashuv 25 km siljigan. :: Biri 25 ko'p, biri 25 kam yurgan.
+- $10t=50\Rightarrow t=5$ soat :: Tezliklar farqi 10. :: Bir xil vaqt yurishgan.
+- Sekini: $5v=5,5v-25\Rightarrow0,5v=25\Rightarrow v=50$ :: Dastlabki tezlik. :: U tezligini o'zgartirmagan.
+R C
+C r=[v for v in solve(x*(11*x)/(2*x+10)-(Rational(11,2)*x-25),x)][0]
+V $60\cdot5=300=275+25$; $50\cdot5=250$.
+E Yo'llar farqini 25 deb olish.
+B $t=5$; $0,5v=25$; $v=50$
+@9v19
+S A va B shaharlar orasidagi masofa 540 km bo'lib, A dan B tomon 1-mashina yo'lga chiqdi. Yarim soatdan keyin B dan A tomon 60 km/soat tezlik bilan 2-mashina yo'lga chiqdi. Agar ular A shahardan 360 km masofada uchrashishgan bo'lsa, 1-mashinaning tezligini toping.
+O $\frac{720}7$ km/soat::$\frac{350}3$ km/soat::100 km/soat::$\frac{600}7$ km/soat
+T uchrashma harakat
+G $AB=540$ km. 2-mashina 0,5 soat keyin 60 km/soat bilan. Uchrashuv A dan 360 km da.
+H 2-mashina necha soat yurgan?
+M Vaqtni ikkinchi mashinadan topish.
+- $540-360=180$ km, $180:60=3$ soat :: 2-mashina. :: U B dan yurgan.
+- $3+0,5=3,5$ soat :: 1-mashina. :: Yarim soat oldin chiqqan.
+- $360:3,5=\frac{720}7$ km/soat :: Tezligi. :: $\frac{360\cdot2}7$.
+R A
+C r=360/(Rational(180,60)+Rational(1,2))
+V $\frac{720}7\cdot3,5=360$.
+E Yarim soatni ayirib $360:2,5$ olish.
+B $3,5$ soat; $\frac{720}7$
+@9v20
+O $1/2$::$2/3$::$5/8$::$3/8$
+T o'rtacha harakat, nisbat
+G Yo'lning yarmi $a$, yarmi $2a$ tezlikda, jami $t$. $\frac t2$ vaqtdagi yo'lning butun yo'lga nisbati?
+H Birinchi yarmiga qancha vaqt ketadi?
+M Vaqtlarni taqsimlash.
+- Yarim yo'l $s$: vaqtlar $\frac sa$ va $\frac s{2a}$ — 2:1 :: Tezlik 2 marta ko'p — vaqt 2 marta kam. :: Butun yo'l $2s$.
+- Birinchi yarmi $\frac23t>\frac t2$ :: $\frac t2$ da avtomobil hali birinchi yarmida. :: Shuning uchun tezligi faqat $a$.
+- $\frac t2:\frac{2t}3=\frac34$ — birinchi yarmining $\frac34$ qismi :: Yurilgan yo'l $\frac34s$. :: Bir xil tezlikda yo'l vaqtga proporsional.
+- $\frac{\frac34s}{2s}=\frac38$ :: Birini ikkinchisiga bo'lib, nisbatni topdik. :: Butun yo'l $2s$.
+R D
+C T_=Integer(1)+Rational(1,2); r=(T_/2*1)/2
+V $s=4,a=2$: vaqtlar 2 va 1, $t=3$; 1,5 soatda 3 km; $3:8$.
+E Yarim vaqtda yarim yo'l deb o'ylash (A variant).
+B $\frac34\cdot\frac12=\frac38$
+@9v21
+T harakat, sistema
+G 6-misoldagi shart: +10 — 0,5 soat erta, −20 — 1,5 soat kech. Vaqt so'ralgan.
+H Ikki shartdan $v$ ni yo'qoting.
+M Chiziqli sistema.
+- $10t-0,5v=5$ :: Birinchi shart. :: $(v+10)(t-0,5)=vt$ dan.
+- $-20t+1,5v=30$ :: Ikkinchi shart. :: $(v-20)(t+1,5)=vt$ dan.
+- 1-tenglamani 3 ga ko'paytirib qo'shamiz: $10t=45\Rightarrow t=4,5$ :: $v$ yo'qoldi. :: $30t-20t=10t$, $15+30=45$.
+R A
+C r=solve([(x+10)*(t-Rational(1,2))-x*t,(x-20)*(t+Rational(3,2))-x*t],[x,t],dict=True)[0][t]
+V $v=80$: $90\cdot4=60\cdot6=80\cdot4,5=360$.
+E 1 soat 30 daqiqani 1,3 deb yozish.
+B $10t=45$; $t=4,5$
+@9v22
+T daryo harakati
+G Alijon oqimga qarshi suzmoqda (1,2 m/s), lekin 15 s da orqaga 60 m (C nuqtaga) surilgan. Oqim tezligi?
+H C nuqta — B ning A ga nisbatan simmetrigi, ya'ni A dan 60 m orqada.
+M Natijaviy tezlik.
+- $AC=AB=60$ m :: Simmetriya. :: Masofalar teng, tomonlari qarama-qarshi.
+- $60:15=4$ m/s :: Orqaga surilish tezligi. :: Yo'l : vaqt.
+- $u-1,2=4\Rightarrow u=5,2$ m/s :: Oqim kuchliroq. :: Suzuvchi o'z tezligi bilan oqimni qisman qaytaradi.
+R C
+C r=Rational(60,15)+Rational(12,10)
+V $(5,2-1,2)\cdot15=60$.
+E Surilish tezligi 4 ni oqim deb olish (B variant).
+B $u-1,2=4$; $u=5,2$
+@9v23
+T harakat, reja vaqti
+G 20 km/soat — 10 daqiqa kech, 25 km/soat — 4 daqiqa kech. O'z vaqtida yetish uchun tezlik?
+H Vaqtlar farqi $10-4=6$ daqiqa.
+M Masofa → reja vaqti → tezlik.
+- $\frac s{20}-\frac s{25}=\frac6{60}\Rightarrow\frac s{100}=0,1\Rightarrow s=10$ km :: Shu yerdan yo'l uzunligi topiladi. :: 6 daqiqa $=0,1$ soat.
+- $10:20=0,5$ soat $=30$ daqiqa, reja $30-10=20$ daqiqa :: Reja vaqti. :: Birinchi kun 10 daqiqa kechikkan.
+- $10:\frac13=30$ km/soat :: Kerakli tezlik. :: 20 daqiqa — $\frac13$ soat.
+R C
+C s_=solve(x/20-x/25-Rational(6,60),x)[0]; r=s_/(s_/20-Rational(10,60))
+V $10:25=0,4$ soat — 24 daqiqa; $24-4=20$ daqiqa — reja bilan mos.
+E Kechikishlarni qo'shib 14 daqiqa olish.
+B $s=10$; 20 daq; $30$ km/soat
+@9v24
+T daryo harakati, eng katta masofa
+G Kater 20 km/soat, oqim 2 km/soat, yonilg'i 40 daqiqaga. Qaytib kelish sharti bilan eng katta uzoqlik?
+H Borish va qaytish vaqtlari yig'indisi $\frac23$ soat.
+M Vaqtlar yig'indisi.
+- $\frac s{22}+\frac s{18}=\frac23$ :: Borib-qaytish. :: Yonilg'i qaytishga ham yetishi kerak.
+- $\frac{20s}{198}=\frac23$ :: Umumiy maxraj 198. :: $\frac{9s+11s}{198}$.
+- $s=\frac{2\cdot198}{60}=6,6$ km :: Bu savolda so'ralgan kattalikning o'zi. :: $396:60$.
+R D
+C r=solve(x/22+x/18-Rational(2,3),x)[0]
+V $6,6:22=0,3$; $6,6:18=0,3667...$; yig'indi $0,6667...$ soat.
+E Oqimsiz $20\cdot\frac13\approx6,67$ ni olish.
+B $\frac{20s}{198}=\frac23$; $s=6,6$
+@9v25
+S A shahardan B shahargacha bo'lgan masofa 180 km. A shahardan tezligi 75 km/soat bo'lgan, B shahardan esa tezligi 90 km/soat bo'lgan ikkita avtomobil bir vaqtda va bir xil yo'nalishda harakatlana boshlaydi. B shahardan harakatga tushgan avtomobil C punktiga yetib borib, hech to'xtamasdan darhol qaytadi. Ikkala avtomobil harakatni boshlaganidan 4 soat o'tib uchrashganlariga ko'ra, B bilan C orasidagi masofa necha km?
+O 120::150::180::240
+T uchrashma harakat, qaytish, chizmali masala
+G Chizmada A, B, C bir to'g'ri chiziqda, $AB=180$. 75 va 90 km/soat, 4 soat.
+H Ikkalasi birga yurgan yo'l qaysi kesmalardan iborat?
+M Umumiy yo'l.
+- $75\cdot4=300$, $90\cdot4=360$ km :: Yurilgan yo'llar. :: 4 soatdan keyin uchrashgan.
+- $300+360=AC+BC=180+2BC$ :: Birga A dan C gacha va B dan C gacha yo'l yopiladi. :: Birinchisi uchrashuvgacha, ikkinchisi C orqali qaytib shu nuqtagacha.
+- $2BC=480\Rightarrow BC=240$ :: Bu savolda so'ralgan kattalikning o'zi. :: $660-180=480$.
+R D
+C r=Rational((75+90)*4-180,2)
+V Uchrashuv B dan $300-180=120$ km da; ikkinchisi $240+120=360$.
+E Ikkinchi avtomobil qaytmagan deb hisoblash.
+B $660=180+2BC$; $240$
+@9v26
+S Ikkita A va B shaharlar orasidagi masofa 200 km. Birinchi mashina A shahardan yo'lga chiqadi va B shahardan sharqda 350 km uzoqlikda joylashgan C shaharga qarab 50 km/soat tezlikda harakat qiladi. Shu paytda B shahardan ham boshqa bir mashina C shaharga qarab 30 km/soat tezlikda yo'lga chiqadi. A shahardan chiqqan mashina B shahardan chiqqan mashinani quvib yetgan paytda C shahardan qanchalik uzoqda bo'ladi?
+O 50::60::55::45
+T quvib yetish, chizmali masala
+G Chizmada $AB=200$, $BC=350$ km. Tezliklar 50 va 30 km/soat.
+H Quvib yetish vaqtini toping.
+M Quvib yetish, qolgan yo'l.
+- $200:(50-30)=10$ soat :: Quvib yetish vaqti. :: Oraliq soatiga 20 km qisqaradi.
+- $30\cdot10=300$ km — B dan :: Sekin mashina yo'li. :: U B dan boshlagan.
+- $350-300=50$ km :: C gacha qolgan. :: Savol C gacha masofa haqida.
+R A
+C r=350-30*Rational(200,50-30)
+V $50\cdot10=500=200+300$; $550-500=50$.
+E Tez mashina yo'li 500 ni $BC$ bilan solishtirish.
+B 10 soat; $350-300=50$
+@9v27
+T uchrashma harakat, kvadrat tenglama
+O Birinchisi – 8 km/soat, ikkinchisi – 6 km/soat::Birinchisi – 10 km/soat, ikkinchisi – 8 km/soat::Birinchisi – 12 km/soat, ikkinchisi – 10 km/soat::Birinchisi – 9 km/soat, ikkinchisi – 7 km/soat
+G 24 km. Birinchisi 2 km/soat tez va 1 soat oldin yetadi.
+H Vaqtlar farqi 1 soat.
+M Vaqtlar farqi.
+- $\frac{24}x-\frac{24}{x+2}=1$ :: $x$ — ikkinchi kishi tezligi. :: Sekinining vaqti 1 soat ko'p.
+- $48=x(x+2)\Rightarrow x=6$ :: $6\cdot8=48$. :: Manfiy ildiz $-8$ yaramaydi.
+- Birinchisi $6+2=8$ :: 8 va 6 km/soat. :: Har kishi bir soatda shuncha yuradi.
+R A
+C q=[v for v in solve(24/x-24/(x+2)-1,x) if v>0][0]; pick={l:q==v for l,v in zip('ABCD',(6,8,10,7))}
+V $24:6=4$, $24:8=3$, farq 1 soat.
+E Tezlik va vaqtni almashtirib yuborish.
+B $x(x+2)=48$; $6$ va $8$
+@9v28
+T harakat, kechikib chiqish
+G 120 km/soat, 10 daqiqadan keyin 150 km/soat; birga yetib kelishgan.
+H 10 daqiqa — $\frac16$ soat.
+M Vaqtlar farqi.
+- $\frac s{120}-\frac s{150}=\frac16$ :: 1-avtomobil 10 daqiqa ko'p yurgan. :: Oldin chiqib, birga kelgan.
+- $\frac s{600}=\frac16\Rightarrow s=100$ km :: Shu yerdan yo'l uzunligi topiladi. :: $\frac{5s-4s}{600}$.
+R A
+C r=solve(x/120-x/150-Rational(1,6),x)[0]
+V $100:120=\frac56$ soat — 50 daqiqa; $100:150=\frac23$ soat — 40 daqiqa.
+E 10 daqiqani 0,1 soat deb olish (60 chiqadi — D variant).
+B $\frac s{600}=\frac16$; $s=100$
+@9v29
+T harakat, qadamlar
+G 120 qadam/daq — 2 daqiqa erta, 90 qadam/daq — 3 daqiqa kech.
+H Vaqtlar farqi $2+3=5$ daqiqa.
+M Vaqtlar farqi.
+- $\frac x{90}-\frac x{120}=5$ :: Farq 5 daqiqa. :: Erta va kech — turli tomonga, qo'shiladi.
+- $\frac x{360}=5\Rightarrow x=1800$ :: Qadamlar soni. :: $\frac{4x-3x}{360}$.
+R D
+C r=solve(x/90-x/120-5,x)[0]
+V $1800:90=20$, $1800:120=15$; odatdagisi 17 daqiqa.
+E Farqni $3-2=1$ deb olish.
+B $\frac x{360}=5$; $1800$
+@9v30
+S Uyidan maktabgacha velosipedida o'zgarmas tezlikda 20 daqiqada yetib bora oladigan Bülent, yo'lning $\frac14$ qismini velosipedda bosib o'tgandan so'ng velosipedining shinasi teshilganligi sababli, yo'lning qolgan qismini tezligi velosipedining tezligidan 2,5 barobar katta bo'lgan yo'nalishli taksiga o'tirib maktabiga yetib oldi. Bunga ko'ra, Bülentning uyidan maktabiga yetib borishi jami necha daqiqa davom etgan?
+O 8::9::10::11
+T harakat, bosqichlar
+G Butun yo'l velosipedda 20 daqiqa. $\frac14$ qismi velosipedda, qolgani 2,5 marta tez taksida.
+H Qolgan yo'l velosipedda necha daqiqa bo'lardi?
+M Bosqichlar vaqti.
+- $20\cdot\frac14=5$ daqiqa :: Velosipedda. :: Yo'lning choragi — vaqtning choragi.
+- $20-5=15$, $15:2,5=6$ daqiqa :: Taksida. :: Tezlik 2,5 marta ko'p — vaqt shuncha marta kam.
+- $5+6=11$ daqiqa :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Ikki bosqich.
+R D
+C r=20*Rational(1,4)+20*Rational(3,4)/Rational(5,2)
+V $\frac5{20}+\frac{6\cdot2,5}{20}=\frac14+\frac34=1$.
+E Butun yo'lni taksida deb $20:2,5=8$ olish (A variant).
+B $5+15:2,5=11$

@@ -1,0 +1,438 @@
+@3v1
+S Soddalashtiring: $$\frac{\sqrt m}{\sqrt n-\sqrt m}+\frac{\sqrt n}{\sqrt m+\sqrt n}$$
+O $\frac{n+m}{n-m}$::$\frac1{m-n}$::$\frac1{m^2-n^2}$::1
+T ildizli ifoda, umumiy maxraj
+G $m,n>0$, $m\ne n$. Qo'shma maxrajli ikki kasr yig'indisi.
+H $(\sqrt n-\sqrt m)(\sqrt n+\sqrt m)=n-m$.
+M Umumiy maxraj — qo'shma ifodalar ko'paytmasi.
+- $\frac{\sqrt m(\sqrt n+\sqrt m)+\sqrt n(\sqrt n-\sqrt m)}{n-m}$ :: Har kasrni qo'shmasiga kengaytirdik. :: Qo'shma ko'paytirilsa maxrajdagi ildizlar yo'qoladi.
+- $\sqrt{mn}+m+n-\sqrt{mn}=m+n$ :: Suratda ildizli hadlar qisqaradi. :: $\sqrt m\cdot\sqrt n$ ikki marta, qarama-qarshi ishora bilan uchradi.
+- $\frac{n+m}{n-m}$ :: Bu savolda so'ralgan kattalikning o'zi. :: $n-m$ bilan $n+m$ qisqarmaydi — ular har xil ifoda.
+R A
+V $m=1,n=4$: $\frac1{2-1}+\frac2{1+2}=\frac53$ va $\frac{4+1}{4-1}=\frac53$.
+E Birinchi maxraj $\sqrt n-\sqrt m$ ekaniga e'tibor bermay $m-n$ yozish.
+B $\frac{\sqrt{mn}+m+n-\sqrt{mn}}{n-m}=\frac{n+m}{n-m}$
+@3v2
+S Soddalashtiring: $$\left(\frac3{x-3}+\frac4{x^2-5x+6}+\frac{2x}{x-2}\right):\frac{2x+1}3-\frac{x-12}{9-3x}$$
+O $-1$::1::$\frac12$::$\frac13$
+T kvadrat uchhad, algebraik kasr
+G $x\ne2,3,-\frac12$.
+H $x^2-5x+6=(x-2)(x-3)$.
+M Qavs → bo'lish → ayirish.
+- $\frac{3(x-2)+4+2x(x-3)}{(x-2)(x-3)}=\frac{2x^2-3x-2}{(x-2)(x-3)}$ :: Umumiy maxraj. :: $3x-6x=-3x$, $-6+4=-2$.
+- $2x^2-3x-2=(2x+1)(x-2)$ :: Uchhadni ajratdik. :: Ildizlari 2 va $-\frac12$.
+- $\frac{2x+1}{x-3}\cdot\frac3{2x+1}=\frac3{x-3}$ :: Bo'lish bajarildi. :: Bir xil $2x+1$ qisqaradi.
+- $\frac3{x-3}+\frac{x-12}{3(x-3)}=\frac{x-3}{3(x-3)}=\frac13$ :: $9-3x=-3(x-3)$, shuning uchun minus plusga aylandi. :: $9+x-12=x-3$.
+R D
+V $x=0$: $\left(-1+\frac46\right):\frac13-\frac{-12}9=-1+\frac43=\frac13$.
+E $9-3x$ dan minusni chiqarganda oldidagi amalni almashtirmaslik.
+B $\frac3{x-3}+\frac{x-12}{3(x-3)}=\frac13$
+@3v3
+S Soddalashtiring: $$\left(\frac{a^2}{a+5}-\frac{a^3}{a^2+10a+25}\right):\left(\frac a{a+5}-\frac{a^2}{a^2-25}\right)$$
+O $a$::$\frac{a(5-a)}{a+5}$::$\frac{a(5+a)}{a-5}$::1
+T algebraik kasr, bo'lish
+G $a\ne0,\pm5$.
+H $a^2+10a+25=(a+5)^2$, $a^2-25=(a-5)(a+5)$.
+M Har qavsni alohida bitta kasrga keltirish.
+- $\frac{a^2(a+5)-a^3}{(a+5)^2}=\frac{5a^2}{(a+5)^2}$ :: Birinchi qavs. :: $a^3-a^3=0$.
+- $\frac{a(a-5)-a^2}{(a-5)(a+5)}=\frac{-5a}{(a-5)(a+5)}$ :: Ikkinchi qavs. :: $a^2-5a-a^2=-5a$.
+- $\frac{5a^2}{(a+5)^2}\cdot\frac{(a-5)(a+5)}{-5a}=-\frac{a(a-5)}{a+5}=\frac{a(5-a)}{a+5}$ :: Ag'darib ko'paytirdik, minusni qavsga kiritdik. :: $-(a-5)=5-a$.
+R B
+V $a=1$: $\left(\frac16-\frac1{36}\right):\left(\frac16+\frac1{24}\right)=\frac5{36}:\frac5{24}=\frac23$; $\frac{1\cdot4}6=\frac23$.
+E Minusni tushirib qoldirib $\frac{a(a-5)}{a+5}$ olish.
+B $\frac{5a^2}{(a+5)^2}\cdot\frac{(a-5)(a+5)}{-5a}=\frac{a(5-a)}{a+5}$
+@3v4
+S Soddalashtiring: $$\left(\frac{\sqrt a+1}{\sqrt a-1}-\frac{4\sqrt a}{a-1}\right):\frac{\sqrt a-1}{a+\sqrt a}$$
+O 1::$-1$::$a$::$\sqrt a$
+T ildizli ifoda, to'liq kvadrat
+G $a>0$, $a\ne1$.
+H $a-1=(\sqrt a-1)(\sqrt a+1)$.
+M Umumiy maxraj va to'liq kvadrat.
+- $\frac{(\sqrt a+1)^2-4\sqrt a}{a-1}=\frac{(\sqrt a-1)^2}{a-1}$ :: $a+2\sqrt a+1-4\sqrt a=a-2\sqrt a+1$. :: Yig'indi kvadratidan to'rtlangan ko'paytmani olsak ayirma kvadrati qoladi.
+- $\frac{(\sqrt a-1)^2}{(\sqrt a-1)(\sqrt a+1)}=\frac{\sqrt a-1}{\sqrt a+1}$ :: Qisqartirdik. :: Kvadratdagi ikki ko'paytuvchidan biri maxraj bilan yo'qoladi.
+- $\frac{\sqrt a-1}{\sqrt a+1}\cdot\frac{\sqrt a(\sqrt a+1)}{\sqrt a-1}=\sqrt a$ :: $a+\sqrt a=\sqrt a(\sqrt a+1)$. :: Bo'lish — ag'darilgan kasrga ko'paytirish.
+R D
+V $a=4$: $\left(3-\frac83\right):\frac16=\frac13\cdot6=2=\sqrt4$.
+E $a+\sqrt a$ dan $\sqrt a$ ni chiqarganda qavsda $\sqrt a$ ni yolg'iz qoldirish (+1 ni unutish).
+B $\frac{\sqrt a-1}{\sqrt a+1}\cdot\frac{\sqrt a(\sqrt a+1)}{\sqrt a-1}=\sqrt a$
+@3v5
+S Soddalashtiring: $$\frac{t-2+\frac1t}{t+\frac3t-4}$$
+O $\frac1t$::$\frac{t-3}{t+3}$::$\frac{t-1}{t-3}$::$\frac{t-1}{t+3}$
+T murakkab kasr, kvadrat uchhad
+G $t\ne0,1,3$.
+H Surat va maxrajni $t$ ga ko'paytiring.
+M Ichki maxrajni yo'qotish, ajratish.
+- $\frac{t^2-2t+1}{t^2-4t+3}$ :: Har had $t$ ga ko'paytirildi. :: $\frac1t\cdot t=1$, $\frac3t\cdot t=3$.
+- $\frac{(t-1)^2}{(t-1)(t-3)}$ :: Surat to'liq kvadrat; maxraj ildizlari 1 va 3. :: $1+3=4$, $1\cdot3=3$ — Viyet teoremasi.
+- $\frac{t-1}{t-3}$ :: $t-1$ ga qisqartirdik. :: $t\ne1$, shuning uchun nolga bo'lmayapmiz.
+R C
+V $t=2$: $\frac{0,5}{-0,5}=-1$ va $\frac{2-1}{2-3}=-1$.
+E Maxrajdagi $-4$ ni ham $t$ ga ko'paytirishni unutish.
+B $\frac{(t-1)^2}{(t-1)(t-3)}=\frac{t-1}{t-3}$
+@3v6
+S Soddalashtiring: $$\frac{x+6}{x^2-4}-\frac1{x^2-4}:\frac x{x^2+4x+4}$$
+O 1::$x$::$\frac2x$::$\frac2{x(x+2)}$
+T amallar tartibi, algebraik kasr
+G $x\ne0,\pm2$.
+H Avval bo'lish, keyin ayirish bajariladi.
+M Bo'lish → umumiy maxraj.
+- $\frac1{(x-2)(x+2)}\cdot\frac{(x+2)^2}x=\frac{x+2}{x(x-2)}$ :: Ag'darib ko'paytirdik. :: $x^2+4x+4=(x+2)^2$.
+- $\frac{x(x+6)-(x+2)^2}{x(x-2)(x+2)}=\frac{2x-4}{x(x-2)(x+2)}$ :: Umumiy maxraj. :: $x^2+6x-x^2-4x-4=2x-4$.
+- $\frac{2(x-2)}{x(x-2)(x+2)}=\frac2{x(x+2)}$ :: $x-2$ qisqaradi. :: Suratdan 2 ni chiqardik.
+R D
+V $x=1$: $-\frac73+\frac13\cdot9=\frac23$ va $\frac2{1\cdot3}=\frac23$.
+E Oldin ayirib, keyin bo'lish.
+B $\frac{x(x+6)-(x+2)^2}{x(x^2-4)}=\frac2{x(x+2)}$
+@3v7
+S Soddalashtiring: $$\frac{5x+21}{9-x^2}+\frac5{x^2-9}:\frac5{3-x}-\frac{x+3}{3-x}$$
+O $-1$::0::1::2
+T amallar tartibi, ishoralar
+G $x\ne\pm3$.
+H $x^2-9=-(3-x)(3+x)$.
+M Bo'lish → umumiy maxraj $9-x^2$.
+- $\frac5{x^2-9}\cdot\frac{3-x}5=-\frac1{3+x}$ :: 5 va $3-x$ qisqardi, minus qoldi. :: $\frac{3-x}{(x-3)(x+3)}=-\frac1{x+3}$.
+- $\frac{5x+21-(3-x)-(x+3)^2}{9-x^2}$ :: Umumiy maxrajga keltirdik. :: Oxirgi kasr $3+x$ ga kengaytirildi.
+- $5x+21-3+x-x^2-6x-9=9-x^2$ :: $x$ li hadlar yo'qoladi, $21-3-9=9$. :: $5x+x-6x=0$.
+- $\frac{9-x^2}{9-x^2}=1$ :: Bu savolda so'ralgan kattalikning o'zi. :: Surat va maxraj aynan bir xil.
+R C
+V $x=0$: $\frac{21}9-\frac59:\frac53-1=\frac73-\frac13-1=1$.
+E Bo'lishdagi ishorani yo'qotib $+\frac1{3+x}$ olish.
+B $\frac{5x+21-(3-x)-(x+3)^2}{9-x^2}=1$
+@3v8
+S Soddalashtiring: $$\left(\frac{5a}{a+1}-\frac{3a}{a^2+2a+1}\right):\frac{5a+2}{a^2-1}+\frac{a-1}{a+1}$$
+O $a$::$a-1$::$a+1$::$a^2-1$
+T algebraik kasr
+G $a\ne\pm1$, $a\ne-\frac25$.
+H $a^2+2a+1=(a+1)^2$.
+M Qavs → bo'lish → qo'shish.
+- $\frac{5a(a+1)-3a}{(a+1)^2}=\frac{a(5a+2)}{(a+1)^2}$ :: $5a^2+5a-3a=5a^2+2a$. :: $a$ ni qavsdan chiqarsak bo'luvchidagi $5a+2$ ko'rinadi.
+- $\frac{a(5a+2)}{(a+1)^2}\cdot\frac{(a-1)(a+1)}{5a+2}=\frac{a(a-1)}{a+1}$ :: Qisqartirdik. :: $a^2-1$ ni yoyib, $a+1$ ni bir marta qisqartiramiz.
+- $\frac{a(a-1)+(a-1)}{a+1}=\frac{(a-1)(a+1)}{a+1}=a-1$ :: Suratda $a-1$ umumiy. :: $a(a-1)+1\cdot(a-1)=(a+1)(a-1)$.
+R B
+V $a=2$: $\left(\frac{10}3-\frac69\right):\frac{12}3+\frac13=\frac83:4+\frac13=1$ va $2-1=1$.
+E $\frac{a-1}{a+1}$ ni bo'luvchiga qo'shib yuborish.
+B $\frac{a(a-1)+(a-1)}{a+1}=a-1$
+@3v9
+S Soddalashtiring: $$\left(a-\frac{a^2+b^2}{a+b}\right)\cdot\left(\frac1b+\frac2{a-b}\right)$$
+O $-1$::0::1::2
+T algebraik kasr
+G $b\ne0$, $a\ne\pm b$.
+H Har qavsni bitta kasrga keltiring.
+M Umumiy maxraj, qisqartirish.
+- $\frac{a^2+ab-a^2-b^2}{a+b}=\frac{b(a-b)}{a+b}$ :: Birinchi qavs. :: $a^2$ yo'qoladi, $ab-b^2$ dan $b$ chiqadi.
+- $\frac{a-b+2b}{b(a-b)}=\frac{a+b}{b(a-b)}$ :: Ikkinchi qavs. :: $-b+2b=b$.
+- $\frac{b(a-b)}{a+b}\cdot\frac{a+b}{b(a-b)}=1$ :: O'zaro teskari kasrlar. :: Teskari sonlar ko'paytmasi har doim 1.
+R C
+V $a=2,b=1$: $\left(2-\frac53\right)\cdot(1+2)=\frac13\cdot3=1$.
+E $a-\frac{a^2+b^2}{a+b}$ da $-b^2$ o'rniga $+b^2$ yozish.
+B $\frac{b(a-b)}{a+b}\cdot\frac{a+b}{b(a-b)}=1$
+@3v10
+S Soddalashtiring: $$\left(\frac{m+n}{m-n}-\frac{m-n}{m+n}\right):\frac{4mn}{n^2-m^2}$$
+O $-1$::0::1::2
+T kvadratlar ayirmasi
+G $m,n\ne0$, $m\ne\pm n$.
+H $(m+n)^2-(m-n)^2=4mn$.
+M Umumiy maxraj va ishora tahlili.
+- $\frac{(m+n)^2-(m-n)^2}{(m-n)(m+n)}=\frac{4mn}{m^2-n^2}$ :: Umumiy maxraj. :: $m^2$ va $n^2$ yo'qoladi, $2mn+2mn$ qoladi.
+- $\frac{4mn}{m^2-n^2}\cdot\frac{n^2-m^2}{4mn}$ :: Ag'darib ko'paytirdik. :: $4mn\ne0$ bo'lgani uchun qisqartirish mumkin.
+- $\frac{n^2-m^2}{m^2-n^2}=-1$ :: Qarama-qarshi ifodalar nisbati. :: $\frac{5-9}{9-5}=-1$ kabi.
+R A
+V $m=2,n=1$: $\left(3-\frac13\right):\frac8{-3}=\frac83\cdot\left(-\frac38\right)=-1$.
+E $n^2-m^2$ ni $m^2-n^2$ deb o'qib 1 ni tanlash.
+B $\frac{4mn}{m^2-n^2}\cdot\frac{n^2-m^2}{4mn}=-1$
+@3v11
+S Soddalashtiring: $$\frac{9y^2-4}{2y^2-5y+2}\cdot\frac{2-y}{3y+2}+\frac y{1-2y}$$
+O $-2$::$-1$::1::2
+T kvadrat uchhad, ishoralar
+G $y\ne2,\frac12,-\frac23$.
+H $2y^2-5y+2=(2y-1)(y-2)$.
+M Ajratish, qisqartirish, umumiy maxraj.
+- $\frac{(3y-2)(3y+2)}{(2y-1)(y-2)}\cdot\frac{-(y-2)}{3y+2}=-\frac{3y-2}{2y-1}$ :: $2-y=-(y-2)$. :: Ikkita qavs qisqardi, minus qoldi.
+- $\frac y{1-2y}=-\frac y{2y-1}$ :: Maxrajlarni bir xil qildik. :: $1-2y=-(2y-1)$.
+- $-\frac{3y-2+y}{2y-1}=-\frac{2(2y-1)}{2y-1}=-2$ :: $4y-2=2(2y-1)$. :: Ikkala kasrda minus bor, uni umumiy chiqardik.
+R A
+V $y=0$: $\frac{-4}2\cdot\frac22+0=-2$.
+E $2-y$ ni $y-2$ bilan ishorasiz qisqartirish.
+B $-\frac{3y-2}{2y-1}-\frac y{2y-1}=-2$
+@3v12
+S Soddalashtiring: $$\frac{x^{-1}+y^{-1}}{x^{-2}-y^{-2}}:\left(\frac1{y^{-1}}-\frac1{x^{-1}}\right)^{-1}$$
+O $x$::$y$::$xy$::$\frac1{xy}$
+T manfiy daraja, kvadratlar ayirmasi
+G $x,y\ne0$, $x\ne\pm y$.
+H $x^{-2}-y^{-2}=(x^{-1}-y^{-1})(x^{-1}+y^{-1})$.
+M Kvadratlar ayirmasi va teskari son.
+- $\frac{x^{-1}+y^{-1}}{(x^{-1}-y^{-1})(x^{-1}+y^{-1})}=\frac1{x^{-1}-y^{-1}}$ :: Qisqartirdik. :: $u=x^{-1},v=y^{-1}$ desak, $\frac{u+v}{u^2-v^2}$.
+- $\frac1{\frac1x-\frac1y}=\frac{xy}{y-x}$ :: Ayirmani hisoblab ag'dardik. :: $\frac1x-\frac1y=\frac{y-x}{xy}$.
+- $\frac1{y^{-1}}-\frac1{x^{-1}}=y-x$ :: Teskarining teskarisi — o'zi. :: $y^{-1}=\frac1y$, uni ag'darsak yana $y$.
+- $\frac{xy}{y-x}:(y-x)^{-1}=\frac{xy}{y-x}\cdot(y-x)=xy$ :: $-1$ darajaga bo'lish — ko'paytirish. :: $A:B^{-1}=A\cdot B$.
+R C
+V $x=1,y=2$: $\frac{1,5}{0,75}:(2-1)^{-1}=2$ va $1\cdot2=2$.
+E Oxirgi $-1$ darajani e'tiborsiz qoldirib, $(y-x)^2$ ga bo'lish.
+B $\frac{xy}{y-x}\cdot(y-x)=xy$
+@3v13
+S Soddalashtiring: $$\left(\frac{3y^2}{4x^2-9y^2}+\frac y{3y-2x}\right)\cdot\left(1+\frac{2x-3y}{2x+3y}\right)^{-1}$$
+O $\frac y{6x-4y}$::$\frac y{6y-4x}$::1::0
+T algebraik kasr, manfiy daraja
+G $x\ne0$, $2x\ne\pm3y$.
+H $\frac y{3y-2x}=-\frac y{2x-3y}$.
+M Umumiy maxraj, teskari kasr.
+- $\frac{3y^2-y(2x+3y)}{4x^2-9y^2}=\frac{-2xy}{4x^2-9y^2}$ :: $3y^2-3y^2=0$. :: Ikkinchi kasrni $2x+3y$ ga kengaytirdik.
+- $1+\frac{2x-3y}{2x+3y}=\frac{4x}{2x+3y}$, teskarisi $\frac{2x+3y}{4x}$ :: $3y$ lar yo'qoladi. :: $2x+3y+2x-3y=4x$.
+- $\frac{-2xy}{(2x-3y)(2x+3y)}\cdot\frac{2x+3y}{4x}=\frac{-y}{2(2x-3y)}=\frac y{6y-4x}$ :: Qisqartirdik. :: Minusni maxrajga kiritsak $-4x+6y$.
+R B
+V $x=2,y=1$: $\left(\frac37-1\right)\cdot\frac78=-\frac12$; $\frac1{6-8}=-\frac12$.
+E A variantdagi $6x-4y$ bilan adashtirish: harflar o'rniga diqqat.
+B $\frac{-2xy}{4x^2-9y^2}\cdot\frac{2x+3y}{4x}=\frac y{6y-4x}$
+@3v14
+S Soddalashtiring: $$\frac{x^2+2x}{4x-1}\cdot\left(\frac1{x+2}:x-\left(\frac{x^2}{x+2}-x+2\right)\right)$$
+O $-1$::0::1::2
+T amallar tartibi, algebraik kasr
+G $x\ne0,-2,\frac14$.
+H $-x+2=-(x-2)$, uni $x+2$ maxrajga keltiring.
+M Ichki qavs → ayirish → ko'paytirish.
+- $\frac{x^2-(x-2)(x+2)}{x+2}=\frac4{x+2}$ :: Ichki qavs. :: $x^2-(x^2-4)=4$.
+- $\frac1{x(x+2)}-\frac4{x+2}=\frac{1-4x}{x(x+2)}$ :: $\frac1{x+2}:x=\frac1{x(x+2)}$. :: Kasrni $x$ ga bo'lish — maxrajni $x$ ga ko'paytirish.
+- $\frac{x(x+2)}{4x-1}\cdot\frac{1-4x}{x(x+2)}=-1$ :: Qarama-qarshi qavslar. :: $1-4x=-(4x-1)$.
+R A
+V $x=1$: $\frac33\cdot\left(\frac13-\left(\frac13+1\right)\right)=-1$.
+E $-x+2$ ni $-(x+2)$ deb yozish.
+B $\frac{x(x+2)}{4x-1}\cdot\frac{1-4x}{x(x+2)}=-1$
+@3v15
+S Soddalashtiring: $$\frac1{a-\frac3{b+\frac1c}}\cdot\frac3{c+\frac1b}-\frac{3b}{abc+a-3c}$$
+O $-1$::0::1::2
+T ko'p qavatli kasr
+G Barcha maxrajlar noldan farqli.
+H $b+\frac1c=\frac{bc+1}c$ dan boshlang.
+M Pastdan yuqoriga soddalashtirish.
+- $\frac3{b+\frac1c}=\frac{3c}{bc+1}$ :: Eng ichki kasr. :: 3 ni $\frac{bc+1}c$ ga bo'lish — $\frac c{bc+1}$ ga ko'paytirish.
+- $\frac1{a-\frac{3c}{bc+1}}=\frac{bc+1}{abc+a-3c}$ :: Ayirib, ag'dardik. :: $a(bc+1)-3c=abc+a-3c$.
+- $\frac3{c+\frac1b}=\frac{3b}{bc+1}$ :: Ikkinchi ko'paytuvchi. :: $c+\frac1b=\frac{bc+1}b$.
+- $\frac{3b}{abc+a-3c}-\frac{3b}{abc+a-3c}=0$ :: $bc+1$ qisqaradi va teng ifodalar ayriladi. :: Ko'paytma aynan ikkinchi hadga teng bo'ldi.
+R B
+V $a=3,b=1,c=1$: $\frac1{1,5}\cdot\frac32-\frac33=1-1=0$.
+E $b+\frac1c$ ni $\frac{b+1}c$ deb yozish.
+B $\frac{bc+1}{abc+a-3c}\cdot\frac{3b}{bc+1}-\frac{3b}{abc+a-3c}=0$
+@3v16
+S Soddalashtiring: $$\left(\frac{\sqrt m-2}{\sqrt m+2}+\frac{8\sqrt m}{m-4}\right):\frac{\sqrt m+2}{m-2\sqrt m}$$
+O 1::$m$::$\sqrt m$::$\sqrt m-2$
+T ildizli ifoda, to'liq kvadrat
+G $m>0$, $m\ne4$.
+H $m-4=(\sqrt m-2)(\sqrt m+2)$.
+M Umumiy maxraj va to'liq kvadrat.
+- $\frac{(\sqrt m-2)^2+8\sqrt m}{m-4}=\frac{(\sqrt m+2)^2}{m-4}$ :: $m-4\sqrt m+4+8\sqrt m=m+4\sqrt m+4$. :: Ayirma kvadratiga 4 karra ko'paytmani qo'shsak yig'indi kvadrati bo'ladi.
+- $\frac{\sqrt m+2}{\sqrt m-2}$ :: Bitta $\sqrt m+2$ qisqardi. :: Kvadratda ikkita bunday ko'paytuvchi bor edi.
+- $\frac{\sqrt m+2}{\sqrt m-2}\cdot\frac{\sqrt m(\sqrt m-2)}{\sqrt m+2}=\sqrt m$ :: $m-2\sqrt m=\sqrt m(\sqrt m-2)$. :: $m=\sqrt m\cdot\sqrt m$.
+R C
+V $m=9$: $\left(\frac15+\frac{24}5\right):\frac53=5\cdot\frac35=3=\sqrt9$.
+E Ikkinchi kasrni ortiqcha $\sqrt m-2$ ga kengaytirish.
+B $\frac{\sqrt m+2}{\sqrt m-2}\cdot\frac{\sqrt m(\sqrt m-2)}{\sqrt m+2}=\sqrt m$
+@3v17
+S Soddalashtiring: $$\left(\frac{x+\sqrt x}{\sqrt x+1}-2\sqrt x-1\right)\cdot(1-\sqrt x)$$
+O $x-1$::$x+1$::$\sqrt x-1$::$\sqrt x+1$
+T ildizli ifoda
+G $x\ge0$.
+H $x+\sqrt x=\sqrt x(\sqrt x+1)$.
+M Qisqartirish va kvadratlar ayirmasi.
+- $\frac{\sqrt x(\sqrt x+1)}{\sqrt x+1}=\sqrt x$ :: Birinchi had. :: Bir xil ko'paytuvchi qisqaradi.
+- $\sqrt x-2\sqrt x-1=-(\sqrt x+1)$ :: O'xshash hadlarni yig'dik. :: Minusni qavsdan chiqarsak kerakli qo'shma ko'rinadi.
+- $-(1+\sqrt x)(1-\sqrt x)=-(1-x)=x-1$ :: Kvadratlar ayirmasi. :: $(1+u)(1-u)=1-u^2$, oldidagi minus ishorani almashtiradi.
+R A
+V $x=4$: $(2-4-1)\cdot(-1)=3$ va $4-1=3$.
+E Oxirgi minusni unutib $1-x$ olish.
+B $-(1+\sqrt x)(1-\sqrt x)=x-1$
+@3v18
+S Soddalashtiring: $$\frac{a-\frac{bc}{b-c}}{b-\frac{ac}{a-c}}$$
+O $a$::1::$\frac{a-b}{c-b}$::$\frac{a-c}{b-c}$
+T murakkab kasr
+G $a\ne c$, $b\ne c$, maxraj noldan farqli.
+H Surat va maxrajni alohida bitta kasrga keltiring.
+M Umumiy maxraj, so'ng bo'lish.
+- $a-\frac{bc}{b-c}=\frac{ab-ac-bc}{b-c}$ :: Katta kasr surati. :: $a(b-c)=ab-ac$.
+- $b-\frac{ac}{a-c}=\frac{ab-bc-ac}{a-c}$ :: Katta kasr maxraji. :: $b(a-c)=ab-bc$.
+- $\frac{ab-ac-bc}{b-c}\cdot\frac{a-c}{ab-ac-bc}=\frac{a-c}{b-c}$ :: Bir xil ifoda qisqaradi. :: Hadlarning tartibi boshqacha, lekin yig'indi bir xil.
+R D
+V $a=3,b=2,c=1$: $\frac{3-2}{2-1,5}=2$ va $\frac{3-1}{2-1}=2$.
+E $\frac{bc}{b-c}$ ni $c$ ga qisqartirish.
+B $\frac{ab-ac-bc}{b-c}:\frac{ab-ac-bc}{a-c}=\frac{a-c}{b-c}$
+@3v19
+S Soddalashtiring: $$\left(\frac y{xy-x^2}+\frac x{xy-y^2}\right):\frac{x^2+2xy+y^2}{\frac1x+\frac1y}$$
+O $\frac1{x^2-y^2}$::$\frac1{xy}$::0::1
+T algebraik kasr, noto'g'ri variantlar
+G $x,y\ne0$, $x\ne\pm y$. Asl shart bo'yicha ifodani soddalashtiramiz.
+H $xy-x^2=x(y-x)$, $xy-y^2=-y(y-x)$.
+M Har qismni bitta kasrga keltirish va variantlar bilan solishtirish.
+- $\frac y{x(y-x)}-\frac x{y(y-x)}=\frac{y^2-x^2}{xy(y-x)}=\frac{x+y}{xy}$ :: Qavs ichi. :: Kvadratlar ayirmasidagi $y-x$ qisqaradi.
+- $\frac1x+\frac1y=\frac{x+y}{xy}$, $(x+y)^2:\frac{x+y}{xy}=xy(x+y)$ :: Bo'luvchi. :: Kasrga bo'lish — ag'darib ko'paytirish.
+- $\frac{x+y}{xy}:\left(xy(x+y)\right)=\frac1{x^2y^2}$ :: Natija. :: $x+y$ qisqaradi, $xy$ maxrajda ikki marta turadi.
+W $\frac1{x^2y^2}$ — variantlar orasida yo'q
+N ! Aniq natija $\frac1{x^2y^2}$, bunday variant yo'q. A variant $\frac1{x^2-y^2}$ da ko'paytirish belgisi o'rniga minus bosilgan bo'lishi mumkin ($x^2\cdot y^2$). Harf majburan tanlanmadi.
+C none=1; r=tex(r'\left(\frac y{xy-x^2}+\frac x{xy-y^2}\right):\frac{x^2+2xy+y^2}{\frac1x+\frac1y}'); assert simplify(r-1/(tex('x')**2*tex('y')**2))==0
+V $x=1,y=2$: $\left(2-\frac12\right):\frac9{1,5}=1,5:6=\frac14$ va $\frac1{1\cdot4}=\frac14$. Variantlar esa $-\frac13$, $\frac12$, 0, 1.
+E Bo'lish o'rniga ko'paytirish yoki "o'xshash" variantni tekshirmasdan tanlash.
+B $\frac{x+y}{xy}:xy(x+y)=\frac1{x^2y^2}$
+@3v20
+S Soddalashtiring: $$\frac{\frac{2x}{1-x}}{1-\left(\frac{1-x}{2x}\right)^{-1}}$$
+O $2x$::$\frac{2x}{1-3x}$::$\frac x{1-2x}$::$\frac{3x}{1-2x}$
+T murakkab kasr, manfiy daraja
+G $x\ne0,1,\frac13$.
+H $\left(\frac{1-x}{2x}\right)^{-1}$ suratdagi kasrning o'zi.
+M Bir xil ifodani belgilash.
+- $\left(\frac{1-x}{2x}\right)^{-1}=\frac{2x}{1-x}$ :: $-1$ daraja ag'dardi. :: Shuning uchun katta kasr $\frac u{1-u}$ ko'rinishida.
+- $1-\frac{2x}{1-x}=\frac{1-3x}{1-x}$ :: Maxrajni hisobladik. :: $1-x-2x=1-3x$.
+- $\frac{2x}{1-x}\cdot\frac{1-x}{1-3x}=\frac{2x}{1-3x}$ :: $1-x$ qisqaradi. :: Ag'darib ko'paytirdik.
+R B
+V $x=2$: $\frac{-4}{1+4}=-\frac45$ va $\frac4{1-6}=-\frac45$.
+E $1-x-2x$ ni $1+x$ deb hisoblash.
+B $\frac{2x}{1-x}\cdot\frac{1-x}{1-3x}=\frac{2x}{1-3x}$
+@3v21
+S Soddalashtiring: $$\left(\frac{y^2-xy}{xy^2+x^3}-\frac{2y^2}{x^3-x^2y+xy^2-y^3}\right)\cdot\left(1-\frac{x-1}y-\frac x{y^2}\right)\cdot\frac{xy}{(y+1)(y-x)}$$
+O $-1$::1::$x^{-1}$::$y^{-1}$
+T guruhlash, algebraik kasr, noto'g'ri variantlar
+G $x,y\ne0$, $x\ne y$, $y\ne-1$.
+H $x^3-x^2y+xy^2-y^3=(x-y)(x^2+y^2)$.
+M Har ko'paytuvchini soddalashtirib, natijani variantlar bilan solishtirish.
+- $\frac{-y(x-y)^2-2xy^2}{x(x-y)(x^2+y^2)}=\frac{-y(x^2+y^2)}{x(x-y)(x^2+y^2)}=\frac y{x(y-x)}$ :: Birinchi qavs. :: $(x-y)^2+2xy=x^2+y^2$.
+- $\frac{y^2-xy+y-x}{y^2}=\frac{(y-x)(y+1)}{y^2}$ :: Ikkinchi qavs, guruhladik. :: $y(y-x)+1\cdot(y-x)$.
+- $\frac y{x(y-x)}\cdot\frac{(y-x)(y+1)}{y^2}\cdot\frac{xy}{(y+1)(y-x)}=\frac1{y-x}$ :: Ko'paytmada bitta $y-x$ maxrajda qoladi. :: Maxrajda $y-x$ ikki marta, suratda bir marta uchraydi.
+W $\frac1{y-x}$ — variantlar orasida yo'q
+N ! Aniq natija $\frac1{y-x}$, u variantlarda yo'q. Agar oxirgi maxraj $(y+1)$ bo'lganida javob 1 (B) chiqardi, demak shartda bosma xato bo'lishi mumkin. Harf majburan tanlanmadi.
+C none=1; r=tex(r'\left(\frac{y^2-xy}{xy^2+x^3}-\frac{2y^2}{x^3-x^2y+xy^2-y^3}\right)\cdot\left(1-\frac{x-1}y-\frac x{y^2}\right)\cdot\frac{xy}{(y+1)(y-x)}'); assert simplify(r-1/(tex('y')-tex('x')))==0
+V $x=1,y=3$: $1,5\cdot\frac89\cdot\frac38=\frac12$ va $\frac1{3-1}=\frac12$. Variantlar: $-1$, 1, 1, $\frac13$.
+E Oxirgi kasrdagi ikkinchi $y-x$ ni ham qisqarib ketdi deb o'ylab 1 ni tanlash.
+B $\frac y{x(y-x)}\cdot\frac{(y-x)(y+1)}{y^2}\cdot\frac{xy}{(y+1)(y-x)}=\frac1{y-x}$
+@3v22
+S $x=7,25$ bo'lganda ifodaning qiymatini toping. $$\left(\frac{\sqrt x+1}{\sqrt x-1}-\frac{\sqrt x-1}{\sqrt x+1}+4\sqrt x\right)\cdot\left(\sqrt x-\frac1{\sqrt x}\right)$$
+O 27::29::31::33
+T soddalashtirib qiymat topish
+G Avval soddalashtiramiz, keyin $x=7,25$ ni qo'yamiz.
+H $(u+1)^2-(u-1)^2=4u$.
+M $\sqrt x=u$ belgilash.
+- $\frac{4\sqrt x}{x-1}+4\sqrt x=\frac{4x\sqrt x}{x-1}$ :: Birinchi ikki kasr ayirmasi $\frac{4\sqrt x}{x-1}$. :: $4\sqrt x\left(\frac1{x-1}+1\right)=4\sqrt x\cdot\frac x{x-1}$.
+- $\sqrt x-\frac1{\sqrt x}=\frac{x-1}{\sqrt x}$ :: Ikkinchi qavs. :: $\sqrt x\cdot\sqrt x=x$.
+- $\frac{4x\sqrt x}{x-1}\cdot\frac{x-1}{\sqrt x}=4x$ :: Ildizlar qisqaradi. :: Shuning uchun $\sqrt{7,25}$ ni hisoblash shart emas.
+- $4\cdot7,25=29$ :: Sonlarni o'rniga qo'yib hisobladik. :: $4\cdot7=28$, $4\cdot0,25=1$.
+R B
+C s=symbols('s',positive=True); e=((s+1)/(s-1)-(s-1)/(s+1)+4*s)*(s-1/s); assert simplify(e-4*s**2)==0; r=4*Rational(29,4)
+V $x=4$ da: $\left(3-\frac13+8\right)\cdot\frac32=16=4\cdot4$ — formula to'g'ri.
+E Soddalashtirmasdan $\sqrt{7,25}$ ni taxminiy hisoblab, yaxlitlash xatosiga yo'l qo'yish.
+B Ifoda $=4x$; $4\cdot7,25=29$
+@3v23
+S Soddalashtiring: $$\left(\left(\left(\frac{a-4}a-a+3\right)\left(\frac1{a+2}-\frac{a+2}{a^2-4a+4}\right)\right)^{-1}-\frac a8\right)^{-1}$$
+O 1::2::3::4
+T manfiy daraja, to'liq kvadrat
+G $a\ne0,\pm2$.
+H Ichkaridan tashqariga yuring.
+M Har qavsni soddalashtirib, ag'darish.
+- $\frac{a-4-a^2+3a}a=-\frac{(a-2)^2}a$ :: Birinchi qavs. :: $-(a^2-4a+4)$ — to'liq kvadrat minus bilan.
+- $\frac{(a-2)^2-(a+2)^2}{(a+2)(a-2)^2}=\frac{-8a}{(a+2)(a-2)^2}$ :: Ikkinchi qavs. :: Kvadratlar ayirmasi: $(-4)\cdot2a$.
+- Ko'paytma $\frac8{a+2}$, teskarisi $\frac{a+2}8$ :: $(a-2)^2$ va $a$ qisqaradi, minuslar plus beradi. :: Ag'darish $-1$ daraja talabi.
+- $\frac{a+2}8-\frac a8=\frac14$, $\left(\frac14\right)^{-1}=4$ :: $a$ yo'qoldi. :: $\frac28=\frac14$, teskarisi 4.
+R D
+V $a=1$: $(-3+2)\cdot\left(\frac13-3\right)=\frac83$; $\left(\frac38-\frac18\right)^{-1}=4$.
+E Tashqi $-1$ darajani unutib $\frac14$ olish.
+B $\left(\frac{a+2}8-\frac a8\right)^{-1}=4$
+@3v24
+S Soddalashtiring: $$\left(\frac{x^2}{a^2}-\frac xa+1\right)\left(\frac{x^2}{a^2}+\frac xa+1\right)\cdot\frac a{x^4+x^2a^2+a^4}$$
+O $a$::$\frac1a$::$\frac1{a^2}$::$\frac1{a^3}$
+T qisqa ko'paytirish, almashtirish
+G $a\ne0$.
+H $u=\frac{x^2}{a^2}+1$, $v=\frac xa$ deb oling.
+M $(u-v)(u+v)=u^2-v^2$.
+- $\left(\frac{x^2}{a^2}+1\right)^2-\frac{x^2}{a^2}=\frac{x^4}{a^4}+\frac{x^2}{a^2}+1$ :: Kvadratlar ayirmasi. :: $2\cdot\frac{x^2}{a^2}-\frac{x^2}{a^2}=\frac{x^2}{a^2}$.
+- $\frac{x^4+x^2a^2+a^4}{a^4}$ :: Umumiy maxraj $a^4$. :: Uchinchi ko'paytuvchi maxrajidagi ifoda paydo bo'ldi.
+- $\frac{x^4+x^2a^2+a^4}{a^4}\cdot\frac a{x^4+x^2a^2+a^4}=\frac1{a^3}$ :: Qisqartirdik. :: $\frac a{a^4}=\frac1{a^3}$.
+R D
+V $x=0,a=2$: $1\cdot1\cdot\frac2{16}=\frac18=\frac1{2^3}$.
+E $\frac a{a^4}$ ni $\frac1{a^4}$ yoki $a^3$ deb olish.
+B $\frac{x^4+x^2a^2+a^4}{a^4}\cdot\frac a{x^4+x^2a^2+a^4}=\frac1{a^3}$
+@3v25
+S $x=5+\sqrt7$; $y=5-\sqrt7$ bo'lganda ifodaning qiymatini toping. $$\frac{x^2-6xy+y^2}{x+y-6}$$
+O 10::$-10$::11::$-11$
+T qo'shma sonlar, simmetrik ifoda
+G $x$ va $y$ — qo'shma sonlar. Ifoda ularga nisbatan simmetrik.
+H $x+y$ va $xy$ ni toping.
+M $x^2+y^2=(x+y)^2-2xy$.
+- $x+y=10$, $xy=25-7=18$ :: Qo'shma sonlarning yig'indisi va ko'paytmasida ildiz yo'q. :: $(5+\sqrt7)(5-\sqrt7)=5^2-7$.
+- $x^2-6xy+y^2=(x+y)^2-8xy=100-144=-44$ :: To'liq kvadratga keltirdik. :: $-2xy-6xy=-8xy$.
+- $\frac{-44}{10-6}=-11$ :: Bo'ldik. :: Maxraj $x+y-6=4$.
+R D
+C X,Y=5+sqrt(7),5-sqrt(7); r=simplify(expand(X**2-6*X*Y+Y**2)/(X+Y-6))
+V $x^2+y^2=64$: $64-6\cdot18=-44$, $-44:4=-11$.
+E $(x+y)^2-6xy$ deb, $2xy$ ni ayirishni unutish ($-8:4=-2$).
+B $\frac{100-8\cdot18}{10-6}=-11$
+@3v26
+S Soddalashtiring: $$\frac1{b(b+3)}+\frac1{(b+3)(b+6)}+\frac1{(b+6)(b+9)}+\frac1{(b+9)(b+12)}$$
+O $\frac4{b(b+12)}$::$\frac2{b(b+12)}$::$\frac1{b(b+12)}$::1
+T teleskopik yig'indi
+G Har maxrajda farqi 3 ga teng ikki ko'paytuvchi bor.
+H $\frac1b-\frac1{b+3}$ nimaga teng?
+M $\frac1{n(n+3)}=\frac13\left(\frac1n-\frac1{n+3}\right)$.
+- $\frac1{b(b+3)}=\frac13\left(\frac1b-\frac1{b+3}\right)$ :: Kasrni ikki kasr ayirmasiga yoydik. :: Ayirmani hisoblasak suratda 3 chiqadi, shuning uchun 3 ga bo'lamiz.
+- $\frac13\left(\frac1b-\frac1{b+12}\right)$ :: Oraliq hadlar qo'shnisi bilan yo'qoladi. :: Teleskop kabi yig'iladi: birinchi va oxirgi had qoladi.
+- $\frac13\cdot\frac{12}{b(b+12)}=\frac4{b(b+12)}$ :: Umumiy maxraj. :: $b+12-b=12$, $12:3=4$.
+R A
+V $b=3$: $\frac1{18}+\frac1{54}+\frac1{108}+\frac1{180}=\frac4{45}$ va $\frac4{3\cdot15}=\frac4{45}$.
+E $\frac13$ ko'paytuvchini unutib $\frac{12}{b(b+12)}$ olish.
+B $\frac13\left(\frac1b-\frac1{b+12}\right)=\frac4{b(b+12)}$
+@3v27
+S Soddalashtiring: $$\left(\frac a{0,5a+1}+\frac{\frac23a}{2-a}+\frac{2a}{\frac14a^2-1}\right)\cdot\frac{0,5a-1}{0,5a-2}$$
+O $\frac{3a}{4(a+4)}$::$\frac{3a}{4(a-4)}$::$\frac{4a}{3(a+4)}$::$\frac{4a}{3(a-4)}$
+T kasr koeffitsiyentlar, umumiy maxraj
+G $a\ne\pm2$, $a\ne4$.
+H Kasr koeffitsiyentlardan qutuling: surat-maxrajni 2, 4 ga ko'paytiring.
+M Koeffitsiyentlarni butunlash, umumiy maxraj $a^2-4$.
+- $\frac{2a}{a+2}-\frac{2a}{3(a-2)}+\frac{8a}{a^2-4}$ :: Har kasrni butun koeffitsiyentli qildik. :: $\frac14a^2-1=\frac{a^2-4}4$, shuning uchun surat 4 ga ko'payadi.
+- $\frac{6a(a-2)-2a(a+2)+24a}{3(a^2-4)}=\frac{4a^2+8a}{3(a^2-4)}$ :: Umumiy maxraj. :: $-12a-4a+24a=8a$.
+- $\frac{4a(a+2)}{3(a-2)(a+2)}=\frac{4a}{3(a-2)}$ :: $a+2$ qisqaradi. :: Suratdan $4a$ ni chiqardik.
+- $\frac{4a}{3(a-2)}\cdot\frac{a-2}{a-4}=\frac{4a}{3(a-4)}$ :: Oxirgi kasrni 2 ga ko'paytirdik. :: $0,5a-1=\frac{a-2}2$, $0,5a-2=\frac{a-4}2$.
+R D
+V $a=1$: $\left(\frac23+\frac23-\frac83\right)\cdot\frac{-0,5}{-1,5}=-\frac43\cdot\frac13=-\frac49$; $\frac4{3\cdot(-3)}=-\frac49$.
+E $\frac{2a}{\frac14a^2-1}$ ni $\frac{2a}{a^2-4}$ deb, 4 ni yo'qotish.
+B $\frac{4a}{3(a-2)}\cdot\frac{a-2}{a-4}=\frac{4a}{3(a-4)}$
+@3v28
+S Soddalashtiring: $$\frac{x+6\sqrt{x-2}+6}{\sqrt{x-2}+4}$$
+O $\sqrt{x-2}-2$::$\sqrt{x-2}+2$::$\sqrt{x+2}-2$::$\sqrt{x+2}+2$
+T belgilash kiritish, kvadrat uchhad
+G $x\ge2$.
+H $\sqrt{x-2}=t$ deb belgilang.
+M Almashtirish va ko'paytuvchilarga ajratish.
+- $x=t^2+2$ :: $t\ge0$. :: $t^2=x-2$ dan $x$ ni ifodaladik.
+- $t^2+2+6t+6=t^2+6t+8=(t+2)(t+4)$ :: Surat uchhad bo'ldi. :: $2+4=6$, $2\cdot4=8$.
+- $\frac{(t+2)(t+4)}{t+4}=t+2=\sqrt{x-2}+2$ :: Qisqartirdik. :: $t+4>0$, nolga bo'lish xavfi yo'q.
+R B
+C u=symbols('u',positive=True); r=cancel((u**2+2+6*u+6)/(u+4)); o=[u-2,u+2,sqrt(u**2+4)-2,sqrt(u**2+4)+2]
+V $x=6$: $\frac{6+12+6}{2+4}=4$ va $\sqrt4+2=4$.
+E $x$ ni $t^2-2$ deb almashtirish.
+B $\frac{(t+2)(t+4)}{t+4}=t+2$
+@3v29
+S $a=\sqrt7-0,125$ bo'lganda ifodaning qiymatini toping. $$\frac1{\sqrt{a^2+7-2\sqrt7a}}$$
+O 0::1::4::8
+T modul, to'liq kvadrat
+G Ildiz ostida to'liq kvadrat bor.
+H $a^2-2\sqrt7a+7=(a-\sqrt7)^2$.
+M $\sqrt{u^2}=|u|$.
+- $\sqrt{(a-\sqrt7)^2}=|a-\sqrt7|$ :: To'liq kvadratdan ildiz modul beradi. :: $7=(\sqrt7)^2$.
+- $a-\sqrt7=-0,125$, $|-0,125|=0,125$ :: Berilgan $a$ ni qo'ydik. :: Ildiz qiymati manfiy bo'lmaydi.
+- $\frac1{0,125}=8$ :: Teskari son. :: $0,125=\frac18$.
+R D
+C A=sqrt(7)-Rational(1,8); r=simplify(1/sqrt(expand(A**2+7-2*sqrt(7)*A)))
+V $\left(-\frac18\right)^2=\frac1{64}$, $\sqrt{\frac1{64}}=\frac18$, teskarisi 8.
+E Modulsiz $-8$ hosil qilish.
+B $\frac1{|a-\sqrt7|}=\frac1{0,125}=8$
+@3v30
+S Soddalashtiring: $$\frac1{1+\sqrt6}+\frac1{\sqrt6+\sqrt{11}}+\cdots+\frac1{\sqrt{5n-4}+\sqrt{5n+1}}$$
+O $\frac{\sqrt{5n}-1}5$::$\frac{\sqrt{5n-1}-1}5$::$\frac{\sqrt{5n+1}-1}5$::$\frac{\sqrt{5n+1}+1}5$
+T teleskopik yig'indi, irratsionallikdan qutqarish
+G $n$ ta had. Har maxrajda ildiz ostidagi sonlar farqi 5.
+H Har kasrni qo'shmasiga ko'paytiring.
+M Qo'shmaga ko'paytirish va hadlarning o'zaro yo'qolishi.
+- $\frac1{\sqrt{5n-4}+\sqrt{5n+1}}=\frac{\sqrt{5n+1}-\sqrt{5n-4}}5$ :: Maxraj $(5n+1)-(5n-4)=5$ bo'ladi. :: Kvadratlar ayirmasi ildizlarni yo'qotadi.
+- $\frac{(\sqrt6-1)+(\sqrt{11}-\sqrt6)+\cdots+(\sqrt{5n+1}-\sqrt{5n-4})}5$ :: Hamma hadda maxraj bir xil — 5. :: Har bir ildiz bir marta plus, bir marta minus bilan uchraydi.
+- $\frac{\sqrt{5n+1}-1}5$ :: Faqat birinchi va oxirgi had qoladi. :: Zinapoyaning boshi va oxiri orasidagi balandlik kabi.
+R C
+C f=[lambda q:(sqrt(5*q)-1)/5,lambda q:(sqrt(5*q-1)-1)/5,lambda q:(sqrt(5*q+1)-1)/5,lambda q:(sqrt(5*q+1)+1)/5]
+A_,B_=symbols('A_ B_'); assert expand((B_-A_)*(A_+B_))==B_**2-A_**2 and expand((5*n+1)-(5*n-4))==5
+pick={l:all(abs(N(sum(1/(sqrt(5*i-4)+sqrt(5*i+1)) for i in range(1,q+1))-g(q),30))<1e-20 for q in(1,2,7)) for l,g in zip('ABCD',f)}
+V $n=1$: $\frac1{1+\sqrt6}=\frac{\sqrt6-1}5$ — formula bilan bir xil. Har qo'shni had uchun ayirma ham mos.
+E Birinchi hadning $-1$ ini unutish yoki 5 ga bo'lmaslik.
+B $\frac15\left(\sqrt{5n+1}-\sqrt1\right)$

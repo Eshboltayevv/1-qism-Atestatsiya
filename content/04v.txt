@@ -1,0 +1,447 @@
+@4v1
+S $1^3+2^3+3^3+\cdots+21^3\equiv x\pmod{19}$ bo'lsa, $x$ ni toping.
+O 1::3::7::9
+T juftlash, qoldiqlar
+G 21 ta kub yig'indisining 19 ga bo'lgandagi qoldig'i.
+H $k^3+(19-k)^3$ soni 19 ga bo'linadi.
+M Juftlash va ortib qolgan hadlar.
+- $1^3+2^3+\cdots+18^3\equiv0$ :: $k$ va $19-k$ juftlari yo'qoladi: 9 ta juft. :: $(19-k)^3\equiv-k^3$, chunki toq darajada minus saqlanadi.
+- $19^3\equiv0$, $20^3\equiv1^3=1$, $21^3\equiv2^3=8$ :: Ortib qolgan uch had. :: $20=19+1$, $21=19+2$.
+- $0+0+1+8=9$ :: Bu savolda so'ralgan kattalikning o'zi. :: Faqat oxirgi ikki had hissa qo'shdi.
+R D
+C r=sum(q**3 for q in range(1,22))%19
+V Formula bilan: $\left(\frac{21\cdot22}2\right)^2=231^2$, $231=19\cdot12+3$, $3^2=9$.
+E 21 gacha emas, 19 gacha deb o'ylab 0 topish.
+B $1..18$: 0; $1^3+2^3=9$
+A Kublar yig'indisi formulasi: $231^2\equiv3^2=9$.
+@4v2
+O Yakshanba::Dushanba::Seshanba::Chorshanba
+T hafta kunlari, 7 ga qoldiq
+G Bugun seshanba. 100 kun orqaga qaytamiz.
+H Hafta kunlari 7 kunda takrorlanadi.
+M 100 ni 7 ga bo'lgandagi qoldiq.
+- $100=7\cdot14+2$ :: 14 hafta orqaga qaytsak yana seshanba. :: To'liq haftalar kunni o'zgartirmaydi.
+- Seshanbadan 2 kun oldin: dushanba, yakshanba :: Qoldiq kunlarni orqaga sanaymiz. :: 1 kun oldin — dushanba, 2 kun oldin — yakshanba.
+R A
+C pick='ABCD'[{6:0,0:1,1:2,2:3}[(1-100)%7]]
+V Oldinga tekshirish: yakshanbadan 100 kun keyin $+2$ kun — seshanba.
+E Oldinga sanab payshanbani izlash yoki 2 o'rniga 1 kun qaytish.
+B $100=7\cdot14+2$; seshanba $-2=$ yakshanba
+@4v3
+O Yakshanba::Dushanba::Seshanba::Chorshanba
+T hafta kunlari, kabisa yili
+G 1999-yil 19-may chorshanba. 2009-yil 19-may qaysi kun?
+H Oddiy yil 365 kun, u 7 ga bo'linganda qoldiq 1.
+M Yillar soni + kabisa kunlari.
+- $365=7\cdot52+1$ :: Har oddiy yil kunni 1 ga suradi. :: 52 hafta va 1 kun.
+- Kabisa yillar: 2000, 2004, 2008 — yana 3 kun :: Uchala 29-fevral ham 1999-yil maydan 2009-yil maygacha oraliqda. :: Kabisa yilda 366 kun, surilish 2 kun.
+- $10+3=13=7+6$ :: Jami surilish 6 kun. :: 13 kundan bir haftasini tashlaymiz.
+- Chorshanba $+6=$ seshanba :: Yoki 1 kun orqaga. :: 7 kun keyin yana chorshanba, 6 kun keyin undan bir kun oldin.
+R C
+C import datetime; assert datetime.date(1999,5,19).weekday()==2; pick={6:'A',0:'B',1:'C',2:'D'}[datetime.date(2009,5,19).weekday()]
+V Kunlar soni: $3650+3=3653=7\cdot521+6$.
+E Kabisa yillarni hisobga olmay 10 kun surish.
+B $10+3=13\equiv6$; chorshanba $+6=$ seshanba
+@4v4
+T EKUK, hafta kunlari
+G Umid har 12, Firdavs har 30 kunda navbatda. Birinchi umumiy navbat seshanba. Yana birga va seshanba bo'ladigan Umid navbatining raqami kerak.
+H Oraliq 12, 30 va 7 ga bo'linishi kerak.
+M Uch sonning EKUKi va navbat raqami.
+- EKUK$(12, 30)=60$ :: Har 60 kunda birga navbatda. :: $12=2^2\cdot3$, $30=2\cdot3\cdot5$.
+- EKUK$(60, 7)=420$ :: Yana seshanba bo'lishi uchun kunlar soni 7 ga bo'linsin. :: 60 va 7 o'zaro tub.
+- $420:12=35$ oraliq, $35+1=36$-navbat :: Birinchi navbat 0-kunda bo'lgan. :: 1-navbat 0-kun, 2-navbat 12-kun, demak raqam oraliqdan bitta ko'p.
+R D
+C r=lcm(12,30,7)//12+1
+V 36-navbat: $(36-1)\cdot12=420$-kun; $420:30=14$, $420:7=60$.
+E 35 ni belgilash: birinchi navbatni sanamaslik (C variant).
+B $420:12+1=36$
+@4v5
+S $64^{11}\equiv x\pmod{23}$ bo'lsa, $x$ ni toping.
+O 22::11::2::1
+T Ferma kichik teoremasi
+G 23 tub son, $64=2^6=8^2$.
+H $64^{11}=8^{22}$.
+M $a^{22}\equiv1\pmod{23}$.
+- $64^{11}=(8^2)^{11}=8^{22}$ :: Ko'rsatkichda 22 hosil bo'ldi. :: Daraja darajaga ko'tarilsa ko'rsatkichlar ko'paytiriladi.
+- $8^{22}\equiv1\pmod{23}$ :: Ferma: $p-1=22$. :: 8 soni 23 ga bo'linmaydi, shuning uchun teorema ishlaydi.
+R D
+C r=pow(64,11,23)
+V $64\equiv18\equiv-5$; $2^{11}=2048=23\cdot89+1$, demak $64^{11}=(2^{11})^6\equiv1$.
+E Ferma teoremasini $64^{11}$ ga to'g'ridan-to'g'ri qo'llab $-1\equiv22$ deb o'ylash.
+B $64^{11}=8^{22}\equiv1$
+@4v6
+T qoldiqli bo'lish, manfiy son
+G Manfiy sonni 5 ga bo'lgandagi qoldiq.
+H Qoldiq hech qachon manfiy bo'lmaydi.
+M $a=bq+r$, $0\le r<b$.
+- $-11=5\cdot(-3)+4$ :: $-15$ — $-11$ dan kichik eng yaqin karrali. :: Sonlar o'qida $-11$ dan chapdagi 5 ga karrali son $-15$.
+- $r=4$, $0\le4<5$ :: Qoldiq sharti bajarildi. :: $-11=5\cdot(-2)-1$ yozuvida $-1$ qoldiq bo'la olmaydi.
+R D
+C r=(-11)%5
+V $-15+4=-11$.
+E 11 ni bo'lib, qoldiqni 1 deb belgilash (A variant).
+B $-11=5\cdot(-3)+4$
+@4v7
+S $1\cdot2\cdot3\cdot4\cdots55$ ko'paytma nechta nol bilan tugaydi?
+O 13::12::11::10
+T faktorial, nollar soni
+G Bu $55!$. Oxirgi nollar sonini topamiz.
+H 5 ko'paytuvchilarini sanang.
+M Lejandr formulasi.
+- $55:5=11$ :: 5 ga karrali 11 ta son. :: 5, 10, ..., 55.
+- $25$ va $50$ — yana 2 ta :: 25 ga karrali sonlarda ikkinchi 5 bor. :: $50=2\cdot5\cdot5$.
+- $11+2=13$ :: Har 5 bitta juft son bilan nol beradi. :: Juft sonlar 5 ga karralilardan ancha ko'p.
+R A
+C s_=str(math.factorial(55)); r=len(s_)-len(s_.rstrip('0'))
+V Kichik holat: $10!=3628800$ — 2 ta nol, $10:5=2$.
+E 25 va 50 dagi qo'shimcha beshliklarni unutib 11 ni tanlash.
+B $11+2=13$
+@4v8
+S $2^{100}$ ning oxirgi ikki raqamini toping?
+O 04::52::56::76
+T oxirgi ikki raqam
+G 100 ga bo'lgandagi qoldiq.
+H $2^{10}=1024$. 24 ning kvadrati nima bilan tugaydi?
+M Oxirgi ikki raqam bilan ishlash.
+- $2^{10}\to24$ :: 1024 ning oxiri. :: Boshqa raqamlar natijaning oxirgi ikki raqamiga ta'sir qilmaydi.
+- $24^2=576\to76$, ya'ni $2^{20}\to76$ :: Kvadratga ko'tardik. :: $2^{20}=1048576$.
+- $76^2=5776\to76$ :: 76 ning istalgan darajasi 76 bilan tugaydi. :: Shuning uchun $2^{40},2^{60},\ldots$ ham 76.
+- $2^{100}=(2^{20})^5\to76$ :: Bu savolda so'ralgan kattalikning o'zi. :: $100=20\cdot5$.
+R D
+C q=pow(2,100,100); pick={l:v==q for l,v in zip('ABCD',(4,52,56,76))}
+V $2^{100}=1267650600228229401496703205376$ — oxiri 76.
+E Faqat oxirgi raqam 6 ni topib, 56 ni tanlash.
+B $2^{20}\to76$; $76^n\to76$
+@4v9
+S $6^{46}$ ni 23 ga bo'lgandagi qoldiqni toping.
+O 22::21::17::13
+T Ferma kichik teoremasi
+G 23 tub son.
+H $46=2\cdot22+2$.
+M $a^{22}\equiv1\pmod{23}$.
+- $6^{46}=(6^{22})^2\cdot6^2\equiv6^2$ :: 44 ta ko'paytuvchi 1 ga aylandi. :: Ferma teoremasi.
+- $36=23+13$ :: Qoldiq 13. :: 36 dan 23 ni ayirdik.
+R D
+C r=pow(6,46,23)
+V $6^{11}\equiv1$ yoki $-1$ bo'ladi, kvadrati baribir 1; demak $6^{44}\equiv1$.
+E 46 ni 23 ga bo'lib, $6^0=1$ deb olish.
+B $6^{46}\equiv6^2=36\equiv13$
+@4v10
+S $7^{30}+7^{60}$ ni 13 ga bo'lgandagi qoldiqni toping.
+O 11::12::0::5
+T Ferma kichik teoremasi
+G 13 tub son, $7^{12}\equiv1$.
+H $7^{60}=(7^{30})^2$.
+M Ko'rsatkichlarni 12 ga bo'lish.
+- $7^{60}=(7^{12})^5\equiv1$ :: 60 soni 12 ga karrali. :: Ferma teoremasi.
+- $7^{30}=(7^{12})^2\cdot7^6\equiv7^6$ :: $30=24+6$. :: 24 ta ko'paytuvchi 1 beradi.
+- $7^2=49\equiv-3$, $7^6\equiv-27\equiv-1$ :: $49=52-3$, $-27=-26-1$. :: $(-3)^3=-27$.
+- $-1+1=0$ :: Yig'indi bo'linadi. :: Qoldiqlar 12 va 1.
+R C
+C r=(pow(7,30,13)+pow(7,60,13))%13
+V $7^{30}\equiv-1$ bo'lgani uchun $7^{60}\equiv(-1)^2=1$ — mos.
+E $7^6\equiv1$ deb 2 olish.
+B $-1+1=0$
+@4v11
+S $12^{1231}+14^{4324}$ ifodani 13 ga bo'lgandagi qoldiqni toping.
+O 1::2::3::0
+T qoldiqlar, $-1$ usuli
+G Asoslar 13 ga juda yaqin.
+H $12=13-1$, $14=13+1$.
+M $\pm1$ bilan almashtirish.
+- $12^{1231}\equiv(-1)^{1231}=-1$ :: Ko'rsatkich toq. :: Toq sondagi minuslar minus beradi.
+- $14^{4324}\equiv1^{4324}=1$ :: 1 ning darajasi 1. :: Ko'rsatkichning kattaligi ahamiyatsiz.
+- $-1+1=0$ :: Qoldiq 0. :: Yig'indi 13 ga bo'linadi.
+R D
+C r=(pow(12,1231,13)+pow(14,4324,13))%13
+V Kichik holat: $12+14=26=13\cdot2$.
+E $(-1)^{1231}$ ni 1 deb olib, 2 ni tanlash.
+B $(-1)+1=0$
+@4v12
+S $4^{100}$ ni oxirgi ikki raqamini toping.
+O 64::76::96::44
+T oxirgi ikki raqam
+G $4^{100}=2^{200}$.
+H $4^5=1024$.
+M 76 bilan tugaydigan darajani topish.
+- $4^5=1024\to24$ :: Beshinchi daraja. :: $4^5=2^{10}$.
+- $4^{10}\to24^2=576\to76$ :: Kvadratga ko'tardik. :: $5\cdot2=10$.
+- $4^{100}=(4^{10})^{10}\to76$ :: 76 ning darajalari 76 bilan tugaydi. :: $76\cdot76=5776$.
+R B
+C q=pow(4,100,100); pick={l:v==q for l,v in zip('ABCD',(64,76,96,44))}
+V $4^{10}=1048576$ — oxiri 76.
+E Faqat birlar raqami 6 bo'yicha 96 ni tanlash.
+B $4^{10}\to76$; $4^{100}\to76$
+@4v13
+S $2^{100}+3^{100}$ yig'indini 5 ga bo'lgandagi qoldiqni toping.
+O 0::1::2::3
+T Ferma kichik teoremasi
+G 5 tub son.
+H $2^4=16$, $3^4=81$.
+M $a^4\equiv1\pmod5$.
+- $2^{100}=(2^4)^{25}\equiv1$ :: $16=15+1$. :: 100 soni 4 ga bo'linadi.
+- $3^{100}=(3^4)^{25}\equiv1$ :: $81=80+1$. :: Xuddi shu mulohaza.
+- $1+1=2$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: Qoldiqlar yig'indisi 5 dan kichik.
+R C
+C r=(pow(2,100,5)+pow(3,100,5))%5
+V Oxirgi raqamlar: $2^{100}\to6$, $3^{100}\to1$; $6+1=7=5+2$.
+E $2+3=5$ dan yig'indi har doim 5 ga bo'linadi deyish (bu faqat toq ko'rsatkichda to'g'ri).
+B $1+1=2$
+@4v14
+S $12^{1265}+14^{2842}+13^{245}$ yig'indini 13 ga bo'lgandagi qoldiqni toping.
+O 0::2::4::6
+T qoldiqlar, $-1$ usuli
+G Uch had: asoslari 13 dan bitta kam, bitta ko'p va 13 ning o'zi.
+H Asoslar qoldig'i: $-1$, 1, 0.
+M Asosni qoldig'i bilan almashtirish.
+- $12^{1265}\equiv(-1)^{1265}=-1$ :: 1265 toq. :: Oxirgi raqami 5 — toq son.
+- $14^{2842}\equiv1$ :: $14=13+1$. :: 1 ning har darajasi 1.
+- $13^{245}\equiv0$ :: 13 ga karrali. :: Ko'paytuvchilar orasida 13 bor.
+- $-1+1+0=0$ :: Qoldiq 0. :: Birinchi ikki had yo'qoladi.
+R A
+C r=(pow(12,1265,13)+pow(14,2842,13)+pow(13,245,13))%13
+V Kichik holat: $12+14+13=39=13\cdot3$.
+E $13^{245}$ ning qoldig'ini 1 deb olish.
+B $-1+1+0=0$
+@4v15
+S $1289^{545}-1$ ifodani 9 ga bo'lgandagi qoldiqni toping.
+O 0::2::4::6
+T 9 ga bo'linish, daraja davri
+G Asosiy bo'limdagi 20-misolga o'xshash, lekin 1 ayriladi.
+H $1289\equiv2\pmod9$.
+M Asos va ko'rsatkichni kichraytirish.
+- $1+2+8+9=20\equiv2$ :: Raqamlar yig'indisi. :: 9 ga bo'linish belgisi qoldiqni ham beradi.
+- $2^6=64\equiv1$, $545=6\cdot90+5$ :: Davr 6. :: $64=63+1$.
+- $2^5=32\equiv5$, $5-1=4$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: $32=27+5$.
+R C
+C r=(pow(1289,545,9)-1)%9
+V $1289^{545}\equiv5$, shuning uchun ayirma $4$, yig'indi esa 6 bo'lardi.
+E Ishorani adashtirib $5+1=6$ olish (D variant).
+B $2^{545}\equiv5$; $5-1=4$
+@4v16
+S $2^{70}+3^{70}$ ni 13 ga bo'lgandagi qoldiqni toping.
+O 1::0::2::3
+T Ferma kichik teoremasi, daraja davri
+G 13 tub son.
+H $2^6=64\equiv-1$, $3^3=27\equiv1$.
+M Darajalar davri.
+- $2^{70}=(2^6)^{11}\cdot2^4\equiv-16\equiv10$ :: $70=66+4$, $(-1)^{11}=-1$. :: $-16+26=10$.
+- $3^{70}=(3^3)^{23}\cdot3\equiv3$ :: $70=69+1$. :: $27=26+1$.
+- $10+3=13\equiv0$ :: Yig'indi 13 ga bo'linadi. :: Qoldiq 13 emas, 0 bo'ladi.
+R B
+C r=(pow(2,70,13)+pow(3,70,13))%13
+V $4^{35}+9^{35}$ ko'rinishida toq darajali yig'indi $4+9=13$ ga bo'linadi.
+E Oxirida 13 ni qoldiq deb qoldirish.
+B $10+3=13\equiv0$
+A $2^{70}+3^{70}=4^{35}+9^{35}$; $a^n+b^n$ toq $n$ da $a+b=13$ ga bo'linadi.
+@4v17
+S $2^{15761}-1$ ni 25 ga bo'lgandagi qoldiqni toping.
+O 0::1::2::3
+T Eyler teoremasi
+G $\varphi(25)=20$, demak $2^{20}\equiv1$.
+H 15761 ni 20 ga bo'ling.
+M Ko'rsatkichni davrga bo'lish.
+- $15761=20\cdot788+1$ :: Qoldiq 1. :: $15760$ oxirida 60 bor, 20 ga bo'linadi.
+- $2^{15761}\equiv2^1=2$ :: 788 ta davr 1 beradi. :: $1\cdot2=2$.
+- $2-1=1$ :: Bu savolda so'ralgan kattalikning o'zi. :: Ayirmaning qoldig'i.
+R B
+C r=(pow(2,15761,25)-1)%25
+V $2^{21}=2097152=25\cdot83886+2$, $2-1=1$.
+E $-1$ ni unutib 2 ni tanlash.
+B $2^{15761}\equiv2$; $2-1=1$
+@4v18
+S $2^{2024}+1$ sonini 17 ga bo'lgandagi qoldiqni toping.
+O 1::2::3::4
+T daraja davri
+G 17 ga bo'lgandagi qoldiq.
+H $2^4=16\equiv-1\pmod{17}$.
+M $-1$ hosil qilish.
+- $2^4\equiv-1$ :: $16=17-1$. :: Eng qulay daraja shu.
+- $2^{2024}=(2^4)^{506}\equiv(-1)^{506}=1$ :: 506 juft. :: $2024:4=506$.
+- $1+1=2$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: Qo'shiluvchi 1 ni qo'shdik.
+R B
+C r=(pow(2,2024,17)+1)%17
+V $2^8=256=17\cdot15+1$, 2024 soni 8 ga bo'linadi.
+E $(-1)^{506}$ ni $-1$ deb 0 olish.
+B $(-1)^{506}+1=2$
+@4v19
+S $x>1$ bo'lganda, $77\equiv5\pmod x$ tengligini qanoatlantiruvchi nechta $x$ butun soni mavjud?
+O 13::12::11::10
+T taqqoslama ta'rifi, bo'luvchilar soni
+G $77\equiv5\pmod x$ — ayirma $x$ ga bo'linadi degani.
+H $77-5$ ning bo'luvchilarini sanang.
+M Taqqoslama ta'rifi.
+- $77-5=72$ soni $x$ ga bo'linadi :: Ta'rif: $a\equiv b\pmod x$ bo'lsa $x\mid a-b$. :: Bir xil qoldiq ayirmada yo'qoladi.
+- $72=2^3\cdot3^2\Rightarrow(3+1)(2+1)=12$ ta bo'luvchi :: Bo'luvchilar soni formulasi. :: 2 ning darajasi 0–3, 3 niki 0–2 bo'lishi mumkin.
+- $12-1=11$ :: $x>1$, shuning uchun 1 ni chiqaramiz. :: Shartdagi cheklov aynan shu uchun berilgan.
+R C
+C r=sum(1 for q in range(2,100) if (77-5)%q==0)
+V Bo'luvchilar: 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 — 11 ta.
+E $x>5$ bo'lishi shart deb o'ylash. Bu "qoldiq 5" sharti emas, taqqoslama.
+B $72=2^3\cdot3^2$; $12-1=11$
+@4v20
+S $\overline{4x0x}$ to'rt xonali son bo'lganda, $\overline{4x0x}\equiv0\pmod x$ tengligini qanoatlantiruvchi nechta $x$ qiymati mavjud?
+O 3::4::5::7
+T xona birliklari, bo'linish
+G Son $x$ raqamiga bo'linishi kerak, $x$ — 1 dan 9 gacha raqam.
+H Sonni xona birliklariga yoying.
+M $\overline{4x0x}=4000+101x$.
+- $4000+100x+x=4000+101x$ :: Yoyilma. :: $x$ yuzlar va birlar xonasida turibdi.
+- $101x$ doim $x$ ga bo'linadi, demak 4000 soni $x$ ga bo'linishi kerak :: Yig'indi bo'linishi uchun qolgan qism ham bo'linsin. :: $x$ ga karrali qismni tashlab yuboramiz.
+- $x\in\{1, 2, 4, 5, 8\}$ — 5 ta :: 4000 ning bir xonali bo'luvchilari. $x=0$ yaramaydi. :: $4000=2^5\cdot5^3$, unda 3 va 7 yo'q.
+R C
+C r=sum(1 for q in range(1,10) if (4000+101*q)%q==0)
+V $4808:8=601$, $4505:5=901$, $4404:4=1101$, $4202:2=2101$, $4101:1=4101$.
+E $x=1$ ni unutish (4 ta) yoki $x=0$ ni qo'shish.
+B $4000+101x$; $x\mid4000$: 1, 2, 4, 5, 8
+@4v21
+S $1,\underbrace{2}_{\text{2-had}},4,6,\underbrace{8}_{\text{5-had}},1,2,4,6,8,1,2,\ldots$ ketma-ketligining 368-hadi nechaga teng?
+O 1::2::4::6
+T davriy ketma-ketlik
+G 1, 2, 4, 6, 8 beshligi takrorlanadi. 368-had kerak.
+H Davr uzunligi 5.
+M Had raqamini davrga bo'lish.
+- $368=5\cdot73+3$ :: 73 ta to'liq davr va yana 3 ta had. :: $5\cdot73=365$.
+- Davrning 3-hadi — 4 :: 1, 2, 4. :: 366-had 1, 367-had 2, 368-had 4.
+R C
+C r=[1,2,4,6,8][(368-1)%5]
+V 365-had — 8 (davr oxiri), keyin 1, 2, 4.
+E Hadlarni 0 dan sanab 6 ni olish.
+B $368=5\cdot73+3$; 3-had $=4$
+@4v22
+S $10^{2748}+2$ ni 17 ga bo'lgandagi qoldiqni toping.
+O 15::1::2::3
+T Ferma kichik teoremasi
+G 17 tub son.
+H $10^2\equiv-2\pmod{17}$.
+M Ko'rsatkichni 16 ga bo'lish.
+- $2748=16\cdot171+12$ :: Ferma: $10^{16}\equiv1$. :: $16\cdot171=2736$.
+- $10^{12}=(10^2)^6\equiv(-2)^6=64\equiv13$ :: $100=102-2$, $64=51+13$. :: Kichik manfiy son bilan hisob qulay.
+- $13+2=15$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: $15<17$.
+R A
+C r=(pow(10,2748,17)+2)%17
+V $10^4\equiv4$, $10^8\equiv16$, $10^{12}\equiv64\equiv13$.
+E $10^{12}$ ni 1 deb olib 3 ni tanlash.
+B $10^{2748}\equiv(-2)^6\equiv13$; $13+2=15$
+@4v23
+S Bugun chorshanba bo'lsa, $3^{73}$ kundan keyin haftaning qaysi kuni bo'ladi?
+O Seshanba::Chorshanba::Payshanba::Shanba
+T hafta kunlari, Ferma teoremasi
+G $3^{73}$ kunni 7 ga bo'lgandagi qoldiq kerak.
+H $3^6\equiv1\pmod7$.
+M Ferma teoremasi va kun sanash.
+- $73=6\cdot12+1\Rightarrow3^{73}\equiv3\pmod7$ :: 12 ta to'liq davr. :: $3^6=729=7\cdot104+1$.
+- Chorshanba $+3=$ shanba :: Payshanba, juma, shanba. :: To'liq haftalar kunni o'zgartirmaydi.
+R D
+C pick={1:'A',2:'B',3:'C',5:'D'}[(2+pow(3,73,7))%7]
+V Kichik holat: $3^1=3$ kundan keyin ham shanba.
+E $3^{73}$ ni 1 qoldiqli deb payshanbani tanlash.
+B $3^{73}\equiv3$; chorshanba $+3=$ shanba
+@4v24
+O Payshanba::Juma::Shanba::Yakshanba
+T hafta kunlari, oraliqlar
+G Navbatlar orasi 4 kun. 3-navbat yakshanba, 18-navbat qaysi kun?
+H 3-dan 18-gacha nechta oraliq bor?
+M Oraliqlar soni × 4, keyin 7 ga bo'lish.
+- $18-3=15$ oraliq, $15\cdot4=60$ kun :: Navbat raqamlari farqi — oraliqlar soni. :: 1-dan 2-navbatgacha bitta oraliq.
+- $60=7\cdot8+4$ :: 8 hafta va 4 kun. :: To'liq haftalarni tashlaymiz.
+- Yakshanba $+4=$ payshanba :: Dushanba, seshanba, chorshanba, payshanba. :: Bitta-bitta sanash xatoni kamaytiradi.
+R A
+C pick={3:'A',4:'B',5:'C',6:'D'}[(6+15*4)%7]
+V Teskari: payshanbadan 60 kun oldin — 4 kun oldin — yakshanba.
+E 16 ta oraliq olib $64\equiv1$ — dushanba chiqarish.
+B $15\cdot4=60\equiv4$; yakshanba $+4=$ payshanba
+@4v25
+S Qizil, Sariq, Yashil chiroqli svetofor berilgan. Avval yashil, keyin sariq va qizil yonadi. So'ngra yana sariq va yashil yonib, shu tarzda davom etadi. Qizil chiroq 15 soniya, sariq chiroq 5 soniya, yashil chiroq 20 soniya yonadi. Svetofor chiroqlari rasmdagidek bir vaqtda yongach, ranglar harakati pastga qarab davom etganda, 1 soatlik vaqt ichida ikkala svetoforda jami necha marta yashil chiroq yonadi? (Rasmda ikkala svetoforda sariq chiroq yongan.)
+T davriy jarayon, chizmali masala
+G Chizmada ikkala svetoforda ham sariq yongan. Tartib: yashil (20 s) → sariq (5 s) → qizil (15 s) → sariq (5 s) → yashil. 1 soatda ikkalasida jami yashil necha marta yonadi?
+H Bitta to'liq davrda sariq necha marta yonadi?
+M Davr uzunligi va davrlar soni.
+- $20+5+15+5=45$ s :: To'liq davr. Sariq ikki marta: yashildan keyin va qizildan keyin. :: Yashildan qizilga ham, qizildan yashilga ham sariq orqali o'tiladi.
+- $3600:45=80$ :: 1 soatdagi davrlar soni butun. :: Har davrda yashil bir marta yonadi.
+- $80\cdot2=160$ :: Ikki svetofor. :: Chizmada ikkalasi bir xil holatda turibdi, ular bir xil ishlaydi.
+R D
+C seq=[('S',5),('Y',20),('S',5),('Q',15)]; tt=0;cn=0;i=0
+while tt<3600:
+    cn+=seq[i%4][0]=='Y'; tt+=seq[i%4][1]; i+=1
+r=2*cn
+V Boshlanish sariq (pastga, yashil tomon) bo'lganda ham 3600 s da aynan 80 davr tugaydi.
+E Sariqni bir marta sanab davrni 40 s deb olish.
+B $45$ s; $3600:45=80$; $80\cdot2=160$
+@4v26
+S $A,B,C,D,E,F$ nuqtalari aylana bo'yida joylashgan. Bir jism $A$ bekatidan boshlab, faqat soat yo'nalishi bo'yicha harakat qilib, boshqa nuqtalardagi bekatlarga to'xtab, yana $A$ bekatiga qaytadi. Bu jism $A$ bekatidan boshlab, 1919 ta bekat o'tgach, qaysi bekatda bo'ladi?
+O $B$::$C$::$D$::$E$
+T davriy harakat, chizmali masala
+G Chizmada soat yo'nalishi bo'yicha tartib: $A,B,C,D,E,F$. $A$ — sanoqdagi birinchi bekat, 1919-bekatni topamiz.
+H Bekatlar 6 tadan takrorlanadi.
+M 1919 ni 6 ga bo'lish.
+- $1919=6\cdot319+5$ :: 319 to'liq aylana va yana 5 bekat. :: $6\cdot319=1914$.
+- 1-bekat $A$, 2 — $B$, 3 — $C$, 4 — $D$, 5 — $E$ :: Sanoq $A$ dan boshlanadi. :: "$A$ bekatidan boshlab" degani $A$ ham sanaladi.
+- 1919-bekat — $E$ :: Qoldiq 5. :: 1915-bekat $A$, 1916 $B$, ..., 1919 $E$.
+R D
+N Agar $A$ dan keyingi 1919 ta o'tish deb tushunilsa, jism $F$ da bo'ladi. $F$ variantlarda yo'q, shuning uchun $A$ birinchi bekat sifatida sanalgan.
+C pick={'B':'A','C':'B','D':'C','E':'D'}['ABCDEF'[(1919-1)%6]]
+V 6-bekat $F$, 7-bekat yana $A$: davr 6 ekani chizmaga mos.
+E $A$ ni sanamay $F$ ni izlash.
+B $1919=6\cdot319+5$; 5-bekat $=E$
+@4v27
+S $[AB]=[BC]=[CD]=[DE]=[EA]=10$ br (birlik). $C$ nuqtasida joylashgan mashina har soniyada soat yo'nalishi bo'yicha 4 br yo'l olganda, 2014 soniyadan keyin qaysi nuqtada bo'ladi?
+O $A$ va $B$ orasida::$B$ nuqtada::$B$ va $C$ orasida::$C$ va $D$ orasida
+T davriy harakat, perimetr, chizmali masala
+G Chizmada muntazam beshburchak, soat yo'nalishi: $A\to B\to C\to D\to E$. Perimetr 50 br.
+H Umumiy yo'lni perimetrga bo'ling.
+M To'liq aylanalarni tashlash.
+- $4\cdot2014=8056$ br :: Bosib o'tilgan yo'l. :: Tezlik × vaqt.
+- $8056=50\cdot161+6$ :: 161 to'liq aylana va 6 br. :: To'liq aylanadan keyin mashina yana $C$ da.
+- $C$ dan $D$ tomonga 6 br, $6<10$ :: Mashina $C$ va $D$ orasida. :: Chizmada soat yo'nalishida $C$ dan keyin $D$ keladi, tomon esa 10 br.
+R D
+C p_=(4*2014)%50; pick={0:'',}.get(p_) or ('D' if 0<p_<10 else 'E')
+V $8050:50=161$, qoldiq 6 br.
+E Yo'nalishni teskari olib $B$ va $C$ orasini belgilash.
+B $8056\equiv6\pmod{50}$; $C\to D$: 6 br
+@4v28
+S $134^{106}$ sonining oxirgi ikki raqamini toping.
+O 34::64::16::92
+T oxirgi ikki raqam, modul
+G $134\equiv34\pmod{100}$.
+H 25 va 4 ga bo'lgandagi qoldiqlarni alohida toping.
+M 4 va 25 modullari.
+- 4 ga: $134$ juft, $134^{106}\equiv0\pmod4$ :: Ikki juft son ko'paytmasi 4 ga bo'linadi. :: Ko'rsatkich 2 dan katta.
+- 25 ga: $134\equiv9$, $9^{10}\equiv1$, $9^{106}\equiv9^6$ :: $9^{10}=3^{20}$, Eyler teoremasi. :: $106=100+6$.
+- $9^2=81\equiv6$, $9^6\equiv6^3=216\equiv16$ :: $216=200+16$. :: 6 ning kubi.
+- 25 ga bo'lganda 16, 4 ga bo'lganda 0: bu 16 :: $16=4\cdot4$. :: 16, 41, 66, 91 ichida 4 ga bo'linadigani faqat 16.
+R C
+C r=pow(134,106,100)
+V $34^2=1156\to56$, $56^2=3136\to36$; $34^6\to36\cdot56=2016\to16$; $34^{20}\to76$, $76\cdot16=1216\to16$.
+E Faqat oxirgi raqam 6 ekanini topib to'xtash (bu yerda yetarli, lekin asoslash kerak).
+B 25: $9^{106}\equiv16$; 4: 0; javob 16
+@4v29
+S $195^{71}$ sonining oxirgi 2 raqamini toping.
+O 15::35::75::25
+T oxirgi ikki raqam
+G 5 bilan tugagan toq sonning darajasi.
+H Bunday son 25 yoki 75 bilan tugaydi. Qaysi biri?
+M 25 va 4 modullari.
+- $195^{71}\equiv0\pmod{25}$ :: 5 ko'paytuvchi ikki martadan ko'p. :: Oxiri 00, 25, 50 yoki 75; son toq, demak 25 yoki 75.
+- $195\equiv3\equiv-1\pmod4$, $(-1)^{71}=-1\equiv3$ :: $196=4\cdot49$. :: Ko'rsatkich toq.
+- $25\equiv1$, $75\equiv3\pmod4\Rightarrow75$ :: 3 qoldiq beradigani 75. :: $75=72+3$.
+R C
+C r=pow(195,71,100)
+V $95^1=95$, $95^2=9025\to25$, $95^3\to75$, $95^4\to25$: toq ko'rsatkichda ($\ge3$) 75.
+E 5 ning darajalari doim 25 bilan tugaydi deb o'ylash.
+B toq daraja: 75
+@4v30
+S $43^{432}$ sonining oxirgi raqamini toping.
+O 1::3::7::9
+T oxirgi raqam, davr
+G Faqat birlar raqami 3 muhim.
+H 3 ning darajalari: 3, 9, 7, 1.
+M Davr 4.
+- $43^{432}$ va $3^{432}$ ning oxirgi raqami bir xil :: O'nlar raqami birlar xonasiga ta'sir qilmaydi. :: $43=40+3$, 40 qatnashgan hadlar 0 bilan tugaydi.
+- $3^1\to3$, $3^2\to9$, $3^3\to7$, $3^4\to1$ :: Davr 4. :: $3^4=81$, keyin yana 3 dan boshlanadi.
+- $432:4=108$, qoldiq 0 $\Rightarrow$ oxirgi raqam 1 :: Davrning oxirgi hadi. :: Qoldiq 0 — to'rtinchi had degani.
+R A
+C r=pow(43,432,10)
+V $43^4=3418801$ — 1 bilan tugaydi.
+E Qoldiq 0 ni $3^0$ yoki "birinchi had" deb 3 olish.
+B $432\equiv0\pmod4$; oxirgi raqam 1

@@ -1,0 +1,267 @@
+{
+ "vaqt": "2026-12-23 09:54",
+ "otdi": 52,
+ "jami": 52,
+ "sinovlar": [
+  {
+   "sinov": "555 noyob ID",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Har bo‘lim soni",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Har yozuvda shart, 4 variant, rasm, yechim, ishora, tekshiruv",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Har qadamda “Nega?” izohi",
+   "natija": "O‘tdi",
+   "izoh": "[]"
+  },
+  {
+   "sinov": "Ko‘chirilgan (takror) yechim yo‘q",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "“19-bet 12” → 2v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/2v12"
+  },
+  {
+   "sinov": "“PDF 20 12” → 2v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/2v12"
+  },
+  {
+   "sinov": "“2 v 12” → 2v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/2v12"
+  },
+  {
+   "sinov": "“19-bet 12-misol” → 2v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/2v12"
+  },
+  {
+   "sinov": "“2-mavzu vazifa 12” → 2v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/2v12"
+  },
+  {
+   "sinov": "“49-bet 12” → 5v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/5v12"
+  },
+  {
+   "sinov": "“PDF 101 15” → 10a15",
+   "natija": "O‘tdi",
+   "izoh": "#/m/10a15"
+  },
+  {
+   "sinov": "“2 v 13” ogohlantiradi va 12, 14 ni taklif qiladi",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "“75-bet 12” ikki alohida natija",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "“12” guruhlangan, avtomatik ochilmaydi",
+   "natija": "O‘tdi",
+   "izoh": "(19, 20)"
+  },
+  {
+   "sinov": "matn: “EKUB k f” → 2v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/2v12"
+  },
+  {
+   "sinov": "matn: “Dilshod devor” → 8a12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/8a12"
+  },
+  {
+   "sinov": "matn: “yong‘oq 280” → 6v19",
+   "natija": "O‘tdi",
+   "izoh": "#/m/6v19"
+  },
+  {
+   "sinov": "matn: “YONG'OQ 280” → 6v19",
+   "natija": "O‘tdi",
+   "izoh": "#/m/6v19"
+  },
+  {
+   "sinov": "matn: “x³+2x²−2x+1” → 5v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/5v12"
+  },
+  {
+   "sinov": "matn: “x^3+2x^2-2x+1” → 5v12",
+   "natija": "O‘tdi",
+   "izoh": "#/m/5v12"
+  },
+  {
+   "sinov": "matn: “√(8+√60)” → 1a22",
+   "natija": "O‘tdi",
+   "izoh": "#/m/1a22"
+  },
+  {
+   "sinov": "matn: “0.00325” → 1a3",
+   "natija": "O‘tdi",
+   "izoh": "#/m/1a3"
+  },
+  {
+   "sinov": "matn: “0,00325” → 1a3",
+   "natija": "O‘tdi",
+   "izoh": "#/m/1a3"
+  },
+  {
+   "sinov": "matn: “bodring” → 6a4",
+   "natija": "O‘tdi",
+   "izoh": "#/m/6a4"
+  },
+  {
+   "sinov": "× · * bir xil",
+   "natija": "O‘tdi",
+   "izoh": "['5v8', '5v8', '5v8']"
+  },
+  {
+   "sinov": "Yechim dastlab yashirin",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Ishora",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Keyingi qadam",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Nega? shu qadamda ochiladi",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Tanlangan qadamdan davom etish",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Hammasini ko‘rsat",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Tekshirish",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Javobni yashir",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Saqlangan, sahifa yangilangach qoladi",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Havolani nusxalash",
+   "natija": "O‘tdi",
+   "izoh": "Havola nusxalandi"
+  },
+  {
+   "sinov": "Keyingi: 12 dan 14 ga",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Oldingi",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Doska: menyu yopiq, javob yashirin",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Doska: klaviatura",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Doskadan chiqish",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Ortga: qidiruv holati saqlanadi",
+   "natija": "O‘tdi",
+   "izoh": "40"
+  },
+  {
+   "sinov": "Saqlanganlar ro‘yxati",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Kitobdan tanlash: 76-sahifada 6 savol",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Bet ustiga bosish",
+   "natija": "O‘tdi",
+   "izoh": "#/m/8a12"
+  },
+  {
+   "sinov": "Ikkinchi 12 alohida",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Chop etish: yechimli",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "Chop etish: yechimsiz",
+   "natija": "O‘tdi",
+   "izoh": ""
+  },
+  {
+   "sinov": "555 sahifa: kompyuter 1366px",
+   "natija": "O‘tdi",
+   "izoh": "[]"
+  },
+  {
+   "sinov": "555 sahifa: telefon 375px",
+   "natija": "O‘tdi",
+   "izoh": "[]"
+  },
+  {
+   "sinov": "Tashqi tarmoq so‘rovi yo‘q",
+   "natija": "O‘tdi",
+   "izoh": "[]"
+  },
+  {
+   "sinov": "JavaScript / yuklash xatosi yo‘q",
+   "natija": "O‘tdi",
+   "izoh": "[]"
+  }
+ ]
+}

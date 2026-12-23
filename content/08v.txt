@@ -1,0 +1,423 @@
+@8v1
+T birgalikda ishlash
+G Birga 15 daqiqa, Kamol yolg'iz 40 daqiqa. Farhod yolg'iz?
+H Umumiy unumdan Kamolnikini ayiring.
+M Unumdorliklar ayirmasi.
+- $\frac1{15}-\frac1{40}=\frac{8-3}{120}=\frac1{24}$ :: Farhodning 1 daqiqalik ishi. :: 15 va 40 uchun umumiy maxraj 120.
+- 24 daqiqa :: Butun ish hajmini shu birlikda ifodaladik. :: Har daqiqada $\frac1{24}$ qism.
+R D
+C r=1/(Rational(1,15)-Rational(1,40))
+V $\frac1{24}+\frac1{40}=\frac{5+3}{120}=\frac1{15}$.
+E $40-15=25$ ga yaqin variantni tanlash.
+B $\frac1{15}-\frac1{40}=\frac1{24}$
+@8v2
+T ish unumdorligi, vaqt farqi
+G Po'lat soatiga 18, G'ulom 32 savol. Po'lat 70 daqiqa kech tugatdi.
+H 70 daqiqa — $\frac76$ soat.
+M Vaqtlar farqi.
+- $\frac x{18}-\frac x{32}=\frac76$ :: $x$ — savollar soni. :: Tezliklar soatda, shuning uchun vaqt ham soatda bo'lishi kerak.
+- $\frac{16x-9x}{288}=\frac76\Rightarrow\frac{7x}{288}=\frac76$ :: Umumiy maxraj 288. :: $288=18\cdot16=32\cdot9$.
+- $x=\frac{288}6=48$ :: Bu savolda so'ralgan kattalikning o'zi. :: 7 lar qisqaradi.
+R C
+C r=solve(x/18-x/32-Rational(70,60),x)[0]
+V $48:18=2\frac23$ soat (2 soat 40 daqiqa), $48:32=1,5$ soat (1 soat 30 daqiqa), farq 70 daqiqa.
+E 70 ni soatga o'tkazmaslik.
+B $\frac{7x}{288}=\frac76$; $x=48$
+@8v3
+T birgalikda ishlash, nisbat
+G Birga 9 kun. Birinchining 2 kunlik ishi ikkinchining 3 kunlik ishiga teng.
+H Unumlar nisbati 3:2.
+M Qismlar usuli.
+- $2a=3b\Rightarrow a:b=3:2$ :: Birinchi tezroq. :: Kam kunda shuncha ish — unumi katta.
+- $(3+2)\cdot9=45$ qism :: Butun ish hajmini shu birlikda ifodaladik. :: Kuniga 5 qism.
+- $45:3=15$ kun :: Birinchi yolg'iz. :: Kuniga 3 qism bajaradi.
+R B
+C r=Rational((3+2)*9,3)
+V $\frac1{15}+\frac2{45}=\frac5{45}=\frac19$.
+E Nisbatni $2:3$ deb olish (22,5 chiqadi).
+B $3:2$; $5\cdot9:3=15$
+@8v4
+T ish unumdorligi, kvadrat tenglama
+G Birinchi ishchi 475 detalga ikkinchining 550 detaliga qaraganda 6 soat kam sarflaydi, soatiga 3 ta ko'p yasaydi.
+H Birinchining unumi $x$.
+M Vaqtlar farqi.
+- $\frac{550}{x-3}-\frac{475}x=6$ :: Ikkinchi ishchi vaqti ko'proq. :: Katta vaqtdan kichigini ayiramiz.
+- $75x+1425=6x(x-3)\Rightarrow2x^2-31x-475=0$ :: Umumiy maxraj, 3 ga qisqartirdik. :: $6x^2-18x-75x-1425=0$.
+- $x=\frac{31+69}4=25$ :: Musbat ildiz. :: $D=961+3800=4761=69^2$.
+R A
+C r=[v for v in solve(550/(x-3)-Rational(475)/x-6,x) if v>3][0]
+V $550:22=25$, $475:25=19$, farq 6.
+E Ikkinchi ishchining 22 tasini belgilash (B variant).
+B $2x^2-31x-475=0$; $x=25$
+@8v5
+T ish unumdorligi, vaqt farqi
+G Po'lat 12, G'ulom 20 savol soatiga. Farq 1 soat 50 daqiqa.
+H 1 soat 50 daqiqa — $\frac{11}6$ soat.
+M Vaqtlar farqi.
+- $\frac x{12}-\frac x{20}=\frac{11}6$ :: Sekin ishlaganning vaqti ko'p. :: $50:60=\frac56$.
+- $\frac{5x-3x}{60}=\frac x{30}=\frac{11}6$ :: Umumiy maxraj 60. :: $2x:60$.
+- $x=55$ :: Bu savolda so'ralgan kattalikning o'zi. :: $30\cdot11:6$.
+R B
+C r=solve(x/12-x/20-Rational(110,60),x)[0]
+V $55:12-55:20=4\frac7{12}-2\frac34=1\frac56$.
+E 1 soat 50 daqiqani 1,5 soat deb olish.
+B $\frac x{30}=\frac{11}6$; $x=55$
+@8v6
+T birgalikda ishlash, bosqichli ish
+G Javlon 300 tenglamani 2 soatda, Asad 30 soatda yechadi. Asad 10 soat yolg'iz, keyin birga.
+H Har birining soatlik unumini toping.
+M Qolgan ish : umumiy unum.
+- Javlon $300:2=150$, Asad $300:30=10$ ta/soat :: Unumlar. :: Ish soni ma'lum, kasr shart emas.
+- $300-10\cdot10=200$ ta qoldi :: 10 soatdan keyin. :: Asad 100 tasini yechgan.
+- $200:160=1,25$ soat, $10+1,25=11,25$ :: Asadning jami vaqti. :: Birga soatiga 160 ta.
+R C
+C r=10+Rational(300-100,160)
+V $11,25\cdot10+1,25\cdot150=112,5+187,5=300$.
+E Faqat birga ishlangan vaqtni (1,25) olish.
+B $200:160=1,25$; $11,25$
+@8v7
+T birgalikda ishlash, sistema
+G Juftliklar: 56, 40, 35 daqiqa. Uchalasi birga?
+H Uch juftlik unumini qo'shing — har robot ikki marta kiradi.
+M Yig'indining yarmi.
+- $\frac1{56}+\frac1{40}+\frac1{35}=\frac{5+7+8}{280}=\frac1{14}$ :: Umumiy maxraj 280. :: $280=56\cdot5=40\cdot7=35\cdot8$.
+- $2(a+b+c)=\frac1{14}\Rightarrow a+b+c=\frac1{28}$ :: 2 ga bo'ldik. :: Har robot ikki juftlikda qatnashgan.
+- 28 daqiqa :: Bu savolda so'ralgan kattalikning o'zi. :: 28 har juftlik vaqtidan kichik — mantiqan to'g'ri.
+R C
+C r=2/(Rational(1,56)+Rational(1,40)+Rational(1,35))
+V Uchinchi robot: $\frac1{28}-\frac1{56}=\frac1{56}$; birinchi: $\frac1{28}-\frac1{40}=\frac3{280}$; ikkinchi: $\frac1{28}-\frac1{35}=\frac1{140}$. Yig'indi: $\frac{5+3+2}{280}=\frac1{28}$.
+E 2 ga bo'lishni unutib 14 topish.
+B $\frac{20}{280}:2=\frac1{28}$
+@8v8
+S Ma'lum bir ishni bajarish uchun ishlatiladigan mashina har kuni ma'lum vaqt ishlatilganda, ish 30 kunda tugallanadi. Agar mashinaning kunlik ishlash vaqti $\frac13$ qismiga qisqartirilsa, xuddi shu ish necha kunda tugallanadi?
+O 40::45::50::55
+T teskari proporsionallik
+G Kunlik ish vaqti uchdan bir qismga kamaydi, ya'ni $\frac23$ qismi qoldi.
+H Umumiy mashina-soat o'zgarmaydi.
+M Teskari proporsional bog'lanish.
+- Yangi kunlik vaqt $1-\frac13=\frac23$ :: Uchdan biri olib tashlandi. :: Kun qisqarsa, kunlar ko'payadi.
+- $30:\frac23=45$ kun :: Bu savolda so'ralgan kattalikning o'zi. :: $30\cdot t=x\cdot\frac23t$.
+R B
+N "$\frac13$ qismiga qisqartirilsa" iborasi "uchdan bir qismga kamaytirilsa" ma'nosida olindi. "Uchdan bir qismi qoldirilsa" deb o'qilsa 90 kun chiqadi, u variantlarda yo'q.
+C r=30/(1-Rational(1,3))
+V $45\cdot\frac23=30$.
+E 30 ga uning $\frac13$ qismini qo'shib 40 topish (A variant).
+B $30=\frac23x$; $x=45$
+@8v9
+O payshanba::juma::shanba::yakshanba
+T hovuz, to'ldirish va bo'shatish
+G Ikki jo'mrak 3 va 5 soatda to'ldiradi, pastdagisi 2 soatda bo'shatadi. Kuniga 5 soat ishlaydi, dushanbadan.
+H 1 soatda hovuzning qancha qismi to'ladi?
+M Unumlarning algebraik yig'indisi.
+- $\frac13+\frac15-\frac12=\frac{10+6-15}{30}=\frac1{30}$ :: Bo'shatuvchi minus bilan. :: Suv chiqib ketadi, shuning uchun ayiramiz.
+- 30 soat, $30:5=6$ kun :: Kunlar soni. :: Kuniga 5 soat.
+- Dushanba (1), ..., shanba (6) :: 6-kun — shanba. :: Dushanbani birinchi kun deb sanaymiz.
+R C
+C d_=1/(Rational(1,3)+Rational(1,5)-Rational(1,2))/5; pick={4:'A',5:'B',6:'C',7:'D'}[int(d_)]
+V 6 kunda $6\cdot5\cdot\frac1{30}=1$.
+E Dushanbadan 6 kun keyin deb yakshanbani tanlash.
+B $\frac1{30}$; 30 soat = 6 kun; shanba
+@8v10
+T hovuz, bosqichli ish
+G Jo'mraklar 10 va 15 soat. Yarmigacha ikkalasi, keyin faqat birinchisi.
+H Har yarmini alohida hisoblang.
+M Bosqichlar yig'indisi.
+- $\frac1{10}+\frac1{15}=\frac16$, yarmi: $\frac12:\frac16=3$ soat :: Birinchi yarmi. :: Birga butun hovuz 6 soat.
+- Ikkinchi yarmi: $\frac12\cdot10=5$ soat :: Faqat birinchi jo'mrak. :: Butun hovuz 10 soat, yarmi 5.
+- $3+5=8$ soat :: Qismlarni qo'shib, umumiy qiymatni topdik. :: "Hammasi bo'lib" — ikki bosqich.
+R B
+C r=Rational(1,2)/(Rational(1,10)+Rational(1,15))+Rational(1,2)*10
+V Birinchi jo'mrak 8 soat: $\frac8{10}$, ikkinchisi 3 soat: $\frac3{15}$; jami 1.
+E Faqat birinchi bosqich 3 soatni belgilash (C variant).
+B $3+5=8$
+@8v11
+O 5 soat 40 daqiqa::5 soat::6 soat::4 soat 20 daqiqa
+T hovuz, bosqichli ish
+G Jo'mraklar 6 va 12 soat. Yarmigacha birinchisi, keyin ikkalasi.
+H Har yarmini alohida hisoblang.
+M Bosqichlar yig'indisi.
+- Birinchi yarmi: $6:2=3$ soat :: Faqat birinchi jo'mrak. :: Butuni 6 soat.
+- $\frac16+\frac1{12}=\frac14$, ikkinchi yarmi: $\frac12:\frac14=2$ soat :: Birga. :: Butuni 4 soat bo'lardi.
+- $3+2=5$ soat :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Bosqichlarni qo'shdik.
+R B
+C h_=3+Rational(1,2)/(Rational(1,6)+Rational(1,12)); pick={l:v==h_ for l,v in zip('ABCD',(Rational(17,3),5,6,Rational(13,3)))}
+V $\frac56+\frac2{12}=1$.
+E 6 va 4 soatning o'rtachasini olmasdan, yig'indisini olish.
+B $3+2=5$ soat
+@8v12
+T hovuz, nisbat
+G Biri ikkinchisidan 3 marta tez. Birga 12 soat. Tezi yolg'iz?
+H Birga 4 qism unum.
+M Qismlar usuli.
+- $1+3=4$ qism, $4\cdot12=48$ qism :: Butun hovuz. :: Sekin jo'mrak soatiga 1 qism quyadi.
+- $48:3=16$ soat :: Tez jo'mrak. :: U soatiga 3 qism.
+R D
+C r=Rational(4*12,3)
+V $\frac1{16}+\frac1{48}=\frac4{48}=\frac1{12}$.
+E Sekin jo'mrakning 48 soatini belgilash (A variant).
+B $4\cdot12:3=16$
+@8v13
+T smenalar, unumlar nisbati
+G Kuniga 3 smena (8 soatdan). Unumlari 2:3 bo'lgan ikki ishchi navbatma-navbat. Tezi boshlaydi, ish 19-kun oxirida tugaydi. Sekini kuniga 12 soatdan ishlasa nechanchi kuni tugatadi?
+H Jami nechta smena o'tdi va kim nechtasida ishladi?
+M Ishni "smena-qism" larda hisoblash.
+- $19\cdot3=57$ smena: tezi 29, sekini 28 :: Navbatma-navbat, tezi birinchi. :: Toq sonda birinchi boshlagan bitta ko'p ishlaydi.
+- $29\cdot3+28\cdot2=87+56=143$ qism :: Butun ish hajmini shu birlikda ifodaladik. :: Smenada tezi 3, sekini 2 qism bajaradi.
+- 12 soat = 1,5 smena: kuniga $2\cdot1,5=3$ qism :: Sekin ishchi. :: $12:8=1,5$.
+- $143=3\cdot47+2$, ya'ni 48-kuni tugaydi :: Bu savolda so'ralgan kattalikning o'zi. :: 47 kunda 141 qism, qolgan 2 qism 48-kunda.
+R D
+C W=29*3+28*2; r=ceiling(Rational(W,3))
+V $47\cdot3=141<143\le144=48\cdot3$.
+E 47,67 ni 47 ga yaxlitlash yoki smenalarni teng bo'lish.
+B $143:3=47\frac23$; 48-kun
+@8v14
+O 13:30::13:20::13:15::13:00
+T sham yonishi, vaqt
+G Shamlar 2 va 3 soatda yonadi, soat 12:00 da yoqilgan. Qachon biri ikkinchisidan 2 marta uzun?
+H $t$ soatdan keyin qolgan qismlar: $1-\frac t2$ va $1-\frac t3$.
+M Qolgan uzunliklar tenglamasi.
+- $1-\frac t3=2\left(1-\frac t2\right)$ :: Sekin yonadigani uzun. :: 3 soatlik sham sekinroq qisqaradi.
+- $t-\frac t3=1\Rightarrow\frac{2t}3=1\Rightarrow t=1,5$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: $2\cdot\frac t2=t$.
+- $12:00+1$ soat 30 daqiqa :: 13:30. :: 0,5 soat = 30 daqiqa.
+R A
+C v=solve(1-t/3-2*(1-t/2),t)[0]; pick={l:12+v==q for l,q in zip('ABCD',(Rational(27,2),Rational(40,3),Rational(53,4),13))}
+V $1-0,5=0,5$ va $1-0,75=0,25$ — 2 marta.
+E 1,5 soatni 1 soat 50 daqiqa deb o'qish.
+B $t=1,5$ soat; 13:30
+@8v15
+O 4:3:2::5:3:2::6:4:3::6:5:4
+T ish unumdorligi, nisbat
+G Bir xil vazifa: 25 kishi 8 soat, 20 kishi 12 soat, 15 kishi 20 soat. O'quvchilar unumlari nisbati.
+H Har sinfda butun vazifa necha kishi-soat?
+M Unum = 1 : kishi-soat.
+- $25\cdot8=200$, $20\cdot12=240$, $15\cdot20=300$ kishi-soat :: Vazifa bir xil. :: Ko'p kishi-soat — past unum.
+- $\frac1{200}, \frac1{240}, \frac1{300}$ :: Bitta o'quvchi unumi. :: Butun vazifani kishi-soatga bo'ldik.
+- 1200 ga ko'paytirsak $6:5:4$ :: EKUK 1200. :: $1200:200=6$, $1200:240=5$, $1200:300=4$.
+R D
+C v=[Rational(1200,q) for q in(200,240,300)]; pick={l:q==v for l,q in zip('ABCD',([4,3,2],[5,3,2],[6,4,3],[6,5,4]))}
+V $6\cdot200=5\cdot240=4\cdot300=1200$.
+E $200:240:300=10:12:15$ ni teskari aylantirmaslik.
+B $\frac1{200}:\frac1{240}:\frac1{300}\to6:5:4$
+@8v16
+S A, B va C kranlari suvni turli, ammo doimiy tezliklarda bitta bakni to'ldiradi. Uchala kran birgalikda ochilganda bak 2 soatda to'ladi. Faqat A va B kranlari ochilganda bak 3 soatda to'ladi. Faqat A va C kranlari ochilganda bak 5 soatda to'ladi. Shunga ko'ra, faqat B va C kranlari ochilganda bak necha soatda to'ladi?
+O 2::$\frac{15}7$::1,5::1
+T hovuz, sistema
+G $A+B+C=\frac12$, $A+B=\frac13$, $A+C=\frac15$. $B+C$ kerak.
+H $C$ va $B$ ni ayirish bilan toping.
+M Umumiy unumdan juftlikni ayirish.
+- $C=\frac12-\frac13=\frac16$ :: Uchaladan A va B ni oldik. :: Qolgani faqat C.
+- $B=\frac12-\frac15=\frac3{10}$ :: Uchaladan A va C ni oldik. :: Qolgani B.
+- $\frac16+\frac3{10}=\frac{5+9}{30}=\frac7{15}$ :: B va C birga. :: Umumiy maxraj 30.
+- $1:\frac7{15}=\frac{15}7$ soat :: Bu savolda so'ralgan kattalikning o'zi. :: Teskari son.
+R B
+C C_=Rational(1,2)-Rational(1,3); B_=Rational(1,2)-Rational(1,5); r=1/(B_+C_)
+V $A=\frac12-\frac7{15}=\frac1{30}>0$ — barcha kranlar to'ldiradi.
+E 2 soatdan kam javobni tanlash: ikki kran uchtasidan tez bo'lolmaydi.
+B $\frac16+\frac3{10}=\frac7{15}$; $\frac{15}7$
+@8v17
+T sham yonishi, chiziqli tenglama
+G Shamlar 10 va 6 daqiqada yonadi. Qachon birinchisi ikkinchisidan 3 marta uzun?
+H Qolgan qismlar: $1-\frac t{10}$ va $1-\frac t6$.
+M Qolgan uzunliklar tenglamasi.
+- $1-\frac t{10}=3\left(1-\frac t6\right)$ :: Birinchisi sekin yonadi. :: Uzunini 3 × qisqasiga tenglaymiz.
+- $\frac t2-\frac t{10}=2\Rightarrow\frac{4t}{10}=2$ :: Soddalashtirdik. :: $3\cdot\frac t6=\frac t2$, $3-1=2$.
+- $t=5$ :: Bu savolda so'ralgan kattalikning o'zi. :: $20:4$.
+R A
+C r=solve(1-t/10-3*(1-t/6),t)[0]
+V $1-0,5=\frac12$, $1-\frac56=\frac16$ — 3 marta.
+E 6 daqiqadan katta javobni tanlash: u paytda ikkinchi sham yo'q.
+B $0,4t=2$; $t=5$
+@8v18
+T traktor-soat, proporsiya
+G 28 ga ni 8 traktor 12 soatda. 35 ga ni 20 soatda nechta traktor?
+H 1 ga uchun necha traktor-soat kerak?
+M Ish hajmi orqali.
+- $8\cdot12=96$ traktor-soat — 28 ga :: Ish hajmi. :: Traktorlar bir xil.
+- $96\cdot\frac{35}{28}=120$ traktor-soat — 35 ga :: Yer 1,25 marta ko'p. :: $\frac{35}{28}=\frac54$.
+- $120:20=6$ traktor :: Bu savolda so'ralgan kattalikning o'zi. :: Vaqt berilgan, soni topiladi.
+R D
+C r=Rational(8*12*35,28*20)
+V $6\cdot20=120$.
+E Vaqtni ham to'g'ri proporsional deb olish.
+B $\frac{8\cdot12}{28}=\frac{x\cdot20}{35}$; $x=6$
+@8v19
+T birgalikda ishlash, bosqichli ish
+G 4 ishchi 6 soatda, usta bilan 3 soatda. 4 ishchi 3 soat ishlagach usta qo'shildi. Jami vaqt?
+H 3 soatda ishning qancha qismi bajarildi?
+M Bosqichlar.
+- $3\cdot\frac16=\frac12$ :: Birinchi bosqich. :: 4 ishchi soatiga $\frac16$.
+- $\frac12:\frac13=1,5$ soat :: Usta bilan. :: 5 kishi soatiga $\frac13$.
+- $3+1,5=4,5$ soat :: Qismlarni qo'shib, umumiy qiymatni topdik. :: "Jami" — ikkala bosqich.
+R A
+C r=3+Rational(1,2)/Rational(1,3)
+V $\frac{4,5}6+\frac{1,5}6=\frac34+\frac14=1$ (usta unumi ham $\frac16$).
+E Faqat ikkinchi bosqichni yoki $3+3=6$ ni olish.
+B $3+\frac12\cdot3=4,5$
+@8v20
+S Quyida o'zaro teng kvadratlardan tashkil topgan shakl berilgan (rasmda: 9 ta ustun va 4 ta qatordan iborat katakli to'g'ri to'rtburchak, uning bir qismi bo'yalgan). Humoyin yuqoridagi shaklning bo'yalgan qismini 12 daqiqada bo'yagan. Shunga ko'ra, Humoyin ushbu to'g'ri to'rtburchakning $\frac23$ qismini bo'yashi uchun yana necha daqiqa bo'yash ishini davom ettirishi kerak?
+O 24::30::32::36
+T yuza, ish unumdorligi, chizmali masala
+G Chizmada $9\times4=36$ katak. Bo'yalgan qism — oltiburchak va strelka shakli.
+H Yarim kataklarni juftlab, bo'yalgan yuzani kataklarda sanang.
+M Kataklarni sanash va bitta katak vaqti.
+- Oltiburchak: 2 ta to'liq katak va 4 ta yarim katak $=2+2=4$ :: O'rta ustunda 2 katak, ikki yonda uchburchaklar. :: Har ikki yarim katak bitta katak bo'ladi.
+- Strelka: 4 ta yarim katak $=2$; jami $4+2=6$ katak :: 2 ta parallelogramm, har biri 1 katak. :: Parallelogramm asosi 1, balandligi 1.
+- $12:6=2$ daqiqa — bitta katak; $\frac23\cdot36=24$ katak kerak :: Reja. :: Tezlik o'zgarmaydi.
+- $(24-6)\cdot2=36$ daqiqa :: "Yana" — bo'yalganini ayiramiz. :: 18 katak qoldi.
+R D
+C r=(Rational(2,3)*36-6)*Rational(12,6)
+V Jami $24\cdot2=48$ daqiqa, $48-12=36$.
+E "Yana" so'zini e'tiborsiz qoldirib 48 ni izlash yoki yuzani noto'g'ri sanash.
+B 6 katak → 12 daq; 24 katak kerak; $18\cdot2=36$
+@8v21
+S Toxir va Boburning bir kanselyariya do'konida qalam va kitobni sovg'a sifatida o'rash vaqtlari quyidagi jadvalda berilgan: Qalam — Toxir 90 soniya, Bobur 150 soniya; Kitob — Toxir 135 soniya, Bobur 105 soniya. Ushbu kanselyariya do'koni 54 ta qalam va 124 ta kitobdan iborat sovg'a buyurtmasini olgan. Bobur qalamlarni, Toxir esa kitoblarni o'rashni boshlaydi. O'ziga biriktirilgan ishni tugatgan xodim vaqtni bekor qilmasdan, ikkinchi xodimning qolgan ishiga yordam beradi. Agar Toxir va Bobur buyurtmalarni bir vaqtda, soat 14:00 da o'rashni boshlagan bo'lsa, barcha buyurtmalar tugaganida soat necha bo'ladi?
+O 15:18::15:48::16:18::17:18
+T bosqichli ish, jadval, vaqt
+G Jadvaldan: Bobur qalam 150 s, kitob 105 s; Toxir kitob 135 s.
+H Kim birinchi tugatadi?
+M Bosqichlarga bo'lish.
+- Bobur qalamlarni $54\cdot150=8100$ s da tugatadi :: Toxir kitoblarni yolg'iz $124\cdot135=16740$ s o'rardi. :: Demak Bobur oldin bo'shaydi.
+- Shu vaqtda Toxir $8100:135=60$ ta kitob o'raydi, $124-60=64$ ta qoladi :: Qolgan ish. :: Vaqt bir xil.
+- Birga: $\frac1{135}+\frac1{105}=\frac{7+9}{945}=\frac{16}{945}$ kitob/s :: Umumiy maxraj 945. :: Endi ikkalasi ham kitob o'raydi.
+- $64\cdot\frac{945}{16}=3780$ s, jami $11880$ s $=198$ daqiqa :: 3 soat 18 daqiqa. :: $8100+3780$; $198=180+18$.
+- $14:00+3:18$ :: 17:18. :: Boshlanish vaqtiga qo'shdik.
+R D
+C T1=54*150; L=124-Rational(T1,135); tt=T1+L/(Rational(1,135)+Rational(1,105)); m_=14*60+tt/60; pick={l:v==m_ for l,v in zip('ABCD',(918,948,978,1038))}
+V $3780:135=28$, $3780:105=36$; $28+36=64$ kitob.
+E Boburning kitobdagi vaqti o'rniga qalamdagi 150 s ni ishlatish.
+B 8100 s; 64 kitob; 3780 s; 198 daq; 17:18
+@8v22
+S Bir xil ishni turli muddatlarda bajaradigan Yulduz va Soliha haqida quyidagi ma'lumotlar berilgan. Yulduzning ish unumdorligi Solihanikining $\frac23$ qismiga teng. Ikkalasi birgalikda ishlasa, ishni 30 kunda tugatadi. Shunga ko'ra, 24-oktabr kuni ishni boshlagan Soliha, 4 kun ishlab, 2 kun dam olish tartibida ishlasa, ushbu ishni yolg'iz o'zi qaysi kuni tugatadi?
+O 17-noyabr::30-noyabr::12-dekabr::5-yanvar
+T unumlar nisbati, taqvim
+G Yulduz 2 qism, Soliha 3 qism unum. Birga 30 kun. Soliha 4 kun ishlab 2 kun dam oladi.
+H Avval Soliha necha ish kuni kerakligini toping.
+M Qismlar usuli va davrlar.
+- $(2+3)\cdot30=150$ qism, $150:3=50$ ish kuni :: Soliha yolg'iz. :: Kuniga 3 qism bajaradi.
+- $50=4\cdot12+2$: 12 davr (72 kun) va yana 2 kun — 74-kun :: Davr 6 kun: 4 ish + 2 dam. :: 13-davrning 2-ish kunida tugaydi.
+- 24–31-oktabr: 8 kun, noyabr 30 — 38, dekabr 31 — 69 :: Kunlarni oylar bo'yicha sanadik. :: 24-oktabr — 1-kun.
+- $74-69=5$ :: 5-yanvar. :: Yanvarning beshinchi kuni.
+R D
+C import datetime; d_=datetime.date(2025,10,24)+datetime.timedelta(days=12*6+2-1); pick={(11,17):'A',(11,30):'B',(12,12):'C',(1,5):'D'}[(d_.month,d_.day)]
+V 50 ish kuni + 24 dam kuni = 74 kun.
+E Dam olish kunlarini hisobga olmay 12-dekabrni topish (C variant).
+B 50 ish kuni; $12\cdot6+2=74$-kun; 5-yanvar
+@8v23
+S Bo'yoqchi Halil usta foydalanadigan ikki xil bo'yoq valigi (rulon) quyida ko'rsatilgan. Birinchi valikning eni – 20 sm. Ikkinchi valikning eni – 30 sm. Halil usta o'zaro bir xil bo'lgan ikkita xonadondan (kvartiradan) birini kichik valik yordamida 48 soatda bo'yagan. Bo'yoq valigining eni kattalashgani sari, bir vaqtda bo'yaladigan maydon ham ortadi, ya'ni bajariladigan ish hajmi valikning eniga to'g'ri proporsional ravishda ortadi. Shunga ko'ra, Halil usta ikkinchi xonadonni katta valik yordamida necha soatda bo'yaydi?
+O 24::28::32::36
+T teskari proporsionallik, chizmali masala
+G Chizmada valiklar 20 sm va 30 sm. Kichigi bilan 48 soat.
+H Unum 1,5 marta oshsa, vaqt qanday o'zgaradi?
+M Eni × vaqt = o'zgarmas.
+- $20\cdot48=30\cdot t$ :: Ish hajmi bir xil. :: Unum eniga to'g'ri, vaqtga teskari proporsional.
+- $t=\frac{960}{30}=32$ :: Bu savolda so'ralgan kattalikning o'zi. :: Keng valik bilan tezroq.
+R C
+C r=Rational(20*48,30)
+V $48:1,5=32$.
+E To'g'ri proporsiya tuzib 72 topish.
+B $20\cdot48=30t$; $t=32$
+@8v24
+T bosqichli ish, birlik vaqt
+G Mardon: 12 savat/daq joylaydi, 4 quti/daq qadoqlaydi. Davron: 20 va 6. Qutida 5 savat.
+H Davron 480 savat uchun jami qancha vaqt sarflaydi?
+M Vaqtlarni qo'shish.
+- Davron: $480:20=24$ daq, $480:5=96$ quti, $96:6=16$ daq :: Ikki bosqich. :: Avval joylaydi, keyin qadoqlaydi.
+- $24+16=40$ daq :: Davronning vaqti. :: Mardon ham shu vaqt ishlaydi.
+- Mardon bitta quti uchun $\frac5{12}+\frac14=\frac23$ daq :: Joylash va qadoqlash. :: 5 savat — $\frac5{12}$ daqiqa.
+- $40:\frac23=60$ quti :: Bu savolda so'ralgan kattalikning o'zi. :: 40 daqiqada to'liq tayyor qutilar.
+R B
+C T_=Rational(480,20)+Rational(480,5)/6; r=T_/(Rational(5,12)+Rational(1,4))
+V Mardon: 300 savat — 25 daq, 60 quti — 15 daq, jami 40.
+E Ikki amalni bir vaqtda bajaradi deb o'ylash.
+B 40 daq; $\frac23$ daq/quti; 60
+@8v25
+S Umraniye–Bostanci metro liniyasi qurilishi doirasida tunnel qazish ishlari bo'yicha İmes va Modoko bekatlari oralig'ining sxemasi quyida berilgan (rasmda İmes tomondan: qora, oq, qora, qora, oq uchastkalar). Yonma-yon joylashgan 5 ta uchastkaning har biri 1440 m³ hajmga ega bo'lib, ular qora va oq bosqichlardan iborat. İmes tomondan A ekskavatori, Modoko tomondan esa B ekskavatori bir-biriga qarab tunnel qazishni boshlaydi. A ekskavatori: qora uchastkada bir soatda 6 m³, oq uchastkada bir soatda 10 m³ qaziydi. B ekskavatori: qora uchastkada bir soatda 10 m³, oq uchastkada bir soatda 12 m³ qaziydi. Shunga ko'ra, ikkala ekskavator qazishni boshlaganidan necha kun o'tib tunnelning ikki tomoni tutashib, tunnel ichida yorug'lik ko'rina boshlaydi? (Ekskavatorlar haftaning 7 kuni, sutkasiga 24 soat uzluksiz ishlaydi.)
+O 13::15::17::19
+T bosqichli ish, chizmali masala
+G Chizmada A tomondan: qora, oq, qora, qora, oq. Har biri 1440 m³.
+H Har ekskavatorning uchastkalarni tugatish vaqtini yozib chiqing.
+M Vaqt jadvali.
+- A: qora $1440:6=240$ soat, oq $1440:10=144$ soat, jami 384 soat :: Birinchi ikki uchastka. :: Hajmni unumga bo'lamiz.
+- B: oq $1440:12=120$, qora $1440:10=144$, jami 264 soat :: Oxirgi ikki uchastka. :: 264-soatda B o'rta (3-) uchastkaga kiradi.
+- 384-soatgacha B o'rtadan $(384-264)\cdot10=1200$ m³ qaziydi, 240 m³ qoladi :: A hali yetib kelmagan. :: B yolg'iz 120 soat ishlaydi.
+- Birga $240:(6+10)=15$ soat, jami $384+15=399$ soat :: Ikkalasi o'rta uchastkada. :: Unumlar qo'shiladi.
+- $399:24=16,625$ :: 17-kuni tutashadi. :: 16 to'liq kundan keyin, 17-kun davomida.
+R C
+N Aniq vaqt 399 soat, ya'ni 16 kun 15 soat. Variantlar butun kunlarda berilgani uchun javob "17-kun" deb olindi.
+C T_=384+Rational(1440-(384-264)*10,16); r=ceiling(T_/24)
+V A: $1440+1440+15\cdot6=2970$; B: $1440+1440+135\cdot10=4230$; jami $7200=5\cdot1440$.
+E Uchastkalar rangini chizmadan noto'g'ri tartibda olish.
+B A 384 soat, B 264 soat; $+15$; $399$ soat → 17-kun
+@8v26
+S Quyidagi jadvalda to'rt bosqichdan iborat bir ishning har bir bosqichini bir nafar ishchi yakka o'zi necha daqiqada bajarishi ko'rsatilgan: 1-bosqich — 36, 2-bosqich — 50, 3-bosqich — 42, 4-bosqich — 48 daqiqa. Bu ishni bajaradigan bir xil unumdorlikka ega ishchilar haqida quyidagi ma'lumotlar berilgan. Ishning 1-bosqichini 2 nafar ishchi bajargan. 2-bosqichni bajarish uchun yana 3 nafar ishchi yordamga kelgan. 3-bosqich boshlanishidan oldin 2 nafar ishchi ishdan ketgan. 4-bosqichni bajarish uchun yana 3 nafar ishchi yordamga kelgan. Shunga ko'ra, ushbu ishning barchasi jami necha daqiqada tugallangan?
+O 42::44::46::50
+T jadval, teskari proporsionallik
+G Jadvalda bosqichlar: 36, 50, 42, 48 daqiqa (bir kishi uchun). Ishchilar soni bosqichma-bosqich o'zgaradi.
+H Har bosqichda nechta ishchi bor?
+M Vaqt : ishchilar soni.
+- Ishchilar: $2$; $2+3=5$; $5-2=3$; $3+3=6$ :: "Yana", "ketgan" so'zlariga e'tibor. :: Oldingi songa qo'shamiz yoki ayiramiz.
+- $36:2=18$, $50:5=10$, $42:3=14$, $48:6=8$ :: Bosqichlar vaqti. :: Ishchi ko'paysa vaqt shuncha marta kamayadi.
+- $18+10+14+8=50$ :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Bosqichlar ketma-ket.
+R D
+C r=Rational(36,2)+Rational(50,5)+Rational(42,3)+Rational(48,6)
+V Kishi-daqiqa: $36+50+42+48=176$; $2\cdot18+5\cdot10+3\cdot14+6\cdot8=176$.
+E 2-bosqichda 3 ishchi (jami emas) deb olish.
+B $18+10+14+8=50$
+@8v27
+T birgalikda ishlash, bosqichli ish
+G Abror 12 kun. 3 kun yolg'iz, keyin Sobir bilan 6 kun.
+H Abror jami necha kun ishladi?
+M Abrorning ulushini ayirish.
+- Abror $3+6=9$ kun: $\frac9{12}=\frac34$ ish :: U boshdan oxirigacha ishlagan. :: Kuniga $\frac1{12}$.
+- Sobir 6 kunda $1-\frac34=\frac14$ ish :: Qolgan qism. :: Butun ish 1.
+- $6:\frac14=24$ kun :: Sobir yolg'iz. :: Chorak ish 6 kun — butuni 24.
+R D
+C r=6/(1-Rational(9,12))
+V $\frac9{12}+\frac6{24}=1$.
+E Abrorning birga ishlagan 6 kunini unutish.
+B $1-\frac9{12}=\frac14$; 24 kun
+@8v28
+S Ahmad qirrasining uzunligi 6 br bo'lgan kub shaklidagi g'ishtlar bilan asos qirralari 12 br va 72 br, balandligi 90 br bo'lgan to'g'ri burchakli parallelepiped shaklidagi devor quradi. Mahmud esa to'liq qurib bitkazilgan devorning old va orqa sirtlariga suvoq qiladi. Ahmad yarim soatda 12 ta g'ishtni birlashtira oladi, Mahmud esa 10 daqiqada 240 br² maydonni suvoq qila oladi. Ahmad va Mahmudning o'z ishlarini tugatish vaqtlari orasidagi farq quyidagilardan qaysi birida to'g'ri berilgan?
+O 6 soat 30 daqiqa::6 soat 20 daqiqa::6 soat 18 daqiqa::6 soat
+T hajm, yuza, ish unumdorligi, chizmali masala
+G Devor $12\times72\times90$, g'isht $6\times6\times6$. Suvoq faqat old va orqa sirtga.
+H Nechta g'isht va qancha yuza?
+M Hajm → g'isht soni; yuza → suvoq vaqti.
+- $\frac{12\cdot72\cdot90}{6^3}=2\cdot12\cdot15=360$ g'isht :: Har o'lcham 6 ga bo'linadi. :: $12:6=2$, $72:6=12$, $90:6=15$.
+- Ahmad: soatiga 24 ta, $360:24=15$ soat :: Yarim soatda 12 ta. :: 2 ga ko'paytirdik.
+- Old va orqa: $2\cdot72\cdot90=12960$ br² :: Chizmada katta yon sirtlar. :: 12 — devor qalinligi, u kirmaydi.
+- Mahmud: $12960:240\cdot10=540$ daq $=9$ soat; $15-9=6$ soat :: So'ralgani ikki qiymat farqi, shuning uchun ayirdik. :: $12960:240=54$.
+R D
+C A_=Rational(12*72*90,216)/24; M_=Rational(2*72*90,240)*10/60; v=A_-M_; pick={l:v==q for l,q in zip('ABCD',(Rational(13,2),Rational(19,3),Rational(63,10),6))}
+V $24\cdot15=360$; $54\cdot240=12960$.
+E Faqat bitta sirtni hisoblash yoki 4 yon sirtni olish.
+B 15 soat; 9 soat; 6 soat
+@8v29
+S Bir duradgor bitta burab qotiriladigan mixni akkumulyatorli drel yordamida 3 soniyada qotira olsa, xuddi shu mixni otvyortka bilan 15 soniyada qotira oladi. Bu duradgor ushbu mix bilan bir xil bo'lgan 20 ta mixni qotirish uchun drel bilan ishni boshladi, lekin drel mixlardan birining $\frac23$ qismini qotirgan vaqtida buzilib qoldi va duradgor qolgan ishni otvyortka bilan davom ettirib, barcha mixlarni jami 196 soniyada qotirdi. Drel nechanchi mixni qotirayotganda buzilgan? (Har qanday mix qotirilgandan so'ng keyingi mixni qotirish jarayonigacha bo'lgan vaqt hisobga olinmaydi.)
+O 7::8::9::10
+T chiziqli tenglama, bosqichli ish
+G Drel 3 s, otvyortka 15 s. $n$-mixning $\frac23$ qismida drel buzildi. Jami 196 s.
+H Uch qismni alohida yozing: drel bilan to'liq, buzilgan mix, otvyortka bilan to'liq.
+M Vaqtlar yig'indisi.
+- Drel: $3(n-1)+\frac23\cdot3=3n-1$ s :: $n-1$ ta to'liq mix va $\frac23$ qism. :: $\frac23\cdot3=2$.
+- Otvyortka: $\frac13\cdot15+15(20-n)=305-15n$ s :: Qolgan $\frac13$ qism va qolgan mixlar. :: $5+300-15n$.
+- $304-12n=196\Rightarrow n=9$ :: Shartdagi bog'lanishdan tenglama tuzib, uni soddalashtirdik. :: $108:12=9$.
+R C
+C r=solve(3*(x-1)+2+5+15*(20-x)-196,x)[0]
+V $8\cdot3+2+5+11\cdot15=24+7+165=196$.
+E $n$ ta mixni to'liq drel bilan qotirilgan deb olish (8 yoki 10 chiqadi).
+B $304-12n=196$; $n=9$
+@8v30
+T birgalikda ishlash, sistema
+G Uchalasi 360 ko'chatni 4 kunda. G'ani yarmini, keyin Ali va Vali qolganini eksa jami 9 kun. G'ani 2 kun, Ali 1 kun, Vali 7 kun — 360 ta.
+H Ali va Vali birga — bitta noma'lum.
+M Bosqichma-bosqich sistema.
+- $a+v+g=90$, $\frac{180}g+\frac{180}{a+v}=9$ :: $s=a+v$ deb belgilaymiz. :: Kunlik ko'chatlar soni.
+- $g+s=90$, $\frac{180\cdot90}{gs}=9\Rightarrow gs=1800$: $g=30,s=60$ yoki $g=60,s=30$ :: Viyet teoremasi. :: $\frac1g+\frac1s=\frac{g+s}{gs}$.
+- $2g+a+7v=360$; $g=30$: $60+60+6v=360\Rightarrow v=40$, $a=20$ :: Uchinchi shart. :: $a+7v=s+6v$.
+- $g=60$: $120+30+6v=360\Rightarrow v=35>30$ :: Yaramaydi, $a$ manfiy chiqadi. :: $s=30$ dan katta bo'lolmaydi.
+R D
+C S=[p for p in range(1,90) for q in range(1,90) for w in [90-p-q] if w>0 and Rational(180,w)+Rational(180,p+q)==9 and 2*w+p+7*q==360]; assert len(S)==1; r=S[0]
+V $180:30+180:60=6+3=9$; $60+20+280=360$.
+E Ikkinchi holatni ($g=60$) tekshirmasdan qoldirish.
+B $g=30$, $a+v=60$; $v=40$; $a=20$

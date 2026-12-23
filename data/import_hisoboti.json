@@ -1,0 +1,31 @@
+{
+ "jami": 555,
+ "bolimlar": {
+  "1a": 30,
+  "1v": 30,
+  "2a": 30,
+  "2v": 29,
+  "3a": 30,
+  "3v": 30,
+  "4a": 30,
+  "4v": 30,
+  "5a": 30,
+  "5v": 30,
+  "6a": 30,
+  "6v": 30,
+  "7a": 30,
+  "7v": 30,
+  "8a": 31,
+  "8v": 30,
+  "9a": 30,
+  "9v": 30,
+  "10a": 15
+ },
+ "tafovutlar": [
+  "8v22: savol keyingi ustunda davom etgan, qismlar birlashtirildi",
+  "8v24: savol keyingi ustunda davom etgan, qismlar birlashtirildi",
+  "8v26: savol keyingi ustunda davom etgan, qismlar birlashtirildi",
+  "8v28: savol keyingi ustunda davom etgan, qismlar birlashtirildi",
+  "9v27: savol keyingi ustunda davom etgan, qismlar birlashtirildi"
+ ]
+}

@@ -1,0 +1,385 @@
+@6a1
+T foiz, quruq modda
+G Yangi mevada 88% suv, quritilganida 30% suv. 72 kg quritilgan meva uchun yangi meva massasi kerak.
+H Quritganda nima o'zgarmaydi?
+M Quruq modda massasi saqlanadi.
+- Yangi mevada quruq modda 12%, quritilganida 70% :: $100-88=12$, $100-30=70$. :: Quritishda faqat suv bug'lanadi, quruq modda qoladi.
+- $72\cdot0,7=50,4$ kg :: 72 kg quritilgan mevadagi quruq modda. :: Bu massa yangi mevada ham shu edi.
+- $50,4:0,12=420$ kg :: Yangi meva massasi. :: 12% i 50,4 kg bo'lsa, 1% i 4,2 kg.
+R C
+C r=Rational(72)*Rational(70,100)/Rational(12,100)
+V 420 kg ning 12% i $50,4$ kg; $72$ kg ning 70% i ham $50,4$ kg.
+E Suv foizlarini to'g'ridan-to'g'ri solishtirib $72\cdot88:30$ hisoblash.
+B $0,12x=0,7\cdot72$; $x=420$
+@6a2
+T foiz, nisbat
+G 3 ta batonchik plitkadan 11% qimmat. 4 ta batonchik necha foiz qimmat?
+H Plitka narxini 100 deb oling.
+M Bitta batonchik narxini topish.
+- $3b=111$ :: Plitka 100 birlik. :: 11% qimmat — 111%.
+- $b=37$ :: Bitta batonchik. :: $111:3=37$.
+- $4b=148$ :: 100 dan 48 ga ko'p, ya'ni 48%. :: Foiz asosi — plitka narxi.
+R C
+C r=Rational(111,3)*4-100
+V $148-100=48$; $3\cdot37=111$.
+E $11\cdot\frac43$ yoki $11+37$ o'rniga 11% ni to'rtga ko'paytirish (44%).
+B $b=37$; $4b=148$; 48%
+@6a3
+T foiz, butunni topish
+G 14 o'quvchi — 35%. Jami ishtirokchilar soni kerak.
+H 1% necha o'quvchi?
+M Qismdan butunni topish.
+- $14:0,35=40$ :: Qismni foizga (o'nlida) bo'lamiz. :: 35% i 14 bo'lsa, 5% i 2, 100% i 40.
+- $40\cdot0,35=14$ :: Shart bajarildi. :: Teskari amal natijani tasdiqlaydi.
+R C
+C r=Rational(14)/Rational(35,100)
+V 40 ning 35% i 14.
+E 14 ni 35 ga ko'paytirish yoki $14\cdot0,35$ hisoblash.
+B $0,35x=14$; $x=40$
+@6a4
+T foiz, quruq modda
+G Boshida suv hajmning 50% i, quriganda 20% i. Hajm necha marta kamaygan?
+H Quruq modda hajmi o'zgarmaydi.
+M Quruq moddani tenglash.
+- Boshida quruq modda $0,5V_1$, keyin $0,8V_2$ :: $100-50=50$, $100-20=80$ foiz. :: Faqat suv chiqib ketgan.
+- $0,5V_1=0,8V_2$ :: Quruq modda saqlanadi. :: Bu masalaning kaliti.
+- $\frac{V_1}{V_2}=\frac{0,8}{0,5}=1,6$ :: 1,6 marta kamaygan. :: Eski hajm yangisidan 1,6 marta katta.
+R B
+C r=Rational(80,50)
+V $V_1=160$: quruq modda 80; $V_2=100$: suv 20 — bu 20%.
+E $50:20=2,5$ deb suv foizlarini bo'lish.
+B $0,5V_1=0,8V_2$; $1,6$
+@6a5
+T foiz, ketma-ket o'zgarish
+G Narx 50% oshib, keyin yangi narxdan 50% tushdi.
+H Boshlang'ich narxni 100 deb oling.
+M Ketma-ket ko'paytirish.
+- $100\cdot1,5=150$ :: Birinchi kun. :: 50% i 50.
+- $150\cdot0,5=75$ :: Ikkinchi kun 150 dan 50%. :: Asos o'zgardi: endi yarmi 75, 50 emas.
+- $100-75=25$ :: 25% ga kamaygan. :: Boshlang'ich 100 bilan solishtiramiz.
+R B
+C v=Rational(3,2)*Rational(1,2); pick={'A':v==1,'B':v==Rational(3,4),'C':v==Rational(5,4),'D':v==Rational(1,2)}
+V $1,5\cdot0,5=0,75$.
+E $+50-50=0$ deb foizlarni qo'shish.
+B $1,5\cdot0,5=0,75$; $-25\%$
+@6a6
+T konsentratsiya, aralashma
+G 200 ml 40% li va 300 ml 60% li eritma aralashtirildi.
+H Sof moddalarni alohida toping.
+M Sof modda : umumiy hajm.
+- $200\cdot0,4=80$, $300\cdot0,6=180$ :: Sof modda (ml). :: Foiz — eritmaning qancha qismi sof modda ekanini bildiradi.
+- $80+180=260$, $200+300=500$ :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Aralashtirganda sof modda ham, hajm ham qo'shiladi.
+- $\frac{260}{500}=0,52$ :: Kasrni foizga aylantirdik: 52%. :: 60% li eritma ko'proq, shuning uchun natija 50 dan katta.
+R C
+C r=Rational(200*40+300*60,500)
+V 52 soni 40 va 60 orasida, 60 ga yaqinroq — mantiqan to'g'ri.
+E Oddiy o'rtacha $\frac{40+60}2=50$ ni olish.
+B $\frac{80+180}{500}=52\%$
+@6a7
+T foiz, ketma-ket o'zgarish
+G Aholi 10% oshdi, keyin yangi sondan 10% kamaydi.
+H 100 kishi deb oling.
+M Ketma-ket ko'paytirish.
+- $100\cdot1,1=110$ :: Birinchi yil. :: 100 ning 10% i 10.
+- $110\cdot0,9=99$ :: Ikkinchi yil. :: 110 ning 10% i 11, u 10 dan katta.
+- $100-99=1$ :: 1% ga kamaygan. :: Oshgandan ko'ra ko'proq kamaydi.
+R B
+C v=Rational(11,10)*Rational(9,10); pick={'A':v==1,'B':v==Rational(99,100),'C':v==Rational(101,100),'D':v==Rational(98,100)}
+V $1-0,1^2=0,99$.
+E Foizlar bir xil bo'lgani uchun "o'zgarmagan" deyish.
+B $1,1\cdot0,9=0,99$; $-1\%$
+@6a8
+T chegirma, soliq
+G 6 000 000 so'mdan 15% chegirma, so'ng yakuniy narxga 12% QQS.
+H Ikki bosqichni ketma-ket bajaring.
+M Ko'paytuvchilar usuli.
+- $6000000\cdot0,85=5100000$ :: Chegirmadan keyin 85% qoladi. :: $100-15=85$.
+- $5100000\cdot1,12=5712000$ :: QQS yangi narxga qo'shiladi. :: 5 100 000 ning 12% i 612 000.
+R A
+C r=6000000*Rational(85,100)*Rational(112,100)
+V $5100000+612000=5712000$.
+E $-15+12=-3$ deb, 5 820 000 topish.
+B $6000000\cdot0,85\cdot1,12=5712000$
+@6a9
+T o'rtacha vaznli foiz
+G Portfel: 60% Bitcoin (+40%), 40% Ethereum (−10%).
+H Portfelni 100 birlik deb oling.
+M Har qismni alohida hisoblash.
+- $60\cdot1,4=84$ :: Bitcoin qismi. :: 60 ning 40% i 24.
+- $40\cdot0,9=36$ :: Ethereum qismi. :: 40 ning 10% i 4.
+- $84+36=120$ :: 20% o'sish. :: $24-4=20$ birlik foyda.
+R B
+C r=Rational(60*140+40*90,100)-100
+V $0,6\cdot40-0,4\cdot10=24-4=20$.
+E $40-10=30$ deb ulushlarni hisobga olmaslik.
+B $0,6\cdot40-0,4\cdot10=20\%$
+@6a10
+T oddiy foiz
+G 1 000 000 so'm, yillik 18% oddiy foiz, 8 oy.
+H 8 oy yilning qancha qismi?
+M $I=\frac{A\cdot p\cdot t}{100\cdot12}$.
+- $18:12=1,5$ :: Bir oylik foiz. :: Oddiy foizda har oy bir xil hissa qo'shiladi.
+- $1,5\cdot8=12$ :: 8 oylik foiz 12%. :: $\frac8{12}=\frac23$, 18 ning $\frac23$ qismi 12.
+- $1000000\cdot1,12=1120000$ :: Hisobdagi mablag'. :: Asosiy pul + 120 000 foiz.
+R A
+C r=1000000*(1+Rational(18,100)*Rational(8,12))
+V Foiz daromadi: $1000000\cdot0,18\cdot\frac23=120000$.
+E Yillik foizni to'liq qo'shib 1 180 000 olish (B variant).
+B $1000000\cdot\left(1+0,18\cdot\frac8{12}\right)=1120000$
+@6a11
+T foiz, tenglama
+G Jami 5 mln so'm: bir qismi 10%, bir qismi 15%. Daromad 650 000.
+H Hammasi 10% da tursa, daromad qancha bo'lardi?
+M Farazlash usuli.
+- $5000000\cdot0,1=500000$ :: Hammasi 10% li deb faraz qildik. :: Haqiqiy daromad bundan ko'p.
+- $650000-500000=150000$ :: Ortiqcha daromad 15% li hisobdan. :: U yerda har so'm 5% ko'proq foiz beradi.
+- $150000:0,05=3000000$ :: 15% li hisobdagi mablag'. :: $15-10=5$ foiz.
+R C
+C r=solve(Rational(1,10)*(5000000-x)+Rational(15,100)*x-650000,x)[0]
+V $2000000\cdot0,1+3000000\cdot0,15=200000+450000=650000$.
+E 10% li hisobdagi 2 000 000 ni belgilash (A variant).
+B $0,1(5000000-x)+0,15x=650000$; $x=3000000$
+@6a12
+T inflyatsiya, real daromad
+G Maosh 1,12 marta, narxlar 1,18 marta oshdi.
+H Xarid quvvatini solishtiring: maosh : narx.
+M Real o'zgarish = nominal koeffitsiyent : narx koeffitsiyenti.
+- $\frac{1,12}{1,18}\approx0,949$ :: Yangi xarid quvvati eskisining 94,9% i. :: Ilgari 100 ta mahsulotga yetgan maosh endi taxminan 95 tasiga yetadi.
+- $1-0,949=0,051$ :: Taxminan 5% ga kamaygan. :: Narxlar maoshdan tezroq o'sgan.
+R B
+C v=float(Rational(112,118)-1)*100; pick={'A':abs(v-6)<1,'B':abs(v+5)<1,'C':abs(v+30)<1,'D':abs(v)<1}
+V $1,18\cdot0,95\approx1,121$ — maosh koeffitsiyentiga juda yaqin.
+E $12-18=-6$ ayirmasini yoki uning teskari ishorasini olish.
+B $1,12:1,18\approx0,95$; $\approx-5\%$
+@6a13
+T foiz, proporsiya
+G $0,2A=0,25C$. $C$ soni $A$ ning necha foizi?
+H Tenglikdan $\frac CA$ ni toping.
+M Nisbat tuzish.
+- $0,2A=0,25C$ :: Shartning tenglamasi. :: 20% va 25% har xil sonlardan olingan.
+- $C=\frac{0,2}{0,25}A=0,8A$ :: $C$ ni $A$ orqali yozdik. :: $20:25=0,8$.
+- $0,8=80\%$ :: Bu savolda so'ralgan kattalikning o'zi. :: Canning sharchalari kam, chunki uning kattaroq foizi kerak bo'ldi.
+R A
+C r=Rational(20,25)*100
+V $A=100$, $C=80$: $20=20$.
+E Teskari nisbat $\frac{25}{20}=125\%$ ni olish.
+B $C=0,8A$; 80%
+@6a14
+T foiz, qoldiq
+G 60% ovqatga, 14% o'yinga (35 lira). Qolgan pul so'ralgan.
+H Qolgan qism necha foiz?
+M Foizlar nisbati.
+- $100-60-14=26$ foiz qolgan :: Sarflanganlarni ayirdik. :: Hamma foizlar bitta asosdan — boshlang'ich puldan.
+- $35:14=2,5$ :: 1% ga to'g'ri keladigan pul. :: 14% i 35 lira.
+- $26\cdot2,5=65$ :: Qolgan pul. :: Butun pulni ($250$) topish shart emas.
+R B
+C r=Rational(35,14)*26
+V Jami 250: $150+35+65=250$.
+E Ovqatga ketgan pulni yoki 40% dan 14% ni noto'g'ri olish.
+B 14% → 35; 26% → 65
+@6a15
+T foiz, tenglama
+G Idishning 70% i to'la, 320 l quyilganda sig'imning 10% i toshib ketdi.
+H Quyilgan suv sig'imning necha foizi?
+M Foizlarni solishtirish.
+- Bo'sh joy: $100-70=30$ foiz :: Avval shu to'ladi. :: Qolgan suv toshadi.
+- $30+10=40$ foiz $=320$ l :: Quyilgan suv ikki qismdan iborat. :: Bo'sh joyni to'ldirgani va toshgani.
+- $320:0,4=800$ :: To'liq sig'im. :: 10% i 80 l.
+R B
+C r=solve(Rational(7,10)*x+320-Rational(11,10)*x,x)[0]
+V $560+320=880$, $880-800=80$ — 10%.
+E Toshgan 10% ni ayirib $320:0,2$ hisoblash.
+B $0,7V+320=1,1V$; $V=800$
+@6a16
+T foiz, nisbat
+G Ijara maoshning 30% i. Maosh 20% ga, ijara 60% ga oshdi.
+H Maoshni 100 deb oling.
+M Yangi qiymatlar nisbati.
+- Maosh $100\cdot1,2=120$, ijara $30\cdot1,6=48$ :: Har biri o'z asosidan oshdi. :: Ijara 30 dan 60% ga oshadi, 100 dan emas.
+- $\frac{48}{120}=0,4$ :: Kasrni foizga aylantirdik: 40%. :: Yangi ijarani yangi maoshga bo'lamiz.
+R C
+C r=Rational(30*160,120)
+V $30\cdot\frac{1,6}{1,2}=40$.
+E $30+60-20=70$ kabi foizlarni qo'shish.
+B $\frac{30\cdot1,6}{100\cdot1,2}=40\%$
+@6a17
+T teskari proporsionallik, foiz
+G Umumiy xarajat o'zgarmaydi. 4 kishi qo'shilib, har kishiga 8% kam tushdi.
+H Kishilar soni va ulush teskari bog'langan.
+M Umumiy xarajatni tenglash.
+- $n\cdot x=(n+4)\cdot0,92x$ :: Umumiy xarajat bir xil. :: $x$ — boshlang'ich ulush, 8% kamaygach $0,92x$.
+- $n=0,92n+3,68\Rightarrow0,08n=3,68$ :: $x$ qisqardi. :: $4\cdot0,92=3,68$.
+- $n=46$, $n+4=50$ :: Jami boradiganlar. :: Savolda jami son so'ralgan.
+R D
+C q=solve(n-(n+4)*Rational(92,100),n)[0]; r=q+4
+V $\frac{46}{50}=0,92$.
+E Boshlang'ich 46 ni javob deb qidirish yoki $4:0,08=50$ ni asoslamay yozish.
+B $n=0,92(n+4)$; $n=46$; jami 50
+A Qolgan 8% yangi 4 kishiga to'g'ri keladi: $4:0,08=50$.
+@6a18
+T foiz, qismlar
+G Har 20 xonadondan 16 tasi egalar, 4 tasi ijarachilar. Hayvon boqish: egalarda $\frac15$, ijarachilarda $\frac14$.
+H 100 ta xonadon deb oling.
+M Umumiy sonni qulay tanlash.
+- 100 xonadon: 80 ega, 20 ijarachi :: $16:20=0,8$. :: 5 ga ko'paytirdik.
+- $80:5=16$, $20:4=5$ :: Hayvonli xonadonlar. :: "Har 5 tadan 1 tasi" — beshdan bir.
+- $16+5=21$ :: Kasrni foizga aylantirdik: 21%. :: 100 dan 21 tasi.
+R B
+C r=(Rational(16,20)*Rational(1,5)+Rational(4,20)*Rational(1,4))*100
+V $0,8\cdot0,2+0,2\cdot0,25=0,16+0,05=0,21$.
+E $\frac{1+1}{5+4}$ kabi kasrlarni noto'g'ri qo'shish.
+B $0,16+0,05=21\%$
+@6a19
+T foiz, narxlar
+G Choy suvdan 20%, qahva choydan 25% qimmat. Ikki buyurtmani solishtiramiz.
+H Suv narxini 1 deb oling.
+M Hamma narxni suv orqali yozish.
+- Suv 1, choy $1,2$, qahva $1,2\cdot1,25=1,5$ :: Qahva choyga nisbatan 25% qimmat. :: Asos har safar o'zgaradi.
+- $8\cdot1,2+4\cdot1+4\cdot1,5=19,6$ :: Birinchi buyurtma. :: $9,6+4+6$.
+- $5\cdot1,2+5\cdot1+9\cdot1,5=24,5$ :: Ikkinchi buyurtma. :: $6+5+13,5$.
+- $\frac{24,5}{19,6}=1,25$ :: 25% ko'proq. :: Farq $4,9$, u $19,6$ ning choragi.
+R C
+C u=Rational(12,10);v=u*Rational(5,4); r=((5*u+5+9*v)/(8*u+4+4*v)-1)*100
+V $19,6\cdot1,25=24,5$.
+E Qahvani suvdan 45% qimmat ($20+25$) deb olish.
+B $1; 1,2; 1,5$; $24,5:19,6=1,25$
+@6a20
+T foiz, bosqichlar
+G 6 ta teng bosqich. 3-bosqichning 12 km ida poyganing 40% i o'tilgan.
+H 40% necha bosqichga teng?
+M Bosqich uzunligini topish.
+- $0,4\cdot6s=2,4s$ :: $s$ — bosqich uzunligi. :: 40% — 2 to'liq bosqich va yana 0,4 bosqich.
+- $2s+12=2,4s\Rightarrow s=30$ km :: Birinchi shart. :: 0,4 bosqich 12 km.
+- $4\cdot30+15=135$ km :: 5-bosqichning 15 km ida. :: Oldingi 4 ta bosqich tugagan.
+- $\frac{135}{180}=0,75$ :: Kasrni foizga aylantirdik: 75%. :: Poyga uzunligi $6\cdot30=180$ km.
+R D
+C L=solve(2*x+12-Rational(4,10)*6*x,x)[0]; r=(4*L+15)/(6*L)*100
+V 3-bosqichda: $60+12=72$, $72:180=0,4$.
+E 3-bosqichdan oldin 3 ta to'liq bosqich o'tilgan deb hisoblash.
+B $2s+12=2,4s$; $s=30$; $135:180=75\%$
+@6a21
+T oddiy foiz
+G 1000 lira, yillik 60%, 5 yil. Faqat foiz daromadi so'ralgan.
+H Bir yillik foizni toping.
+M $I=\frac{A\cdot p\cdot t}{100}$.
+- $1000\cdot0,6=600$ :: Bir yillik daromad. :: Oddiy foizda u har yil bir xil.
+- $600\cdot5=3000$ :: 5 yillik daromad. :: Foizga foiz qo'shilmaydi.
+R D
+C r=1000*Rational(60,100)*5
+V $60\cdot5=300\%$, 1000 ning 300% i 3000.
+E Asosiy pulni qo'shib 4000 topish.
+B $\frac{1000\cdot60\cdot5}{100}=3000$
+@6a22
+T oddiy foiz
+G Yillik 60%, 6 oy, foiz daromadi 900. Boshlang'ich pul kerak.
+H 6 oylik foiz necha %?
+M Qismdan butunni topish.
+- 6 oy — yarim yil, foiz $60:2=30$ :: Oddiy foiz vaqtga proporsional. :: 12 oyda 60% bo'lsa, 6 oyda 30%.
+- $900:0,3=3000$ :: Qo'yilgan pul. :: 10% i 300, 100% i 3000.
+R D
+C r=Rational(900)/(Rational(60,100)*Rational(6,12))
+V $3000\cdot0,3=900$.
+E Vaqtni hisobga olmay $900:0,6=1500$ topish.
+B $\frac{A\cdot60\cdot6}{1200}=900$; $A=3000$
+@6a23
+T oddiy foiz, tenglama
+G Ikki omonat daromadi teng: 2000 lira 6 oyga $x$%, 4000 lira 18 oyga $y$%.
+H Pul × foiz × vaqt ko'paytmalarini tenglang.
+M Oddiy foiz formulasi.
+- $2000\cdot x\cdot6=4000\cdot y\cdot18$ :: 1200 ga bo'lish ikkala tomonda qisqaradi. :: $I=\frac{A\cdot p\cdot t}{1200}$.
+- $12000x=72000y$ :: Ko'paytirdik. :: Ikki tomonni 12000 ga bo'lamiz.
+- $x=6y$ :: Ikki kattalik orasidagi bog'lanishni ajratdik. :: Ikkinchi omonat 2 marta ko'p pul, 3 marta uzoq — foizi 6 marta kam.
+R D
+C r=solve(2000*x*6-4000*y*18,x)[0]; o=[y,2*y,3*y,6*y]
+V $y=10,x=60$: $2000\cdot0,6\cdot0,5=600$; $4000\cdot0,1\cdot1,5=600$.
+E Faqat pul yoki faqat vaqt farqini hisobga olib $x=2y$ yoki $3y$ olish.
+B $12000x=72000y$; $x=6y$
+@6a24
+T oddiy foiz
+G Yillik 80%, foiz daromadi asosiy puldan 8 marta katta bo'lsin.
+H 8 baravar — necha foiz?
+M Foizlarni bo'lish.
+- 8 baravar — 800% :: Daromad asosiy pulning 800% i. :: 1 baravar 100%.
+- $800:80=10$ yil :: Har yil 80% qo'shiladi. :: Oddiy foizda o'sish teng qadamlar bilan.
+R C
+C r=Rational(800,80)
+V $10\cdot0,8=8$.
+E Daromad bilan birga yig'ilgan pulni 8 baravar deb tushunib $700:80$ hisoblash.
+B $80t=800$; $t=10$
+@6a25
+T foiz, teskari hisob
+G Supermarket narxi bozordan 20% qimmat, 10% arzonlashgach 540 bo'ldi.
+H Oxirgi narxdan orqaga yuring.
+M Teskari amallar.
+- $540:0,9=600$ :: Arzonlashgunga qadar supermarket narxi. :: 540 — 600 ning 90% i.
+- $600:1,2=500$ :: Bozor narxi. :: 600 — bozor narxining 120% i.
+R B
+C r=Rational(540)/Rational(9,10)/Rational(12,10)
+V $500\cdot1,2\cdot0,9=540$.
+E 540 ga 10% qo'shib 594 olish: 10% yangi narxdan emas, eskisidan olingan.
+B $x\cdot1,2\cdot0,9=540$; $x=500$
+@6a26
+T doira yuzi, foiz
+G Kichik tanga 4 aylanishda katta tanganing 3 aylanishiga teng masofa o'tadi. Kichigi kattasining ustida turibdi.
+H Bir aylanishda tanga $2\pi r$ yo'l o'tadi.
+M Radiuslar nisbati → yuzalar nisbati.
+- $4\cdot2\pi r=3\cdot2\pi R\Rightarrow\frac rR=\frac34$ :: Masofalar teng. :: $2\pi$ qisqaradi.
+- $\frac{\pi r^2}{\pi R^2}=\frac9{16}=56,25\%$ :: Yopilgan qism. :: Yuza radius kvadratiga proporsional.
+- $100-56,25=43,75$ :: Ochiq qolgan foiz. :: Savol ochiq qism haqida.
+R C
+C r=(1-Rational(3,4)**2)*100
+V $\frac7{16}=0,4375$.
+E Yopilgan 56,25% ni belgilash (B variant).
+B $r:R=3:4$; $1-\frac9{16}=43,75\%$
+@6a27
+T foiz, ketma-ket o'zgarish
+G Xaridorlar soni +10%, +20%, −25%.
+H Uch koeffitsiyentni ko'paytiring.
+M Ketma-ket ko'paytirish.
+- $1,1\cdot1,2=1,32$ :: Ikki yillik o'sish 32%. :: $10+20=30$ emas: ikkinchi foiz kattaroq asosdan.
+- $1,32\cdot0,75=0,99$ :: 25% kamaygach. :: 1,32 ning to'rtdan uch qismi.
+- 1% kamaygan :: 0,99 — eskisining 99% i. :: $1-0,99=0,01$.
+R B
+C v=Rational(110*120*75,10**6); pick={'A':v==Rational(102,100),'B':v==Rational(99,100),'C':v==1,'D':v==Rational(101,100)}
+V 100 → 110 → 132 → 99.
+E $10+20-25=5$ deb qo'shish.
+B $1,1\cdot1,2\cdot0,75=0,99$; $-1\%$
+@6a28
+T foiz, tenglamalar sistemasi
+G Sevara 6 ta ko'p yechgan, foiz ko'rsatkichi 24 birlik (foiz punkt) yuqori. O'rtacha 80%.
+H 6 ta test — 24% bo'lsa, jami nechta test bor?
+M Butunni topish va yig'indi-ayirma.
+- $6:0,24=25$ :: Jami testlar soni. :: 24% i 6 ta.
+- $s-o=24$, $s+o=160\Rightarrow s=92$ :: O'rtacha 80 — yig'indi 160. :: Yig'indi va ayirma yarmi kattasini beradi.
+- $25\cdot0,92=23$ :: Sevaraning to'g'ri javoblari. :: Odil: $68\%$, ya'ni 17 ta.
+R A
+C T_=Rational(6)/Rational(24,100); s_=solve([x-y-24,x+y-160],[x,y]); r=T_*s_[x]/100
+V $23-17=6$; $\frac{92+68}2=80$.
+E Odilning 17 ta javobini belgilash (B variant).
+B $25$ ta test; $92\%$; $23$
+@6a29
+T o'rtacha vaznli foiz
+G 140 qizning 80% i, 260 o'g'il bolaning 70% i yaxshi o'qiydi.
+H Avval sonlarni toping.
+M Yaxshilar soni : jami.
+- $140\cdot0,8=112$, $260\cdot0,7=182$ :: Yaxshi o'qiydiganlar. :: Har foiz o'z guruhidan olinadi.
+- $112+182=294$, $140+260=400$ :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Guruhlarni birlashtirdik.
+- $\frac{294}{400}=0,735$ :: Kasrni foizga aylantirdik: 73,5%. :: O'g'il bolalar ko'p, shuning uchun 75 dan past.
+R B
+C r=Rational(140*80+260*70,400)
+V 73,5 soni 70 va 80 orasida, 70 ga yaqinroq.
+E Oddiy o'rtacha 75 ni olish (A variant).
+B $\frac{112+182}{400}=73,5\%$
+@6a30
+T foiz, qoldiqdan foiz
+G Birinchi kuni 30%, ikkinchi kuni qolganining 30% i chiqdi.
+H Har kun qancha qismi qoladi?
+M Qolgan qismlarni ko'paytirish.
+- Birinchi kundan keyin 70% :: $100-30$. :: To'la hovuzdan olingan.
+- $0,7\cdot0,7=0,49$ :: Ikkinchi kun qolganining ham 70% i qoladi. :: 70 ning 30% i 21, $70-21=49$.
+- 49% :: Bu savolda so'ralgan kattalikning o'zi. :: Foiz asosi — to'la hovuz.
+R B
+C r=Rational(7,10)**2*100
+V $30+21=51$ chiqdi, $100-51=49$ qoldi.
+E $100-30-30=40$ hisoblash (A variant).
+B $0,7^2=0,49$

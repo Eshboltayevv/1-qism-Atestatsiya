@@ -1,0 +1,449 @@
+@4a1
+T qoldiq, EKUB
+G 12, 38 va 77 ni bir xil songa bo'lganda bir xil qoldiq qoladi. Bo'luvchini topamiz.
+H Qoldiqlari bir xil sonlarning ayirmasi haqida nima deysiz?
+M Ayirmalar bo'luvchiga qoldiqsiz bo'linadi.
+- $38-12=26$, $77-38=39$, $77-12=65$ :: Bir xil qoldiq ayirganda yo'qoladi. :: $17=5\cdot3+2$, $12=5\cdot2+2$; $17-12=5$ — qoldiqsiz.
+- EKUB$(26, 39, 65)=13$ :: Bo'luvchi uchala ayirmani bo'ladi. :: $26=13\cdot2$, $39=13\cdot3$, $65=13\cdot5$.
+- 13 — tub son, demak 1 dan katta yagona imkoniyat 13 :: Boshqa umumiy bo'luvchi yo'q. :: 13 ning bo'luvchilari 1 va 13.
+R B
+C S=[q for q in range(2,78) if 12%q==38%q==77%q]; assert len(S)==1; r=S[0]
+V $12=13\cdot0+12$, $38=13\cdot2+12$, $77=13\cdot5+12$ — qoldiq bir xil, 12.
+E $12<13$ bo'lgani uchun "12 ni bo'lib bo'lmaydi" deb o'ylash. Bo'linma 0, qoldiq 12.
+B $26, 39, 65$; EKUB $=13$
+@4a2
+T qoldiqli bo'lish, tenglama
+G Katta son $a$, kichigi $b$: $a-b=36$, $a=8b+1$.
+H Kattasini kichigi orqali yozing.
+M $a=bq+r$ formulasi.
+- $a=8b+1$ :: Qoldiqli bo'lish formulasi. :: Bo'linuvchi = bo'luvchi × bo'linma + qoldiq.
+- $8b+1-b=36\Rightarrow7b=35\Rightarrow b=5$ :: Ayirma shartiga qo'ydik. :: 8 ta $b$ dan bittasini olsak 7 ta $b$ qoladi.
+- $a=8\cdot5+1=41$ :: Kattasi. :: Qoldiq $1<5$ — shart joyida.
+R B
+C q=solve(8*x+1-x-36,x)[0]; r=8*q+1
+V $41-5=36$, $41=5\cdot8+1$.
+E Kichik son 5 ni topib to'xtash yoki $a=8b-1$ deb yozish.
+B $7b+1=36$; $b=5$; $a=41$
+@4a3
+T EKUK, qoldiq
+G 4, 5, 6 tadan solinganda har safar 2 ta sovg'a yetmaydi. Eng kam sovg'alar soni kerak.
+H Yetmagan 2 ta sovg'ani qo'shib qo'ysangiz nima bo'ladi?
+M $N+2$ soni EKUKga karrali.
+- $N+2$ soni 4, 5, 6 ga bo'linadi :: 2 ta qo'shsak hamma quti to'ladi. :: "Yetmayapti" — qoldiq emas, kamomad.
+- EKUK$(4, 5, 6)=60$ :: Eng kichik umumiy karrali. :: $2^2\cdot3\cdot5=60$.
+- $N=60-2=58$ :: Eng kam son. :: Keyingisi 118 — u ham mos, lekin eng kichigi emas.
+R A
+C r=next(q for q in range(3,999) if (q+2)%4==0 and (q+2)%5==0 and (q+2)%6==0)
+V $58=4\cdot14+2$ (yana 2 kerak), $58=5\cdot11+3$, $58=6\cdot9+4$ — har safar 2 ta yetmaydi.
+E "2 ta ortadi" deb o'qib 62 ni tanlash.
+B $N+2=60$; $N=58$
+@4a4
+S $147773\cdot147776$ soniga qaysi son qo'shilsa, yig'indi 7 ga qoldiqsiz bo'linadi?
+O 1::3::4::6
+T qoldiqlar, bo'linish
+G Ko'paytmaning 7 ga bo'lgandagi qoldig'ini topib, to'ldiruvchisini tanlaymiz.
+H $147000$ soni 7 ga bo'linadi.
+M Qoldiqlar ko'paytmasi.
+- $147773=147770+3$, qoldiq 3 :: $147770=7\cdot21110$. :: 147 = 7·21, 77 = 7·11.
+- $147776$ qoldig'i $3+3=6$ :: U birinchi sondan 3 ga katta. :: Birinchi son qoldig‘i 3 edi, unga 3 birlik qo‘shildi.
+- $3\cdot6=18=7\cdot2+4$ :: Ko'paytma qoldig'i 4. :: Ko'paytmaning qoldig'ini qoldiqlar ko'paytmasidan topish mumkin.
+- $7-4=3$ :: Yana 3 qo'shsak 7 ga to'ladi. :: Qoldiq 4 ga 3 qo'shilsa 7 bo'ladi, ya'ni qoldiq 0.
+R B
+C r=(-147773*147776)%7
+V $4+3=7$ — qoldiqsiz bo'linadi.
+E Qoldiq 4 ning o'zini javob deb belgilash (C variant).
+B $3\cdot6=18\equiv4$; $7-4=3$
+@4a5
+T faktorial, bo'linish
+G $K=1\cdot2\cdot3\cdots15$. Uni 18 ga bo'lgandagi qoldiq.
+H $18=2\cdot9$. Bu ko'paytuvchilar $15!$ da bormi?
+M Ko'paytuvchilarni izlash.
+- $15!$ da 2 va 9 ko'paytuvchi bor :: Ikkalasi ham 1 dan 15 gacha sonlar ichida. :: $15!=1\cdot\mathbf2\cdot3\cdots\mathbf9\cdots15$.
+- $2\cdot9=18$, demak $15!$ soni 18 ga bo'linadi :: Ko'paytuvchilaridan biri 18 bo'lgan ko'paytma. :: Qolgan sonlar ko'paytmasi — bo'linma.
+- Qoldiq 0 :: Butun bo'linadi. :: 18 dan katta faktorialni hisoblash shart emas.
+R A
+C r=math.factorial(15)%18
+V $6!=720=18\cdot40$, $15!$ esa $6!$ ga karrali.
+E $15<18$ bo'lgani uchun bo'linmaydi deb o'ylash.
+B $15!\ni2\cdot9=18$; qoldiq 0
+@4a6
+S $A$ natural sonni 7 ga bo'lganda 3 qoldiq qolsa, $(A^2+5A)$ sonni 7 ga bo'lgandagi qoldiqni toping.
+O 1::2::3::6
+T qoldiqlar, ifoda
+G $A\equiv3\pmod7$. Ifoda qoldig'i kerak.
+H $A$ o'rniga uning qoldig'ini qo'yish mumkin.
+M Taqqoslamalarda almashtirish.
+- $A=7k+3$ :: Ta'rif bo'yicha. :: 7 ga karrali qismi natijaga ta'sir qilmaydi.
+- $A^2+5A\equiv3^2+5\cdot3=24\pmod7$ :: $A$ ni 3 bilan almashtirdik. :: $(7k+3)^2$ da $7k$ qatnashgan hadlar 7 ga bo'linadi.
+- $24=7\cdot3+3$ :: Qoldiq 3. :: Qoldiq 7 dan kichik bo'lishi kerak.
+R C
+C S={(q*q+5*q)%7 for q in range(3,500,7)}; assert len(S)==1; r=S.pop()
+V $A=10$: $100+50=150=7\cdot21+3$.
+E 24 ni qoldiq deb qoldirish — u 7 dan katta.
+B $3^2+5\cdot3=24\equiv3\pmod7$
+@4a7
+S $5x\equiv2\pmod8$ tenglamani yeching
+O $x\equiv10\pmod8$::$x\equiv8\pmod8$::$x\equiv6\pmod8$::$x\equiv1\pmod8$
+T taqqoslama, modul
+G $5x$ ni 8 ga bo'lganda 2 qoldiq qoladigan $x$ larni topamiz.
+H 2 ga 8 ning karralisini qo'shib, 5 ga bo'linadigan son hosil qiling.
+M O'ng tomonni moslash va 5 ga qisqartirish.
+- $5x\equiv2+48=50\pmod8$ :: 48 — 8 ga karrali, qoldiq o'zgarmaydi. :: 2, 10, 18, ..., 50 — hammasi bir xil qoldiqli.
+- $x\equiv10\pmod8$ :: 5 va 8 o'zaro tub, 5 ga qisqartirish mumkin. :: 5 va 8 da umumiy bo'luvchi bo'lmagani uchun yechim yo'qolmaydi.
+- $10\equiv2\pmod8$ :: Eng kichik natural yechim 2, u A variant bilan bir xil sinf. :: $10-2=8$.
+R A
+C pick={l:(5*v)%8==2 for l,v in zip('ABCD',(10,8,6,1))}
+V $5\cdot10=50=8\cdot6+2$ va $5\cdot2=10=8+2$. Qolganlar: $40\equiv0$, $30\equiv6$, $5\equiv5$.
+E 10 soni 8 dan katta bo'lgani uchun A variantni noto'g'ri deb hisoblash.
+B $5x\equiv2\equiv50$; $x\equiv10\equiv2\pmod8$
+@4a8
+S $3x\equiv8\pmod{13}$ tenglamani yeching
+O $x\equiv4\pmod{13}$::$x\equiv3\pmod{13}$::$x\equiv7\pmod{13}$::$x\equiv1\pmod{13}$
+T taqqoslama, modul
+G $3x$ ning 13 ga bo'lgandagi qoldig'i 8.
+H $8+13$ nechaga bo'linadi?
+M O'ng tomonga modulni qo'shib, qisqartirish.
+- $3x\equiv8+13=21\pmod{13}$ :: Modulni qo'shish qoldiqni o'zgartirmaydi. :: 21 ni 13 ga bo'lsak ham 8 qoladi.
+- $x\equiv7\pmod{13}$ :: 3 ga qisqartirdik. :: 3 va 13 o'zaro tub, shuning uchun bu amal to'g'ri.
+R C
+C pick={l:(3*v)%13==8 for l,v in zip('ABCD',(4,3,7,1))}
+V $3\cdot7=21=13+8$.
+E $8:3$ butun chiqmagani uchun yechim yo'q deb o'ylash.
+B $3x\equiv21$; $x\equiv7\pmod{13}$
+@4a9
+S $(6^{19}+7^{19}+8^{19}+9^{19}+10^{19})\equiv x\pmod{17}$ bo'lsa, $x$ ni toping.
+O 7::9::12::14
+T Ferma kichik teoremasi, qoldiqlar
+G Beshta katta daraja yig'indisining 17 ga bo'lgandagi qoldig'i.
+H 17 tub son: $a^{16}\equiv1\pmod{17}$.
+M Ferma teoremasi bilan ko'rsatkichni kichraytirish.
+- $a^{19}=a^{16}\cdot a^3\equiv a^3\pmod{17}$ :: Asoslar 17 ga bo'linmaydi. :: $a^{16}$ o'rniga 1 qo'ydik.
+- $6^3\equiv12$, $7^3\equiv3$, $8^3\equiv2$ :: $216=17\cdot12+12$, $343=17\cdot20+3$, $512=17\cdot30+2$. :: Kub kichik son, qoldig'i oson topiladi.
+- $9^3\equiv15$, $10^3\equiv14$ :: $729=17\cdot42+15$, $1000=17\cdot58+14$. :: $9\equiv-8$, shuning uchun $9^3\equiv-2\equiv15$ — tekshiruv.
+- $12+3+2+15+14=46\equiv12$ :: $46=34+12$. :: Yig'indining qoldig'i qoldiqlar yig'indisidan topiladi.
+R C
+C r=sum(pow(q,19,17) for q in range(6,11))%17
+V $8$ va $9$: $2+15=17\equiv0$. $7$ va $10$: $3+14=17\equiv0$. Faqat $6^3\equiv12$ qoladi.
+E Ko'rsatkichni 17 ga bo'lib, $a^2$ olish. Ferma teoremasida davr 16.
+B $a^{19}\equiv a^3$; $(7,10)$ va $(8,9)$ juftlari 0; $6^3\equiv12$
+@4a10
+S $1^5+2^5+3^5+\cdots+15^5\equiv x\pmod{16}$ bo'lsa, $x$ ni toping.
+O 0::1::8::10
+T juftlash, qoldiqlar
+G 15 ta beshinchi daraja yig'indisining 16 ga bo'lgandagi qoldig'i.
+H Birinchi va oxirgi hadni qo'shib ko'ring: $1^5+15^5$.
+M $k$ va $16-k$ ni juftlash.
+- $(16-k)^5\equiv(-k)^5=-k^5\pmod{16}$ :: Toq darajada minus saqlanadi. :: 15 soni 16 dan 1 ta kam, ya'ni $-1$ kabi ishlaydi.
+- $k^5+(16-k)^5\equiv0$ :: 7 ta juftlik: (1;15), ..., (7;9). :: Bir xil son va uning qarama-qarshisi yo'qoladi.
+- $8^5=2^{15}\equiv0\pmod{16}$ :: O'rtadagi yolg'iz had ham bo'linadi. :: $16=2^4$, $2^{15}$ unga karrali.
+- $x=0$ :: Yig'indi 16 ga bo'linadi. :: Hamma qism 0 qoldiq berdi.
+R A
+C r=sum(q**5 for q in range(1,16))%16
+V Qoldiqlar: $1^5+15^5=759376=16\cdot47461$ — bo'linadi.
+E O'rtadagi $8^5$ ni unutib, 8 ni javob deb belgilash.
+B $k^5+(16-k)^5\equiv0$; $8^5\equiv0$; $x=0$
+@4a11
+S $3^{2005}+7^{2005}\equiv x\pmod9$ tengligini qanoatlantiruvchi eng kichik $x$ sanash soni necha?
+O 3::4::6::7
+T daraja davri, qoldiqlar
+G Ikki daraja yig'indisining 9 ga bo'lgandagi qoldig'i.
+H $3^2=9$. $7^3$ ni 9 ga bo'lib ko'ring.
+M Darajalar davrini topish.
+- $3^{2005}\equiv0\pmod9$ :: 2005 ≥ 2, demak ichida $3^2$ bor. :: $3^{2005}=9\cdot3^{2003}$.
+- $7^1\equiv7$, $7^2\equiv4$, $7^3\equiv1$ :: Davr 3. :: $49=45+4$, $4\cdot7=28=27+1$.
+- $2005=3\cdot668+1\Rightarrow7^{2005}\equiv7$ :: Ko'rsatkichni davrga bo'ldik. :: 668 marta 1 ga ko'paytirildi.
+- $0+7=7$ :: Bu savolda so'ralgan kattalikning o'zi. :: Sanash soni — natural son.
+R D
+C r=(pow(3,2005,9)+pow(7,2005,9))%9
+V $7^4=2401$, raqamlari yig'indisi 7 — ko'rsatkichi $3k+1$ bo'lganda qoldiq 7.
+E 9 tub bo'lmagani uchun Fermani $a^8\equiv1$ deb qo'llash.
+B $3^{2005}\equiv0$; $7^{3k+1}\equiv7$; $x=7$
+@4a12
+S $13^{4k+2}\equiv x\pmod7$ tengligini qanoatlantiruvchi eng katta ikki xonali $x$ natural sonini toping. (bu yerda $k$ natural son)
+O 99::98::97::96
+T qoldiqlar, juft daraja
+G $x$ — 7 ga bo'lganda $13^{4k+2}$ bilan bir xil qoldiq beruvchi ikki xonali son.
+H $13=14-1$.
+M Asosni $-1$ bilan almashtirish.
+- $13\equiv-1\pmod7$ :: 14 soni 7 ga bo'linadi. :: 13 ga 1 qo'shsak 7 ga bo'linadigan son chiqadi.
+- $(-1)^{4k+2}=1$ :: Ko'rsatkich juft. :: $4k+2=2(2k+1)$.
+- $x=7m+1$, eng kattasi $98+1=99$ :: Ikki xonali sonlar ichida. :: 98 — 7 ga bo'linadigan eng katta ikki xonali son.
+R A
+C S={max(q for q in range(10,100) if (13**(4*j+2)-q)%7==0) for j in range(1,12)}; assert len(S)==1; r=S.pop()
+V $99=7\cdot14+1$, $13^6\equiv1\pmod7$.
+E Qoldiq 1 ni javob deb izlash yoki 98 ni tanlash.
+B $13\equiv-1$; $(-1)^{juft}=1$; $x=99$
+@4a13
+S $6^7\equiv p\pmod7$ bo'lsa, $p$ ning qiymatini toping.
+O 6::5::4::2
+T Ferma kichik teoremasi
+G $6^7$ ning 7 ga bo'lgandagi qoldig'i.
+H $6\equiv-1\pmod7$.
+M $-1$ bilan almashtirish.
+- $6^7\equiv(-1)^7=-1\pmod7$ :: Toq daraja. :: 7 ta $-1$ ko'paytmasi $-1$.
+- $-1\equiv6\pmod7$ :: Qoldiq manfiy bo'lmaydi, 7 qo'shamiz. :: $-1+7=6$.
+R A
+C r=pow(6,7,7)
+V Ferma: $a^7\equiv a\pmod7$, demak $6^7\equiv6$.
+E Qoldiqni 1 yoki $-1$ deb yozish.
+B $6^7\equiv(-1)^7=-1\equiv6\pmod7$
+@4a14
+S $n$ musbat butun son bo'lganda, $2^{n+2}-3^{2n+3}+6^{2n+4}$ yig'indisining 7 ga bo'lgandagi qoldig'i necha?
+O 1::2::3::4
+T qoldiqlar, daraja, noto'g'ri shart
+G Qoldiq $n$ ga bog'liq bo'lmasligi kutiladi. Shuni tekshiramiz.
+H $9\equiv2$, $6\equiv-1\pmod7$.
+M Hamma hadni $2^n$ orqali yozish.
+- $3^{2n+3}=27\cdot9^n\equiv6\cdot2^n\pmod7$ :: $27=21+6$, $9=7+2$. :: Asosni qoldig'i bilan almashtirdik.
+- $6^{2n+4}\equiv(-1)^{2n+4}=1$ :: Ko'rsatkich juft. :: $-1$ ning juft darajasi 1.
+- $4\cdot2^n-6\cdot2^n+1=1-2^{n+1}\pmod7$ :: $2^n$ yo'qolmadi. :: Qoldiq bir xil bo'lishi uchun $2^n$ koeffitsiyenti 7 ga karrali bo'lishi kerak edi.
+- $n=1$: qoldiq 4; $n=2$: 0; $n=3$: 6 :: Qoldiq $n$ ga qarab o'zgaradi, savolga yagona javob yo'q. :: Bitta $n$ ni tekshirish bilan cheklanmaslik kerakligi shundan ko'rinadi.
+W Yagona javob yo'q: qoldiq $n$ ga bog'liq
+N ! Bosma shart bo'yicha qoldiq $n$ ga bog'liq (4, 0, 6, 4, 0, 6, ...). Agar ifoda $2^{n+2}+3^{2n+1}+6^{2n+4}$ bo'lganida $4\cdot2^n+3\cdot2^n+1\equiv1$ — A javob chiqardi, ehtimol shartda bosma xato bor. Harf majburan tanlanmadi.
+C none=1; S=[(2**(q+2)-3**(2*q+3)+6**(2*q+4))%7 for q in range(1,7)]; assert S==[4,0,6,4,0,6]; pick={}
+V $n=1$: $8-243+46656=46421=7\cdot6631+4$. $n=2$: $16-2187+1679616=1677445=7\cdot239635$.
+E Faqat $n=1$ ni qo'yib 4 (D) ni tanlash.
+B $1-2^{n+1}\pmod7$: 4, 0, 6, ... — o'zgaruvchan
+@4a15
+S $(17219314)^{2711}$ ni 9 ga bo'lgandagi qoldiqni toping.
+O 8::7::5::1
+T 9 ga bo'linish belgisi, qoldiqlar
+G Katta sonning katta darajasi. 9 ga bo'lgandagi qoldiq kerak.
+H Raqamlar yig'indisini toping.
+M Son raqamlari yig'indisi bilan bir xil qoldiq beradi.
+- $1+7+2+1+9+3+1+4=28$ :: Raqamlar yig'indisi. :: $10\equiv1\pmod9$, shuning uchun har raqam o'z qiymati bilan kiradi.
+- $28=9\cdot3+1\Rightarrow17219314\equiv1$ :: Asos qoldig'i 1. :: Yana $2+8=10$, $1+0=1$ deb ham topish mumkin.
+- $1^{2711}=1$ :: Istalgan daraja 1. :: 1 ni o'ziga necha marta ko'paytirsak ham 1.
+R D
+C r=pow(17219314,2711,9)
+V $17219314=9\cdot1913257+1$.
+E Daraja ko'rsatkichining ham raqamlari yig'indisini olish.
+B $17219314\equiv28\equiv1$; $1^{2711}=1$
+@4a16
+S $a$ sonini 12 ga bo'lganda 4 qoldiq qoladi. U holda $a^{1000}$ ni 12 ga bo'lgandagi qoldiqni toping.
+O 2::4::8::10
+T daraja qoldig'i, davr
+G $a\equiv4\pmod{12}$.
+H $4^2$ ni 12 ga bo'lib ko'ring.
+M Darajalar ketma-ketligini kuzatish.
+- $a^{1000}\equiv4^{1000}\pmod{12}$ :: Asosni qoldig'i bilan almashtirdik. :: 12 ga karrali qism natijaga ta'sir qilmaydi.
+- $4^2=16\equiv4\pmod{12}$ :: Kvadrat yana 4 qoldiq berdi. :: $16-12=4$.
+- $4^n\equiv4$ har qanday $n\ge1$ da, demak qoldiq 4 :: Har qadamda $4\cdot4\equiv4$. :: Aylana bir nuqtada to'xtab qolgandek.
+R B
+C r=pow(4,1000,12)
+V $a=16$: $16^2=256=12\cdot21+4$.
+E $\varphi(12)=4$ dan $4^4\equiv1$ deb olish: Eyler teoremasi faqat o'zaro tub sonlar uchun.
+B $4^2\equiv4\Rightarrow4^{1000}\equiv4\pmod{12}$
+@4a17
+T taqqoslama, sanash
+O 7::8::9::10
+G $7n+4$ soni 11 ga bo'linadigan $1\le n\le100$ sonlarni sanaymiz.
+H $n=1$ ni sinab ko'ring.
+M Birinchi yechim va davr 11.
+- $n=1$: $7+4=11$ :: Birinchi yechim. :: Eng kichik natural sonni sinash ko'pincha yetarli.
+- $n=11k+1$ :: 7 va 11 o'zaro tub, yechimlar 11 qadam bilan takrorlanadi. :: $n$ ni 11 ga oshirsak, $7n$ 77 ga oshadi — 11 ga karrali.
+- $1, 12, 23, \ldots, 100$: $\frac{100-1}{11}+1=10$ ta :: Arifmetik progressiya hadlari soni. :: $99:11=9$ ta oraliq, hadlar undan bitta ko'p.
+R D
+C r=sum(1 for q in range(1,101) if (7*q+4)%11==0)
+V $n=100$: $704=11\cdot64$.
+E $100:11=9$ deb, birinchi hadni sanamay qolish.
+B $n=11k+1$: $1, 12, \ldots, 100$ — 10 ta
+@4a18
+S $15^{60}+20^{30}$ ifodani 13 ga bo'lgandagi qoldiqni toping.
+O 0::1::2::3
+T Ferma kichik teoremasi
+G Ikki daraja yig'indisining 13 ga bo'lgandagi qoldig'i.
+H $a^{12}\equiv1\pmod{13}$.
+M Asosni va ko'rsatkichni kichraytirish.
+- $15\equiv2$, $2^{60}=(2^{12})^5\equiv1$ :: 60 soni 12 ga bo'linadi. :: Ferma teoremasi: $2^{12}\equiv1$.
+- $20\equiv7$, $7^{30}=(7^{12})^2\cdot7^6\equiv7^6$ :: $30=24+6$. :: 24 ta ko'paytuvchi 1 ga aylandi.
+- $7^2=49\equiv-3$, $7^6\equiv(-3)^3=-27\equiv-1$ :: $49=52-3$, $-27=-26-1$. :: Manfiy qoldiq bilan ishlash hisobni yengillashtiradi.
+- $1+(-1)=0$ :: Yig'indi bo'linadi. :: Qoldiqlar 1 va 12, yig'indisi 13.
+R A
+C r=(pow(15,60,13)+pow(20,30,13))%13
+V $2^{60}\equiv1$ va $7^{30}\equiv12$; $1+12=13$.
+E $7^6\equiv1$ deb o'ylash; aslida u $-1$.
+B $2^{60}\equiv1$, $7^{30}\equiv7^6\equiv-1$; yig'indi 0
+@4a19
+S $7^{10}+3^{80}$ yig'indini 16 ga bo'lgandagi qoldiqni toping.
+O 0::1::2::3
+T daraja qoldig'i
+G 16 ga bo'lgandagi qoldiq.
+H $7^2$ va $3^4$ ni 16 ga bo'ling.
+M 1 qoldiq beradigan darajani izlash.
+- $7^2=49=48+1\equiv1$, $7^{10}=(7^2)^5\equiv1$ :: 48 — 16 ga karrali. :: 1 ning darajasi 1.
+- $3^4=81=80+1\equiv1$, $3^{80}=(3^4)^{20}\equiv1$ :: 80 — 16 ga karrali. :: 1 chiqqan zahoti hisob tugaydi.
+- $1+1=2$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: $2<16$, demak bu tayyor qoldiq.
+R C
+C r=(pow(7,10,16)+pow(3,80,16))%16
+V $7^{10}=282475249=16\cdot17654703+1$.
+E 16 ni tub son deb, $a^{15}\equiv1$ ishlatish.
+B $49\equiv1$, $81\equiv1$; $1+1=2$
+@4a20
+S $1289^{545}+1$ yig'indini 9 ga bo'lgandagi qoldiqni toping.
+O 0::2::4::6
+T 9 ga bo'linish, daraja davri
+G Avval asosni, keyin ko'rsatkichni kichraytiramiz.
+H Raqamlar yig'indisi: $1+2+8+9$.
+M Qoldiqqa o'tish va davr.
+- $1+2+8+9=20\equiv2\Rightarrow1289\equiv2\pmod9$ :: 9 ga bo'linish belgisi. :: Son va raqamlari yig'indisi bir xil qoldiq beradi.
+- $2^3=8\equiv-1$, $2^6\equiv1$ :: Davr 6. :: $(-1)^2=1$.
+- $545=6\cdot90+5$, $2^5=32\equiv5$ :: $32=27+5$. :: 90 to'liq davr 1 beradi.
+- $5+1=6$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: Qo'shiluvchi 1 ni unutmaymiz.
+R D
+C r=(pow(1289,545,9)+1)%9
+V $2^5\cdot2=64\equiv1$, demak $2^5\equiv5$: $5\cdot2=10\equiv1$ — mos.
+E 1 ni qo'shishni unutib 5 ni izlash.
+B $2^{545}\equiv2^5\equiv5$; $5+1=6$
+@4a21
+S $10^{2546}+5$ ni 17 ga bo'lgandagi qoldiqni toping.
+O 3::5::7::13
+T Ferma kichik teoremasi
+G 17 tub son, asos 10 unga bo'linmaydi.
+H 2546 ni 16 ga bo'ling.
+M $a^{16}\equiv1\pmod{17}$.
+- $2546=16\cdot159+2$ :: Ko'rsatkichni kichraytirdik. :: $16\cdot159=2544$.
+- $10^{2546}\equiv10^2=100\equiv15$ :: $100=85+15$. :: 159 ta $10^{16}$ ko'paytuvchi 1 ga aylandi.
+- $15+5=20\equiv3$ :: $20-17=3$. :: Qoldiq 17 dan kichik bo'lishi shart.
+R A
+C r=(pow(10,2546,17)+5)%17
+V $10^2\equiv-2$; $-2+5=3$ — xuddi shu natija.
+E 20 ni qoldiq deb qoldirish.
+B $10^{2546}\equiv10^2\equiv-2$; $-2+5=3$
+@4a22
+S $3^{79821}+6$ ni 17 ga bo'lgandagi qoldiqni toping.
+O 11::12::13::14
+T Ferma kichik teoremasi, noto'g'ri variantlar
+G 17 tub son. Ko'rsatkichni 16 ga bo'lamiz.
+H $79821=16\cdot4988+13$.
+M $3^{16}\equiv1\pmod{17}$.
+- $79821=16\cdot4988+13\Rightarrow3^{79821}\equiv3^{13}$ :: Ferma teoremasi. :: $16\cdot4988=79808$, $79821-79808=13$.
+- $3^4=81\equiv13\equiv-4$, $3^8\equiv16\equiv-1$ :: Bosqichma-bosqich kvadratga ko'tardik. :: $(-4)^2=16$.
+- $3^{13}=3^8\cdot3^4\cdot3\equiv(-1)(-4)\cdot3=12$ :: Darajalarni birlashtirdik. :: $8+4+1=13$.
+- $12+6=18\equiv1$ :: Aniq qoldiq 1. :: $18=17+1$.
+W 1 — variantlar orasida yo'q
+N ! Bosma shart bo'yicha qoldiq 1, u variantlarda yo'q. $3^{79821}$ ning o'zi 12 qoldiq beradi (B variant), demak "+6" qo'shiluvchisi yoki variantlar xato bosilgan bo'lishi mumkin. Harf majburan tanlanmadi.
+C none=1; r=(pow(3,79821,17)+6)%17; assert r==1
+V $3^{13}=1594323=17\cdot93783+12$; $12+6=18=17+1$.
+E 12 ni topib, $+6$ ni unutish.
+B $3^{13}\equiv12$; $12+6=18\equiv1$
+@4a23
+S $2^{15783}-7$ ni 25 ga bo'lgandagi qoldiqni toping.
+O 5::1::2::4
+T Eyler teoremasi, daraja davri
+G 25 tub emas, Eyler teoremasidan foydalanamiz.
+H $2^{10}=1024$ ni 25 ga bo'ling.
+M $2^{20}\equiv1\pmod{25}$.
+- $2^{10}=1024\equiv-1\pmod{25}$, $2^{20}\equiv1$ :: $1025=25\cdot41$. :: $(-1)^2=1$. Eyler: $\varphi(25)=20$.
+- $15783=20\cdot789+3$ :: Ko'rsatkich qoldig'i 3. :: Oxirgi ikki raqam 83, $83-80=3$.
+- $2^3-7=8-7=1$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: $2^{15783}\equiv2^3$.
+R B
+C r=(pow(2,15783,25)-7)%25
+V $2^{23}=8388608=25\cdot335544+8$, $8-7=1$.
+E Davrni 24 deb olish (25 tub bo'lganda shunday bo'lardi).
+B $2^{20}\equiv1$; $2^{15783}\equiv8$; $8-7=1$
+@4a24
+S $18^{2812}-3$ ni 16 ga bo'lgandagi qoldiqni toping.
+O 15::14::13::12
+T qoldiqlar, 2 ning darajasi
+G $16=2^4$, asos juft.
+H $18\equiv2\pmod{16}$.
+M 2 ning darajalari 16 ga bo'linishi.
+- $18^{2812}\equiv2^{2812}\pmod{16}$ :: $18=16+2$. :: Asosni qoldig'i bilan almashtirdik.
+- $2^{2812}=2^4\cdot2^{2808}\equiv0$ :: To'rtta ikkilik yetarli. :: $2^4=16$ ga karrali son 0 qoldiq beradi.
+- $0-3=-3\equiv13$ :: Manfiy qoldiqqa 16 qo'shamiz. :: $-3+16=13$.
+R C
+C r=(pow(18,2812,16)-3)%16
+V 16 ga karrali sondan 3 ayrilsa, undan oldingi karralidan 13 ga katta bo'ladi: $32-3=29=16+13$.
+E Qoldiqni 3 deb yozish.
+B $2^{2812}\equiv0$; $-3\equiv13\pmod{16}$
+@4a25
+S $3^{80}+2^{80}$ ni 11 ga bo'lgandagi qoldiqni toping.
+O 1::2::3::4
+T Ferma kichik teoremasi
+G 11 tub son, ko'rsatkichlar 80.
+H $a^{10}\equiv1\pmod{11}$.
+M Ferma teoremasi.
+- $80=10\cdot8$ :: Ko'rsatkich 10 ga karrali. :: Shuning uchun daraja to'liq 1 ga aylanadi.
+- $3^{80}\equiv1$, $2^{80}\equiv1$ :: 3 va 2 soni 11 ga bo'linmaydi. :: $(a^{10})^8\equiv1^8$.
+- $1+1=2$ :: Bo'luvchidan kichik son hosil bo'ldi — bu izlangan qoldiq. :: Qoldiqlar qo'shiladi.
+R B
+C r=(pow(3,80,11)+pow(2,80,11))%11
+V $3^5=243=11\cdot22+1$, $2^{10}=1024=11\cdot93+1$.
+E Asoslarni qo'shib $5^{80}$ deb hisoblash (1 chiqadi).
+B $1+1=2$
+@4a26
+S $5^{18}\cdot15^4\cdot2^{22}$ ko'paytma necha xonali son?
+O 20::21::22::24
+T daraja, xonalar soni
+G Ko'paytmani 10 ning darajasi ko'rinishiga keltiramiz.
+H $15^4=3^4\cdot5^4$.
+M $2^n\cdot5^n=10^n$.
+- $5^{18}\cdot5^4=5^{22}$ :: 15 dan 5 larni ajratdik. :: Bir xil asosda ko'rsatkichlar qo'shiladi.
+- $5^{22}\cdot2^{22}=10^{22}$ :: 22 ta juftlik. :: Har $2\cdot5$ bitta nol beradi.
+- $3^4\cdot10^{22}=81\cdot10^{22}$ :: 81 dan keyin 22 ta nol. :: $2+22=24$ xona.
+R D
+C r=len(str(5**18*15**4*2**22))
+V $81\cdot10^{22}$: ikki raqam va 22 nol, jami 24.
+E Faqat nollarni sanab 22 ni tanlash.
+B $81\cdot10^{22}$: $2+22=24$ xonali
+@4a27
+S $93!$ soni nechta nol bilan tugaydi?
+O 14::18::21::20
+T faktorial, nollar soni
+G Oxirgi nollar soni — 10 ko'paytuvchilar soni.
+H 2 lar ko'p, 5 larni sanash yetarli.
+M Lejandr formulasi.
+- $93:5\to18$ ta :: 5 ga karrali sonlar. :: 5, 10, ..., 90.
+- $93:25\to3$ ta :: 25, 50, 75 da yana bittadan qo'shimcha 5 bor. :: $25=5\cdot5$.
+- $18+3=21$ :: 125 > 93, davom etmaymiz. :: Har bir 5 ga juft 2 topiladi, nol hosil bo'ladi.
+R C
+C s_=str(math.factorial(93)); r=len(s_)-len(s_.rstrip('0'))
+V $25!$ da $5+1=6$ ta nol: $25!=15511210043330985984000000$ — formula to'g'ri ishlaydi.
+E 25, 50, 75 dagi ikkinchi beshlikni unutib 18 ni tanlash.
+B $18+3=21$
+@4a28
+S $2^{18607}$ sonining oxirgi ikki raqami $\overline{ab}$ bo'lsa, $a^3+2b$ ning qiymatini toping.
+O 24::28::32::56
+T oxirgi ikki raqam, daraja davri
+G $\overline{ab}$ — sonni 100 ga bo'lgandagi qoldiq.
+H 2 ning darajalari oxirgi ikki raqami 20 qadamda takrorlanadi.
+M 25 va 4 modullari bo'yicha topish.
+- $2^{20}\equiv1\pmod{25}$, $18607=20\cdot930+7$ :: Ko'rsatkich qoldig'i 7. :: Oxirgi ikki raqam 07.
+- $2^7=128\equiv28\pmod{100}$ :: Ko'rsatkich 2 dan katta bo'lgani uchun son 4 ga ham bo'linadi, 28 ham bo'linadi. :: 25 va 4 bo'yicha bir xil qoldiq — 100 bo'yicha ham bir xil.
+- $a=2$, $b=8$: $2^3+2\cdot8=24$ :: Ifodani hisobladik. :: $a$ — o'nlar, $b$ — birlar raqami.
+R A
+C q=pow(2,18607,100); r=(q//10)**3+2*(q%10)
+V $2^{27}=134217728$ ham 28 bilan tugaydi — davr 20 ekani tasdiqlanadi.
+E Faqat oxirgi raqam davri (4) bilan ishlash.
+B $2^{18607}\to2^7\to28$; $8+16=24$
+@4a29
+S $3^{100}$ sonining oxirgi 2 raqamini toping.
+O 01::31::51::71
+T oxirgi ikki raqam, daraja davri
+G 100 ga bo'lgandagi qoldiq kerak.
+H $3^4=81$, uni beshinchi darajaga ko'taring.
+M 01 bilan tugaydigan darajani topish.
+- $3^4=81$, $81^2=6561\to61$ :: Oxirgi ikki raqamni kuzatamiz. :: Faqat oxirgi ikki raqamlar ko'paytmasi muhim.
+- $61^2=3721\to21$, $21\cdot81=1701\to01$ :: $3^{16}\to21$, $3^{20}\to01$. :: $16+4=20$.
+- $3^{100}=(3^{20})^5\to01$ :: 01 ning darajasi yana 01. :: $1^5=1$.
+R A
+C q=pow(3,100,100); pick={l:v==q for l,v in zip('ABCD',(1,31,51,71))}
+V $3^{20}=3486784401$ — oxiri 01.
+E Faqat oxirgi raqam 1 ekanini ko'rib, variantlardan taxminan tanlash (hammasi 1 bilan tugaydi).
+B $3^{20}\to01$; $3^{100}\to01$
+@4a30
+S $9^{382}$ sonining oxirgi ikki raqami $xy$ bo'lsa, $\frac{\overline{xy}}{x+y}$ ning qiymatini toping.
+O 19::81::9::27
+T oxirgi ikki raqam, daraja davri
+G 100 ga bo'lgandagi qoldiq va raqamlar yig'indisi.
+H $9^{10}$ ning oxirgi ikki raqami 01.
+M Davrni topish.
+- $9^{10}=3^{20}\to01$ :: $9^{10}=3486784401$. :: Shundan keyin oxirgi ikki raqam takrorlanadi.
+- $382=10\cdot38+2\Rightarrow9^{382}\to9^2=81$ :: Ko'rsatkich qoldig'i 2. :: Oxirgi raqam 2.
+- $\frac{81}{8+1}=9$ :: $x=8,y=1$. :: Suratda ikki xonali son, maxrajda raqamlar yig'indisi.
+R C
+C q=pow(9,382,100); r=Rational(q,q//10+q%10)
+V $9^{12}=282429536481$ ham 81 bilan tugaydi.
+E 81 ni javob deb belgilash (B variant).
+B $9^{382}\to81$; $\frac{81}9=9$

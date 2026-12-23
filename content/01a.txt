@@ -1,0 +1,467 @@
+# 1-mavzu, asosiy
+@1a1
+S Amallarni bajaring. $$\frac{\left(152\frac34-148\frac38\right)\cdot0,3}{0,2}$$
+O 6.5625::8.4075::5.6625::6.4075
+T aralash son, o'nli kasr, amallar tartibi
+G Ikki aralash son ayirmasi 0,3 ga ko'paytirilib, 0,2 ga bo'lingan. Ifodaning son qiymatini topamiz.
+H Avval qavs ichini umumiy maxrajga keltiring: 4 va 8 uchun qulay maxraj qaysi?
+M Qavs → ko'paytirish → bo'lish. Aralash sonlarning butun va kasr qismlarini alohida ayiramiz.
+- $152\frac34-148\frac38=4\frac68-\frac38=4\frac38$ :: Butun qismlar ayirmasi $152-148=4$. $\frac34$ ni $\frac68$ qilib yozsak, kasrlar ham ayriladi. :: Kasrlarni ayirish uchun bo'laklar bir xil bo'lishi kerak: to'rtdan uch — bu sakkizdan olti. 6 bo'lakdan 3 tasini olsak 3 bo'lak qoladi.
+- $4\frac38=4,375$ :: Keyingi sonlar o'nli kasr, shuning uchun $\frac38$ ni ham o'nli yozamiz. :: $3:8=0,375$, chunki $0,375\cdot8=3$.
+- $4,375\cdot0,3=1,3125$ :: Suratdagi ko'paytmani bajaramiz. :: $4375\cdot3=13125$, vergul esa $3+1=4$ xona chapga suriladi.
+- $1,3125:0,2=13,125:2=6,5625$ :: Bo'luvchini butun songa aylantirish uchun ikkala sonni 10 ga ko'paytiramiz. :: Bo'linuvchi va bo'luvchi bir xil songa ko'paytirilsa, bo'linma o'zgarmaydi: $6:2=60:20$.
+R A
+V Boshqa yo'l: $0,3:0,2=1,5$ va $4,375\cdot1,5=6,5625$.
+E $148\frac38$ ni ayirishda kasr qismini unutib, $4\frac34-\frac38$ o'rniga $4\frac34+\frac38$ hisoblash.
+B $4\frac38=4,375$; $4,375\cdot0,3:0,2=4,375\cdot1,5=6,5625$
+A Tezkor: oldin $0,3:0,2=1,5$ ni topib, bitta ko'paytirish bajariladi.
+@1a2
+S Hisoblang: $$\frac{\left(6,6-3\frac3{14}\right)\cdot5\frac56}{(21-1,25):2,5}$$
+O 2.3::2.4::2.5::2.6
+T aralash son, kasr ifoda
+G Katta kasrning surati va maxrajini alohida hisoblab, so'ng bo'lamiz.
+H Maxrajda 14 bor, u o'nli kasrda cheksiz davom etadi. Suratni oddiy kasrlarda hisoblang.
+M Surat oddiy kasrlarda, maxraj o'nli kasrlarda hisoblanadi.
+- $6,6-3\frac3{14}=\frac{33}5-\frac{45}{14}=\frac{462-225}{70}=\frac{237}{70}$ :: O'nli va aralash sonni noto'g'ri kasrga aylantirib, umumiy maxraj 70 ga keltiramiz. :: 5 va 14 ning umumiy bo'luvchisi yo'q, shuning uchun eng kichik umumiy maxraj $5\cdot14=70$.
+- $\frac{237}{70}\cdot\frac{35}6=\frac{237}{12}=19,75$ :: $5\frac56=\frac{35}6$. 35 va 70 ni qisqartiramiz. :: 70 ichida 35 ikki marta bor, shuning uchun maxrajda $2\cdot6=12$ qoladi.
+- $(21-1,25):2,5=19,75:2,5=7,9$ :: Maxrajda ham 19,75 paydo bo'ldi. :: $197,5:25=7,9$, chunki $25\cdot7,9=197,5$.
+- $19,75:(19,75:2,5)=2,5$ :: Bir xil sonlar qisqaradi va 2,5 qoladi. :: $a:(a:b)=a\cdot\frac ba=b$. Masalan, $6:(6:2)=6:3=2$.
+R C
+V Teskari yo'l: $2,5\cdot7,9=19,75$ — bu aynan surat.
+E $a:(b:c)$ ni $a:b:c$ deb yozish. Bunda javob $19,75:19,75:2,5=0,4$ chiqib qoladi.
+B surat $=\frac{237}{70}\cdot\frac{35}6=19,75$; maxraj $=19,75:2,5$; javob $2,5$
+@1a3
+S Amallarni bajaring: $$\frac{(2,1-1,965):(1,2\cdot0,045)}{0,00325:0,013}-\frac{1:0,25}{1,6\cdot0,625}$$
+O 5::6::7::8
+T o'nli kasr, amallar tartibi
+G Ikki kasrning ayirmasi berilgan. Har birining surat va maxrajini alohida topamiz.
+H Bo'lishda bo'luvchini butun songa aylantirish uchun vergullarni bir xil miqdorda suring.
+M Har kasrni alohida hisoblaymiz, ayirish eng oxirida.
+- $2,1-1,965=0,135$, $1,2\cdot0,045=0,054$ :: Birinchi suratdagi ikki qavsni ochamiz. :: $2,100-1,965$: 2100 mingdan bir ulushdan 1965 tasini olsak 135 tasi qoladi.
+- $0,135:0,054=135:54=2,5$ :: Ikkala sonni 1000 ga ko'paytirib, butun sonlarni bo'lamiz. :: 54 ning ikki yarmi: $54+54+27=135$.
+- $0,00325:0,013=3,25:13=0,25$ :: Vergulni uch xona o'ngga suramiz. :: $13\cdot0,25=3,25$ — 13 ning choragi.
+- $2,5:0,25=10$ :: Birinchi kasr tayyor. :: 0,25 ga bo'lish 4 ga ko'paytirish bilan bir xil: $2,5\cdot4=10$.
+- $\frac{1:0,25}{1,6\cdot0,625}=\frac41=4$, $10-4=6$ :: Ikkinchi kasrda $1,6\cdot0,625=1$. Endi ayiramiz. :: $1,6=\frac85$ va $0,625=\frac58$ — o'zaro teskari sonlar, ko'paytmasi 1.
+R B
+V Oddiy kasrda: $\frac{135}{54}\cdot\frac{1300}{325}-4=\frac52\cdot4-4=6$.
+E $0,00325:0,013$ da vergulni bittasida 3 xona, ikkinchisida 5 xona surish.
+B $\frac{2,5}{0,25}-\frac41=10-4=6$
+@1a4
+S Hisoblang: $$2-\frac{3\frac13\cdot1,9+19,5:4\frac12}{\frac{62}{75}-0,16}$$
+O $-1$::0::$-14$::2
+T aralash son, amallar tartibi, manfiy son
+G 2 dan katta kasrni ayirish kerak. Avval kasrning surati va maxraji topiladi.
+H 2 ni kasrning suratidan ayirmang: kasr chizig'i qavs vazifasini bajaradi.
+M Kasr ichini oddiy kasrlarda to'liq hisoblaymiz, ayirish oxirida.
+- $3\frac13\cdot1,9=\frac{10}3\cdot\frac{19}{10}=\frac{19}3$ :: 10 lar qisqaradi. :: 1,9 — o'ndan o'n to'qqiz; aralash son $3\frac13=\frac{10}3$.
+- $19,5:4\frac12=\frac{39}2:\frac92=\frac{39}9=\frac{13}3$ :: Ikkala sonda ham maxraj 2, u qisqarib ketadi. :: 39 ta yarimni 9 ta yarimga bo'lish — 39 ni 9 ga bo'lish demak.
+- $\frac{19}3+\frac{13}3=\frac{32}3$ :: Surat tayyor. :: Maxrajlar bir xil, faqat suratlar qo'shiladi.
+- $\frac{62}{75}-0,16=\frac{62}{75}-\frac{12}{75}=\frac{50}{75}=\frac23$ :: $0,16=\frac{16}{100}=\frac4{25}=\frac{12}{75}$. :: 75 = 25·3, shuning uchun $\frac4{25}$ ning surat va maxrajini 3 ga ko'paytiramiz.
+- $2-\frac{32}3:\frac23=2-16=-14$ :: Bo'lamiz, keyin ayiramiz. :: 2 dan 16 ni olsak noldan 14 birlik pastga tushamiz.
+R C
+V $\frac23\cdot16=\frac{32}3$, demak kasr haqiqatan 16 ga teng, $2-16=-14$.
+E Oldin $2-\frac{32}3$ ni hisoblab, keyin $\frac23$ ga bo'lish.
+B $\frac{19/3+13/3}{2/3}=16$; $2-16=-14$
+@1a5
+S Hisoblang. $$\frac{\left(0,6+\frac14+\frac1{15}+0,125\right)}{\left(\frac13+0,4+\frac4{15}\right)}\cdot24$$
+O 5::10::15::25
+T kasrlarni qo'shish, umumiy maxraj
+G Ikki yig'indining nisbati 24 ga ko'paytirilgan.
+H Maxrajdagi yig'indidan boshlang — u juda sodda songa teng.
+M Hamma sonni oddiy kasr qilib, umumiy maxrajga keltiramiz.
+- $\frac13+0,4+\frac4{15}=\frac5{15}+\frac6{15}+\frac4{15}=1$ :: Umumiy maxraj 15. Maxraj 1 ga teng bo'lgani uchun unga bo'lish hech narsani o'zgartirmaydi. :: $0,4=\frac25=\frac6{15}$. 5, 6 va 4 bo'lak qo'shilsa to'liq 15 bo'lak.
+- $0,6+\frac14+\frac1{15}+0,125=\frac{72+30+8+15}{120}=\frac{125}{120}$ :: 5, 4, 15, 8 uchun eng kichik umumiy maxraj 120. :: $0,6=\frac35=\frac{72}{120}$, $0,125=\frac18=\frac{15}{120}$.
+- $\frac{125}{120}\cdot24=\frac{125}5=25$ :: 24 va 120 ni 24 ga qisqartiramiz. :: 120 ichida 24 besh marta bor.
+R D
+V Hadma-had: $24\cdot0,6+24\cdot\frac14+24\cdot\frac1{15}+24\cdot0,125=14,4+6+1,6+3=25$.
+E Umumiy maxrajni 60 deb olish: $\frac18$ ni 60 bo'lakda butun son bilan yozib bo'lmaydi.
+B maxraj $=1$; $\frac{125}{120}\cdot24=25$
+A 24 ni qavs ichidagi har bir hadga taqsimlash og'zaki hisobga qulay.
+@1a6
+S Agar $x=0,(3)$, $y=0,(12)$ va $z=\frac37$ bo'lsa, quyidagi munosabatlardan qaysi biri o'rinli?
+O $x<y<z$::$y<z<x$::$y<x<z$::$z<x<y$
+T davriy kasr, taqqoslash
+G Ikki davriy kasr va bitta oddiy kasrni o'sish tartibida joylashtirish kerak.
+H Uchala sonni bir xil ko'rinishda yozing: o'nli kasrda birinchi farq qiladigan raqamni toping.
+M O'nli yozuvda verguldan keyingi birinchi raqamlarni solishtiramiz.
+- $x=0,333\ldots$, $y=0,1212\ldots$ :: Davrdagi raqamlar cheksiz takrorlanadi. :: $0,(12)$ — qavs ichidagi 12 qaytadan yoziladi: 0,121212...
+- $z=\frac37\approx0,428$ :: 3 ni 7 ga burchak usulida bo'lamiz. :: 30 da 7 to'rt marta (qoldiq 2), 20 da ikki marta (qoldiq 6), 60 da sakkiz marta bor.
+- $0,12\ldots<0,33\ldots<0,42\ldots$ :: Birinchi o'nli raqamlar 1, 3, 4. Demak $y<x<z$. :: O'ndan birlar xonasi katta bo'lgan kasr katta, keyingi raqamlarni ko'rish shart emas.
+R C
+C X,Y,Z=Rational(1,3),Rational(12,99),Rational(3,7)
+pick={'A':X<Y<Z,'B':Y<Z<X,'C':Y<X<Z,'D':Z<X<Y}
+V Oddiy kasrda: $x=\frac13=\frac{77}{231}$, $y=\frac4{33}=\frac{28}{231}$, $z=\frac37=\frac{99}{231}$. $28<77<99$.
+E 12 soni 3 dan katta bo'lgani uchun $0,(12)>0,(3)$ deb o'ylash. Xona birliklari taqqoslanadi.
+B $0,12..<0,33..<0,42..$, demak $y<x<z$
+@1a7
+S Bir kasrning qiymati $\frac23$ dir. Uning suratiga 4 qo'shilsa va maxrajidan 4 ayirilsa, kasrning qiymati 2 ga teng bo'ladi. Ushbu kasrning dastlabki suratini toping.
+O 4::6::8::9
+T kasr, nisbat, tenglama tuzish
+G Kasr $\frac23$ ga teng, lekin surati 2 bo'lishi shart emas. (surat+4)/(maxraj−4)=2. Dastlabki surat kerak.
+H Qiymati $\frac23$ bo'lgan barcha kasrlarni bitta noma'lum bilan yozing.
+M Surat $2k$, maxraj $3k$ deb belgilaymiz.
+- $\frac{2k}{3k}=\frac23$ :: Surat va maxraj bir xil $k$ marta kattalashgan bo'lishi mumkin. :: $\frac23,\frac46,\frac69$ — hammasi teng. Ular $k=1,2,3$ ga mos.
+- $\frac{2k+4}{3k-4}=2$ :: Shartdagi o'zgarishni yozamiz. :: Suratga 4 qo'shildi, maxrajdan 4 ayirildi, yangi qiymat 2.
+- $2k+4=6k-8$ :: Ikkala tomonni $3k-4$ ga ko'paytirdik. :: Kasr 2 ga teng bo'lsa, surat maxrajdan ikki marta katta.
+- $4k=12$, $k=3$, surat $2k=6$ :: Noma'lumni topib, so'ralgan suratga qaytamiz. :: $k$ — javob emas, u faqat ko'paytuvchi. So'ralgani $2k$.
+R B
+C s=solve(Eq((2*k+4)/(3*k-4),2),k)[0]; r=2*s
+V Kasr $\frac69=\frac23$. O'zgarishdan keyin $\frac{6+4}{9-4}=\frac{10}5=2$. To'g'ri.
+E Suratni 2, maxrajni 3 deb olish ($\frac{6}{-1}\ne2$) yoki 9 ni (maxrajni) javob deb belgilash.
+B $\frac{2k}{3k}$; $2k+4=2(3k-4)$; $k=3$; surat $6$
+@1a8
+S Hisoblang: $$1,7:\frac{(4,5\cdot1,(6)+3,75)\cdot\frac{296}{4995}}{\frac59}-0,41(6)$$
+O 15::$\frac49$::0::1
+T davriy kasr, kasr qisqartirish
+G Davriy kasrlar qatnashgan sonli ifoda. Aniq javob uchun ularni oddiy kasrga aylantiramiz.
+H $1,(6)$ va $0,41(6)$ ni oddiy kasr qilib yozing.
+M Davriy kasr → oddiy kasr, so'ng amallar tartibi.
+- $1,(6)=1\frac69=\frac53$, $0,41(6)=\frac{416-41}{900}=\frac5{12}$ :: Aralash davriy kasr qoidasi: davrgacha va davr bilan yozilgan sondan davrgacha bo'lgani ayriladi. :: Tekshirish: $5:12=0,41666...$ — davr 6.
+- $4,5\cdot\frac53+3,75=7,5+3,75=11,25$ :: Qavs ichini hisoblaymiz. :: $4,5:3=1,5$ va $1,5\cdot5=7,5$.
+- $\frac{296}{4995}=\frac8{135}$ :: Surat ham, maxraj ham 37 ga bo'linadi. :: $37\cdot8=296$ va $37\cdot135=4995$.
+- $11,25\cdot\frac8{135}=\frac{90}{135}=\frac23$, $\frac23:\frac59=\frac65$ :: Katta kasr qiymati $\frac65$. :: $\frac59$ ga bo'lish — $\frac95$ ga ko'paytirish: $\frac23\cdot\frac95=\frac65$.
+- $1,7:\frac65-\frac5{12}=\frac{17}{12}-\frac5{12}=1$ :: Bo'lib, ayiramiz. :: $\frac{17}{10}\cdot\frac56=\frac{17}{12}$.
+R D
+V Taqriban: $1,7:1,2=1,41666...$ va $1,41666...-0,41666...=1$.
+E $0,41(6)$ ni $\frac{416}{999}$ deb yozish. Davrda faqat 6 bor, 41 davrga kirmaydi.
+B $1,7:\frac65-\frac5{12}=\frac{17}{12}-\frac5{12}=1$
+@1a9
+S Amallarni bajaring: $$\left(1\frac34\cdot\frac25+3\frac37:\frac9{14}\right):\frac5{12}-10\frac15$$
+O 4,38::3,42::4,28::5,38
+T aralash son, amallar tartibi
+G Qavs ichida ko'paytma va bo'linma yig'indisi bor, keyin bo'lish va ayirish.
+H Aralash sonlarni noto'g'ri kasrga aylantirishdan boshlang.
+M Amallar tartibi, bo'lishni teskari kasrga ko'paytirish.
+- $\frac74\cdot\frac25=\frac7{10}$ :: Birinchi ko'paytma. :: 2 va 4 ni qisqartirsak, $\frac{7}{2\cdot5}$ qoladi.
+- $\frac{24}7:\frac9{14}=\frac{24}7\cdot\frac{14}9=\frac{16}3$ :: Bo'lish — teskari kasrga ko'paytirish. :: $14:7=2$, $24:9=\frac83$, ko'paytmasi $\frac{16}3$.
+- $\frac7{10}+\frac{16}3=\frac{21+160}{30}=\frac{181}{30}$ :: Umumiy maxraj 30. :: 10 va 3 o'zaro tub, umumiy maxraj ularning ko'paytmasi.
+- $\frac{181}{30}\cdot\frac{12}5=\frac{362}{25}=14,48$ :: $\frac5{12}$ ga bo'ldik. :: $\frac{362}{25}$ ni 4 ga kengaytirsak $\frac{1448}{100}$.
+- $14,48-10,2=4,28$ :: Oxirgi ayirish. :: $10\frac15=10,2$; 48 yuzdan bir minus 20 yuzdan bir — 28 yuzdan bir.
+R C
+V Teskari: $(4,28+10,2)\cdot\frac5{12}=\frac{72,4}{12}=\frac{181}{30}$ — qavs qiymatiga teng.
+E Qavs ichida oldin qo'shish, keyin $\frac9{14}$ ga bo'lish.
+B $\frac7{10}+\frac{16}3=\frac{181}{30}$; $\cdot\frac{12}5=14,48$; $14,48-10,2=4,28$
+@1a10
+S Amallarni bajaring: $$\left(26,4\cdot4\frac1{11}-4\frac23\cdot5\frac14\right):3\frac13$$
+O 24,85::26,15::25,05::24,45
+T aralash son, o'nli kasr
+G Ikki ko'paytma ayirmasi $3\frac13$ ga bo'linadi.
+H 26,4 soni 11 ga bo'linadi — shundan foydalaning.
+M Aralash sonlarni kasrga aylantirib, qisqartiramiz.
+- $26,4\cdot\frac{45}{11}=2,4\cdot45=108$ :: 26,4 ni 11 ga qisqartirdik. :: $11\cdot2,4=26,4$. $2,4\cdot45=2\cdot45+0,4\cdot45=90+18$.
+- $\frac{14}3\cdot\frac{21}4=\frac{49}2=24,5$ :: 14 va 4 ni 2 ga, 21 va 3 ni 3 ga qisqartiramiz. :: $\frac{7\cdot7}{1\cdot2}$ qoladi.
+- $108-24,5=83,5$ :: Qavs tayyor. :: 108 dan 24 ni olsak 84, yana yarimtani olsak 83,5.
+- $83,5:\frac{10}3=83,5\cdot0,3=25,05$ :: $\frac{10}3$ ga bo'lish $\frac3{10}$ ga ko'paytirishdir. :: $83,5\cdot3=250,5$, uni 10 ga bo'lsak 25,05.
+R C
+V $25,05\cdot\frac{10}3=\frac{250,5}3=83,5$ va $83,5+24,5=108$.
+E $4\frac1{11}$ ni $\frac{44}{11}$ deb yozish, 1 ni qo'shishni unutish.
+B $108-24,5=83,5$; $83,5\cdot\frac3{10}=25,05$
+@1a11
+S Amallarni bajaring: $$\left(\left(16\frac35-13\frac3{14}\right)\cdot5\frac56\right):(28-8,25)\cdot2,5$$
+O 2,5::2::1::0,4
+T aralash son, amallar tartibi
+G Bir qatorda bo'lish va ko'paytirish ketma-ket kelgan. Chapdan o'ngga bajaramiz.
+H $28-8,25$ ning qiymatini toping va katta qavs qiymati bilan solishtiring.
+M Qavslar, so'ng chapdan o'ngga bo'lish va ko'paytirish.
+- $16\frac35-13\frac3{14}=3+\frac{42-15}{70}=3\frac{27}{70}=\frac{237}{70}$ :: Butun va kasr qismlarni alohida ayiramiz. :: $\frac35=\frac{42}{70}$, $\frac3{14}=\frac{15}{70}$.
+- $\frac{237}{70}\cdot\frac{35}6=\frac{237}{12}=19,75$ :: 35 va 70 qisqaradi. :: $237=12\cdot19+9$, qolgan $\frac9{12}=0,75$.
+- $28-8,25=19,75$ :: Bo'luvchi ham aynan shu son. :: $28-8=20$, yana $0,25$ ayiramiz.
+- $19,75:19,75\cdot2,5=1\cdot2,5=2,5$ :: Bo'lish chapda turibdi, u birinchi bajariladi. :: Ko'paytirish va bo'lish teng kuchli amallar, qavs bo'lmasa chapdan o'ngga yuriladi.
+R A
+V Ifoda $\frac{19,75\cdot2,5}{19,75}=2,5$ ko'rinishida qisqaradi.
+E $19,75\cdot2,5$ ni oldin hisoblash. Bunda 0,4 chiqadi (D variant — aynan shu xato uchun).
+B $19,75:19,75\cdot2,5=2,5$
+@1a12
+S Hisoblang: $$\left(1\frac34:1,125-1,75:0,(6)\right)\cdot1\frac57+2,8(3)$$
+O $\frac{89}{15}$::$\frac{91}{91}$::$\frac{86}{15}$::$\frac{91}{15}$
+T davriy kasr, manfiy son, qisqaradigan kasr
+G Davriy kasrli ifodaning aniq qiymati kerak.
+H $1,125=\frac98$, $0,(6)=\frac23$. Qavs ichi manfiy chiqishi mumkin, qo'rqmang.
+M Barcha sonlar oddiy kasrga aylantiriladi.
+- $\frac74:\frac98=\frac74\cdot\frac89=\frac{14}9$ :: Birinchi bo'linma. :: $1,125=1+\frac18=\frac98$.
+- $\frac74:\frac23=\frac{21}8$ :: $0,(6)=\frac69=\frac23$. :: $\frac23$ ga bo'lish — 1,5 ga ko'paytirish: $1,75\cdot1,5=2,625$.
+- $\frac{14}9-\frac{21}8=\frac{112-189}{72}=-\frac{77}{72}$ :: Umumiy maxraj 72. Kattaroq son ayrilgani uchun natija manfiy. :: $\frac{14}9\approx1,56$, $\frac{21}8\approx2,63$ — ayirma noldan kichik.
+- $-\frac{77}{72}\cdot\frac{12}7=-\frac{11}6$ :: 77 ni 7 ga, 72 ni 12 ga qisqartiramiz. :: $77:7=11$, $72:12=6$.
+- $2,8(3)=\frac{283-28}{90}=\frac{17}6$, $-\frac{11}6+\frac{17}6=1$ :: Yig'indi 1. Variantlarda u $\frac{91}{91}$ ko'rinishida berilgan. :: Surat va maxraji teng kasr doim 1 ga teng.
+R B
+V $-1,8333...+2,8333...=1$. Variantlardan faqat $\frac{91}{91}=1$.
+E 1 chiqqanda "variantlarda yo'q" deb o'ylash. Variantni ham soddalashtirish kerak.
+B $\left(\frac{14}9-\frac{21}8\right)\cdot\frac{12}7+\frac{17}6=-\frac{11}6+\frac{17}6=1=\frac{91}{91}$
+@1a13
+S Amallarni bajaring: $$\frac{0,8(3)-0,4(6)}{1\frac56}\cdot\frac{1,25+1\frac34-0,41(6)}{0,62}$$
+O 1,(3)::0,1(107)::2,(83)::0,8(3)
+T davriy kasr, kasr ko'paytirish
+G Ikki kasr ko'paytmasi, javob davriy kasr ko'rinishida so'ralgan.
+H Uchta davriy kasrni oddiy kasrga aylantiring: $0,8(3)=\frac56$.
+M Davriy → oddiy kasr, har bir ko'paytuvchi alohida.
+- $0,8(3)=\frac{83-8}{90}=\frac56$, $0,4(6)=\frac{46-4}{90}=\frac7{15}$ :: Davrda bitta raqam, davrgacha bitta raqam bor, shuning uchun maxraj 90. :: Tekshirish: $5:6=0,8333...$, $7:15=0,4666...$
+- $\frac56-\frac7{15}=\frac{25-14}{30}=\frac{11}{30}$, $\frac{11}{30}:\frac{11}6=\frac15$ :: Birinchi ko'paytuvchi $\frac15$. :: $\frac{11}{30}\cdot\frac6{11}$ da 11 lar qisqaradi.
+- $1,25+1,75-\frac5{12}=3-\frac5{12}=\frac{31}{12}$ :: $0,41(6)=\frac{416-41}{900}=\frac5{12}$. :: 3 butunni $\frac{36}{12}$ deb yozib, 5 bo'lakni olamiz.
+- $\frac{31}{12}:0,62=\frac{31}{12}\cdot\frac{50}{31}=\frac{25}6$ :: $0,62=\frac{31}{50}$. :: 31 lar qisqaradi, $\frac{50}{12}=\frac{25}6$.
+- $\frac15\cdot\frac{25}6=\frac56=0,8(3)$ :: Javobni yana davriy kasrga qaytaramiz. :: $5:6$ bo'linganda 8 dan keyin doim 3 takrorlanadi.
+R D
+V O'nlida: $0,2\cdot4,1666...=0,8333...$.
+E $0,8(3)$ ni $\frac{83}{99}$ deb olish: davrda faqat 3 turibdi.
+B $\frac15\cdot\frac{25}6=\frac56=0,8(3)$
+@1a14
+S Hisoblang. $$\sqrt{8+\sqrt{40}+\sqrt{20}+\sqrt8}$$
+O $\sqrt5+1+\sqrt2$::$\sqrt5-1+\sqrt3$::$\sqrt5+1-\sqrt2$::$\sqrt3+1+\sqrt2$
+T murakkab ildiz, uch had kvadrati
+G Ildiz ostida bitta son va uchta ildiz bor. Uni to'liq kvadrat qilib ochamiz.
+H $(a+b+c)^2$ yoyilmasida ham uchta "ikkilangan ko'paytma" bor.
+M $(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ac$ formulasi.
+- $\sqrt{40}=2\sqrt{10}$, $\sqrt{20}=2\sqrt5$, $\sqrt8=2\sqrt2$ :: Har ildizdan 2 ni chiqaramiz, chunki formulada $2ab$ ko'rinish kerak. :: $\sqrt{40}=\sqrt{4\cdot10}=2\sqrt{10}$.
+- $ab=\sqrt{10}$, $ac=\sqrt5$, $bc=\sqrt2$ :: Uchta ko'paytmadan $a=\sqrt5$, $b=\sqrt2$, $c=1$ mos keladi. :: $\sqrt5\cdot\sqrt2=\sqrt{10}$, $\sqrt5\cdot1=\sqrt5$, $\sqrt2\cdot1=\sqrt2$.
+- $a^2+b^2+c^2=5+2+1=8$ :: Kvadratlar yig'indisi ildizsiz songa teng chiqdi, demak tanlov to'g'ri. :: Agar 8 chiqmaganida boshqa sonlarni izlash kerak bo'lardi.
+- $\sqrt{(\sqrt5+\sqrt2+1)^2}=\sqrt5+\sqrt2+1$ :: Qavs ichi musbat, modul shundayligicha ochiladi. :: $\sqrt{u^2}=|u|$. Musbat sonning moduli o'ziga teng.
+R A
+V Taqriban: $2,236+1,414+1=4,650$; $\sqrt{8+6,325+4,472+2,828}=\sqrt{21,625}\approx4,650$.
+E Har bir haddan alohida ildiz olish: $\sqrt{a+b}\ne\sqrt a+\sqrt b$.
+B $8+2\sqrt{10}+2\sqrt5+2\sqrt2=(\sqrt5+\sqrt2+1)^2$
+@1a15
+S Hisoblang. $$\sqrt2+3\sqrt{32}+0,5\sqrt{128}-6\sqrt{18}-\sqrt{2a^2}+\sqrt[4]{4a^4}$$
+O $\sqrt2$::$-\sqrt2$::$0.5\sqrt2$::$-0.5\sqrt2$
+T ildizdan chiqarish, o'xshash hadlar, modul
+G Sonli ildizlar va $a$ qatnashgan ikki had bor. $a$ ixtiyoriy haqiqiy son.
+H Hamma ildizni $\sqrt2$ orqali yozing.
+M Ko'paytuvchini ildizdan chiqarish, $\sqrt{a^2}=|a|$.
+- $3\sqrt{32}=12\sqrt2$, $0,5\sqrt{128}=4\sqrt2$, $6\sqrt{18}=18\sqrt2$ :: $32=16\cdot2$, $128=64\cdot2$, $18=9\cdot2$. :: $\sqrt{32}=\sqrt{16}\cdot\sqrt2=4\sqrt2$, uni 3 ga ko'paytirsak $12\sqrt2$.
+- $\sqrt{2a^2}=\sqrt2|a|$, $\sqrt[4]{4a^4}=\sqrt2|a|$ :: Ikki had teng, ishoralari qarama-qarshi, ular yo'qoladi. :: $\sqrt[4]{4}=\sqrt{\sqrt4}=\sqrt2$, juft darajali ildizdan $|a|$ chiqadi.
+- $\sqrt2+12\sqrt2+4\sqrt2-18\sqrt2=-\sqrt2$ :: Koeffitsiyentlar: $1+12+4-18=-1$. :: $\sqrt2$ ni "olma" deb o'ylang: $1+12+4-18$ ta olma.
+R B
+C A=symbols('A',real=True); r=simplify(sqrt(2)+3*sqrt(32)+sqrt(128)/2-6*sqrt(18)-sqrt(2*A**2)+root(4*A**4,4))
+V $a=-1$ uchun ham: $\sqrt2$ va $\sqrt[4]4=\sqrt2$ qisqaradi, yig'indi $-\sqrt2\approx-1,414$.
+E $\sqrt{2a^2}=\sqrt2a$ deb, modulni tushirib qoldirish. Bu yerda javobga ta'sir qilmaydi, lekin yozuv xato.
+B $(1+12+4-18)\sqrt2-\sqrt2|a|+\sqrt2|a|=-\sqrt2$
+@1a16
+S Hisoblang. $$\left(\frac{12}{\sqrt{15}-3}-\frac{28}{\sqrt{15}-1}+\frac1{2-\sqrt3}\right)\cdot(6-\sqrt3)$$
+O 30::31::32::33
+T maxrajni irratsionallikdan qutqarish, qo'shma ifoda
+G Uchta kasr maxrajida ildiz bor. Butun son javob kutiladi.
+H Har bir kasrni maxrajining qo'shmasiga ko'paytiring.
+M $(a-b)(a+b)=a^2-b^2$ yordamida maxrajdagi ildizni yo'qotamiz.
+- $\frac{12}{\sqrt{15}-3}=\frac{12(\sqrt{15}+3)}{15-9}=2\sqrt{15}+6$ :: Surat va maxrajni $\sqrt{15}+3$ ga ko'paytirdik. :: Qo'shmaga ko'paytirilganda ildizlar kvadratga ko'tariladi va yo'qoladi.
+- $\frac{28}{\sqrt{15}-1}=\frac{28(\sqrt{15}+1)}{14}=2\sqrt{15}+2$ :: Xuddi shu usul, maxraj $15-1=14$. :: $28:14=2$, keyin 2 ni qavs ichiga kiritamiz.
+- $\frac1{2-\sqrt3}=\frac{2+\sqrt3}{4-3}=2+\sqrt3$ :: Maxraj 1 ga aylandi. :: $2-\sqrt3$ va $2+\sqrt3$ — o'zaro teskari sonlar.
+- $(2\sqrt{15}+6)-(2\sqrt{15}+2)+2+\sqrt3=6+\sqrt3$ :: $2\sqrt{15}$ lar qisqaradi. Ayirishda qavs ichidagi ishoralar almashadi. :: $6-2+2=6$, ildizdan faqat $\sqrt3$ qoladi.
+- $(6+\sqrt3)(6-\sqrt3)=36-3=33$ :: Yana kvadratlar ayirmasi. :: Aynan shu qulaylik uchun ikkinchi ko'paytuvchi $6-\sqrt3$ tanlangan.
+R D
+V Taqriban: $(13,746-9,746+3,732)\cdot4,268=7,732\cdot4,268\approx33,0$.
+E Ikkinchi kasr oldidagi minusni faqat birinchi hadga qo'llash: $6+2+2$ deb yozish.
+B $(6+\sqrt3)(6-\sqrt3)=33$
+@1a17
+S Hisoblang: $$\sqrt2\cdot\sqrt[3]3\cdot\sqrt[4]8\cdot\sqrt[6]{243}$$
+O $6\sqrt[12]2$::$6\sqrt[12]3$::$6\sqrt[12]6$::$6\sqrt[12]{72}$
+T ildiz va daraja, ratsional ko'rsatkich
+G Har xil ko'rsatkichli ildizlar ko'paytmasi. Natija $6\cdot\sqrt[12]{\,\cdot\,}$ ko'rinishida.
+H $8=2^3$, $243=3^5$. Hammasini kasr ko'rsatkichli daraja qilib yozing.
+M $\sqrt[n]{a^m}=a^{m/n}$, bir xil asoslarni guruhlash.
+- $\sqrt2\cdot\sqrt[4]8=2^{\frac12}\cdot2^{\frac34}=2^{\frac54}$ :: Asosi 2 bo'lganlarni yig'amiz. :: Ko'paytirishda ko'rsatkichlar qo'shiladi: $\frac24+\frac34=\frac54$.
+- $\sqrt[3]3\cdot\sqrt[6]{243}=3^{\frac13}\cdot3^{\frac56}=3^{\frac76}$ :: Asosi 3 bo'lganlar. :: $\frac26+\frac56=\frac76$.
+- $2^{\frac54}\cdot3^{\frac76}=2\cdot3\cdot2^{\frac14}\cdot3^{\frac16}$ :: Butun qismlarni ajratamiz: $\frac54=1+\frac14$, $\frac76=1+\frac16$. :: $2^{1+1/4}=2^1\cdot2^{1/4}$.
+- $2^{\frac14}\cdot3^{\frac16}=\sqrt[12]{2^3\cdot3^2}=\sqrt[12]{72}$ :: 4 va 6 uchun umumiy ko'rsatkich 12. :: $\frac14=\frac3{12}$, $\frac16=\frac2{12}$, shuning uchun $2^3$ va $3^2$.
+R D
+V Ikkala tomonni 12-darajaga ko'tarsak: $2^{15}\cdot3^{14}$ va $6^{12}\cdot72=2^{12}3^{12}\cdot2^33^2=2^{15}3^{14}$. Teng.
+E Har xil ko'rsatkichli ildizlarni to'g'ridan-to'g'ri bitta ildiz ostiga kiritish.
+B $2^{5/4}\cdot3^{7/6}=6\cdot2^{3/12}\cdot3^{2/12}=6\sqrt[12]{72}$
+@1a18
+S Hisoblang. $$\left(\left(\frac34\right)^0\right)^{-0,5}-7,5\cdot4^{-\frac32}-(-2)^{-4}+81^{0,25}$$
+O 2::3::4::5
+T manfiy daraja, kasr daraja, nolinchi daraja
+G To'rtta had bor, har biri darajaning bitta xossasini tekshiradi.
+H Har bir hadni alohida son qilib oling, keyin qo'shing.
+M $a^0=1$, $a^{-n}=\frac1{a^n}$, $a^{m/n}=\sqrt[n]{a^m}$.
+- $\left(\left(\frac34\right)^0\right)^{-0,5}=1^{-0,5}=1$ :: Noldan farqli sonning 0-darajasi 1. :: 1 ni istalgan darajaga ko'tarsak yana 1.
+- $4^{-\frac32}=\frac1{(\sqrt4)^3}=\frac18$, $7,5\cdot\frac18=\frac{15}{16}$ :: Maxrajdagi 2 — kvadrat ildiz, 3 — daraja, minus — teskari son. :: Tartib ixtiyoriy, lekin avval ildiz olish sonlarni kichik saqlaydi.
+- $(-2)^{-4}=\frac1{(-2)^4}=\frac1{16}$ :: Juft darajada minus yo'qoladi. :: $(-2)(-2)(-2)(-2)=16$. Ko'rsatkichdagi minus sonni manfiy qilmaydi, u teskari songa o'tkazadi.
+- $81^{0,25}=\sqrt[4]{81}=3$ :: $0,25=\frac14$. :: $3^4=81$.
+- $1-\frac{15}{16}-\frac1{16}+3=1-1+3=3$ :: Kasrlar birga 1 ni beradi. :: $\frac{15}{16}+\frac1{16}=\frac{16}{16}$.
+R B
+V O'nlida: $1-0,9375-0,0625+3=3$.
+E $(-2)^{-4}$ ni $-16$ yoki $-\frac1{16}$ deb hisoblash.
+B $1-\frac{15}{16}-\frac1{16}+3=3$
+@1a19
+S Hisoblang: $$\frac{(1+2^2)(1+2^4)(1+2^8)\cdots(1+2^{128})}{4^{128}-1}$$
+O $2^{128}$::$\frac13$::2::$\frac14$
+T kvadratlar ayirmasi, teleskopik ko'paytma
+G Suratda ko'rsatkichlari ikki martadan o'sadigan $1+2^2,1+2^4,\ldots,1+2^{128}$ ko'paytuvchilar bor.
+H Suratni $2^2-1$ ga ko'paytirsangiz nima bo'ladi?
+M $(a-1)(a+1)=a^2-1$ ni ketma-ket qo'llaymiz.
+- $(2^2-1)(2^2+1)=2^4-1$ :: Suratni $2^2-1=3$ ga ko'paytiramiz va shu 3 ga bo'lamiz. :: Bir songa ko'paytirib, o'shanga bo'lsak qiymat o'zgarmaydi.
+- $(2^4-1)(2^4+1)=2^8-1$ :: Yangi ko'paytuvchi keyingi qavs bilan yana juft bo'ladi. :: Domino kabi: har qadamda ko'rsatkich ikkilanadi — 4, 8, 16, ...
+- $(2^{128}-1)(2^{128}+1)=2^{256}-1$ :: Oxirgi qavsdan keyin zanjir tugaydi. :: $128\cdot2=256$.
+- $\frac{2^{256}-1}{3(4^{128}-1)}=\frac13$ :: $4^{128}=(2^2)^{128}=2^{256}$, surat va maxraj qisqaradi. :: Daraja darajaga ko'tarilganda ko'rsatkichlar ko'paytiriladi.
+R B
+C p=prod([1+2**(2**j) for j in range(1,8)]); r=Rational(p,4**128-1)
+V Kichik holat: $\frac{(1+2^2)(1+2^4)}{4^4-1}=\frac{5\cdot17}{255}=\frac13$. Qonuniyat bir xil.
+E 3 ga ko'paytirgandan so'ng yana 3 ga bo'lishni unutib, javobni 1 deb olish.
+B $\cdot\frac{2^2-1}3$: $\frac{2^{256}-1}{3(2^{256}-1)}=\frac13$
+@1a20
+S Hisoblang: $$\frac{7-4\sqrt3}{\sqrt[3]{26-15\sqrt3}}$$
+O $\sqrt3$::9::2::$2-\sqrt3$
+T murakkab ildiz, ayirma kubi, ayirma kvadrati
+G Suratda va kub ildiz ostida $\sqrt3$ li ifodalar bor. Ularni bitta asosning darajasi qilamiz.
+H $7-4\sqrt3$ — qaysi ayirmaning kvadrati?
+M Surat va ildiz ostini $2-\sqrt3$ ning darajasi sifatida yozamiz.
+- $(2-\sqrt3)^2=4-4\sqrt3+3=7-4\sqrt3$ :: Surat to'liq kvadrat ekan. :: $2ab=4\sqrt3$, ya'ni $ab=2\sqrt3$; $a=2,b=\sqrt3$ da $a^2+b^2=7$ mos.
+- $(2-\sqrt3)^3=8-12\sqrt3+18-3\sqrt3=26-15\sqrt3$ :: Ildiz ostida aynan shu ifoda turibdi. :: $(a-b)^3=a^3-3a^2b+3ab^2-b^3$, bunda $b^2=3$, $b^3=3\sqrt3$.
+- $\sqrt[3]{26-15\sqrt3}=2-\sqrt3$ :: Kub ildiz kubni qaytaradi. :: Toq darajali ildizda modul kerak emas.
+- $\frac{(2-\sqrt3)^2}{2-\sqrt3}=2-\sqrt3$ :: Bitta ko'paytuvchi qisqaradi. :: $2-\sqrt3\approx0,27$, u nol emas, qisqartirish mumkin.
+R D
+V Taqriban: surat $0,0718$, maxraj $\sqrt[3]{0,0192}\approx0,268$, nisbat $\approx0,268=2-\sqrt3$.
+E Kubni tekshirmasdan $\sqrt[3]{26-15\sqrt3}$ ni $\sqrt3-2$ deb olish. $26-15\sqrt3>0$, shuning uchun ildiz ham musbat.
+B $\frac{(2-\sqrt3)^2}{\sqrt[3]{(2-\sqrt3)^3}}=2-\sqrt3$
+@1a21
+S Hisoblang: $$\sqrt{8+2\sqrt{10+2\sqrt5}}-\sqrt{8-2\sqrt{10+2\sqrt5}}$$
+O 4::$2\sqrt{5-\sqrt5}$::2::$\sqrt{5-\sqrt5}$
+T qo'shma ildizlar, kvadratga ko'tarish
+G Faqat ishorasi bilan farq qiladigan ikki ildiz ayirmasi.
+H Ayirmani $x$ deb belgilab, kvadratga ko'taring.
+M $x^2=A+B-2\sqrt{AB}$, bunda $x>0$.
+- $x>0$, $x^2=(8+m)+(8-m)-2\sqrt{64-m^2}$ :: $m=2\sqrt{10+2\sqrt5}$ deb oldik. Yig'indida $m$ yo'qoladi. :: Birinchi ildiz ikkinchisidan katta, shuning uchun ayirma musbat — keyin ildiz olganda musbat qiymat tanlanadi.
+- $m^2=4(10+2\sqrt5)=40+8\sqrt5$, $64-m^2=24-8\sqrt5$ :: Ko'paytma ostini topdik. :: $(8+m)(8-m)=8^2-m^2$.
+- $24-8\sqrt5=(2\sqrt5-2)^2$ :: Bu ham to'liq kvadrat. :: $(2\sqrt5)^2+2^2=24$ va $2\cdot2\sqrt5\cdot2=8\sqrt5$. $2\sqrt5>2$, qavs musbat.
+- $x^2=16-2(2\sqrt5-2)=20-4\sqrt5$ :: Minusni qavsning ikkala hadiga taqsimlaymiz. :: $-2\cdot(-2)=+4$, shuning uchun $16+4=20$.
+- $x=\sqrt{4(5-\sqrt5)}=2\sqrt{5-\sqrt5}$ :: 4 ni ildizdan chiqardik. :: $\sqrt4=2$.
+R B
+V Taqriban: $\sqrt{15,608}-\sqrt{0,392}=3,951-0,626=3,325$; $2\sqrt{5-2,236}=2\cdot1,6625=3,325$.
+E Kvadratga ko'tarishda $-2\sqrt{AB}$ hadini tushirib qoldirish — u holda 4 chiqib qoladi (A variant).
+B $x^2=16-2\sqrt{24-8\sqrt5}=16-2(2\sqrt5-2)=20-4\sqrt5$
+@1a22
+S Hisoblang. $$\sqrt{(\sqrt5-\sqrt3)\sqrt{\sqrt{8+\sqrt{60}}(\sqrt5+\sqrt3)}}$$
+O 2::$\sqrt2$::$2\sqrt2$::4
+T ichma-ich ildiz, to'liq kvadrat
+G Uch qavatli ildiz. Eng ichkisidan boshlab ochamiz.
+H $8+\sqrt{60}=8+2\sqrt{15}$ — yig'indi kvadrati.
+M Ichkaridan tashqariga: to'liq kvadrat, keyin qo'shma ko'paytma.
+- $\sqrt{8+2\sqrt{15}}=\sqrt5+\sqrt3$ :: $5+3=8$, $5\cdot3=15$. :: $(\sqrt5+\sqrt3)^2=5+2\sqrt{15}+3$.
+- $\sqrt{(\sqrt5+\sqrt3)(\sqrt5+\sqrt3)}=\sqrt5+\sqrt3$ :: O'rtadagi ildiz ostida bir xil ikki ko'paytuvchi hosil bo'ldi. :: Musbat $u$ uchun $\sqrt{u\cdot u}=u$.
+- $\sqrt{(\sqrt5-\sqrt3)(\sqrt5+\sqrt3)}=\sqrt{5-3}=\sqrt2$ :: Qo'shmalar ko'paytmasi 2 ga teng. :: $(a-b)(a+b)=a^2-b^2$.
+R B
+V Taqriban: $0,504\cdot3,968=2,0$ va $\sqrt2\approx1,414$.
+E Ko'paytma 2 chiqqach, eng tashqi ildizni unutib A) 2 ni belgilash.
+B $\sqrt{(\sqrt5-\sqrt3)(\sqrt5+\sqrt3)}=\sqrt2$
+@1a23
+S Hisoblang. $$\frac1{\sqrt3+\sqrt2+1}+\frac1{\sqrt3+\sqrt2-1}$$
+O $\sqrt2$::$\frac{\sqrt2}2$::$\frac{\sqrt3}3$::$\sqrt6$
+T maxrajni irratsionallikdan qutqarish, belgilash kiritish
+G Maxrajlari faqat 1 ning ishorasi bilan farq qiladigan ikki kasr yig'indisi.
+H $\sqrt3+\sqrt2=s$ deb belgilang.
+M Umumiy maxraj $(s+1)(s-1)=s^2-1$.
+- $\frac1{s+1}+\frac1{s-1}=\frac{2s}{s^2-1}$ :: Umumiy maxrajga keltirdik, suratda 1 lar qisqardi. :: $(s-1)+(s+1)=2s$.
+- $s^2=3+2\sqrt6+2=5+2\sqrt6$, $s^2-1=4+2\sqrt6$ :: $s$ ning kvadratini topamiz. :: $2\cdot\sqrt3\cdot\sqrt2=2\sqrt6$.
+- $\frac{2(\sqrt3+\sqrt2)}{2(2+\sqrt6)}=\frac{\sqrt3+\sqrt2}{\sqrt2(\sqrt2+\sqrt3)}=\frac1{\sqrt2}$ :: $2+\sqrt6=\sqrt2(\sqrt2+\sqrt3)$ — bir xil qavs qisqaradi. :: $\sqrt2\cdot\sqrt2=2$, $\sqrt2\cdot\sqrt3=\sqrt6$.
+- $\frac1{\sqrt2}=\frac{\sqrt2}2$ :: Maxrajdan ildizni chiqaramiz. :: Surat va maxrajni $\sqrt2$ ga ko'paytirdik.
+R B
+V Taqriban: $\frac1{4,146}+\frac1{2,146}=0,241+0,466=0,707=\frac{\sqrt2}2$.
+E $2+\sqrt6$ dagi umumiy ko'paytuvchini ko'rmay, ifodani "soddalashmaydi" deb qoldirish.
+B $\frac{2s}{s^2-1}=\frac{\sqrt3+\sqrt2}{2+\sqrt6}=\frac1{\sqrt2}=\frac{\sqrt2}2$
+@1a24
+S Hisoblang. $$\left(1-\tg^2\frac\pi8\right)^{-2}\tg\frac\pi8+\frac12\cos\frac{13\pi}4$$
+O 2::$-\frac{2\sqrt3}3$::$\frac14$::$-1$
+T ikkilangan burchak tangensi, keltirish formulasi
+G $\frac\pi8$ burchak tangensi qatnashgan ifoda. $\frac\pi8$ ning ikkilangani $\frac\pi4$.
+H $\tg\frac\pi4=\frac{2t}{1-t^2}=1$, bunda $t=\tg\frac\pi8$.
+M $1-t^2$ ni $2t$ bilan almashtiramiz, kosinusda davriylikdan foydalanamiz.
+- $\frac{2t}{1-t^2}=1\Rightarrow1-t^2=2t$ :: Ikkilangan burchak formulasini $\frac\pi8$ ga qo'lladik. :: $2\cdot\frac\pi8=\frac\pi4$ va $\tg45^\circ=1$.
+- $\frac t{(1-t^2)^2}=\frac t{4t^2}=\frac1{4t}$ :: $-2$ daraja — kvadratga bo'lish degani. :: $(2t)^2=4t^2$, bitta $t$ qisqaradi.
+- $t^2+2t-1=0\Rightarrow t=\sqrt2-1$, $\frac1{4t}=\frac{\sqrt2+1}4$ :: $\frac\pi8$ o'tkir burchak, tangensi musbat, shuning uchun musbat ildiz. :: $\frac1{\sqrt2-1}=\sqrt2+1$, chunki ularning ko'paytmasi 1.
+- $\cos\frac{13\pi}4=\cos\frac{5\pi}4=-\frac{\sqrt2}2$ :: To'liq aylana $2\pi=\frac{8\pi}4$ ni tashladik. :: $\frac{5\pi}4=225^\circ$ — uchinchi chorak, kosinus manfiy.
+- $\frac{\sqrt2+1}4-\frac{\sqrt2}4=\frac14$ :: Ildizlar qisqaradi. :: $\frac12\cdot\frac{\sqrt2}2=\frac{\sqrt2}4$.
+R C
+V Taqriban: $t=0,4142$, $\frac{0,4142}{0,8284^2}=0,6036$; $0,6036-0,3536=0,25$.
+E $\cos\frac{13\pi}4$ ni musbat deb olish yoki $(\ldots)^{-2}$ ni manfiy son deb tushunish.
+B $\frac1{4t}-\frac{\sqrt2}4=\frac{\sqrt2+1-\sqrt2}4=\frac14$
+@1a25
+S Hisoblang. $$\tg\left(5\arctg\frac{\sqrt3}3-\frac14\arcsin\frac{\sqrt3}2\right)$$
+O 1::$-1$::0::$\frac1{\sqrt3}$
+T teskari trigonometrik funksiya, tangens
+G Qavs ichida ikki burchak bor. Avval burchakni, keyin tangensni topamiz.
+H Tangensi $\frac{\sqrt3}3$ va sinusi $\frac{\sqrt3}2$ bo'lgan burchaklarni eslang.
+M Arkfunksiyalarni burchakka aylantirish.
+- $\arctg\frac{\sqrt3}3=\frac\pi6$, $\arcsin\frac{\sqrt3}2=\frac\pi3$ :: Jadval qiymatlari, bosh oraliqda. :: arctg 5 — "tangensi 5 bo'lgan burchak" demak. $\tg30^\circ=\frac{\sqrt3}3$, $\sin60^\circ=\frac{\sqrt3}2$.
+- $5\cdot\frac\pi6-\frac14\cdot\frac\pi3=\frac{5\pi}6-\frac\pi{12}=\frac{9\pi}{12}=\frac{3\pi}4$ :: Koeffitsiyentlar burchakka ko'paytiriladi. :: Graduslarda: $150^\circ-15^\circ=135^\circ$.
+- $\tg\frac{3\pi}4=-1$ :: Ikkinchi chorakda tangens manfiy. :: $\tg135^\circ=-\tg45^\circ=-1$.
+R B
+V $\frac{3\pi}4$ nuqta: $(-\frac{\sqrt2}2;\frac{\sqrt2}2)$, nisbat $y:x=-1$.
+E 5 ni tangens qiymatiga ko'paytirish: $5\arctg a\ne\arctg5a$.
+B $150^\circ-15^\circ=135^\circ$; $\tg135^\circ=-1$
+@1a26
+S Hisoblang. (bunda $x=2\pi$) $$\sqrt{\frac{8\pi+\sin\left(\frac x2\right)}x}+\sqrt{\log_{2026}\cos(x)}+x$$
+O $2(\pi+1)$::$2(\pi+0.5)$::$\pi+2$::aniqlab bo'lmaydi.
+T qiymatni hisoblash, logarifm, trigonometriya
+G $x=2\pi$ da ifoda qiymati va u aniqlanganmi — ikkalasi ham kerak.
+H $x=2\pi$ ni qo'yib, $\sin\pi$ va $\cos2\pi$ ni toping.
+M O'rniga qo'yish va ildiz ostining manfiy emasligini tekshirish.
+- $\sin\frac{2\pi}2=\sin\pi=0$, $\sqrt{\frac{8\pi+0}{2\pi}}=\sqrt4=2$ :: Birinchi ildiz. :: $\pi$ lar qisqaradi, $8:2=4$.
+- $\cos2\pi=1$, $\log_{2026}1=0$, $\sqrt0=0$ :: Ildiz ostida 0 — mumkin, ifoda aniqlangan. :: Istalgan asosning 0-darajasi 1, shuning uchun 1 ning logarifmi 0.
+- $2+0+2\pi=2(\pi+1)$ :: Umumiy ko'paytuvchi 2 ni qavsdan chiqaramiz. :: Oxirgi qo'shiluvchi $x$ — bu $2\pi$.
+R A
+C X=2*pi; r=sqrt((8*pi+sin(X/2))/X)+sqrt(log(cos(X),2026))+X; o=[2*(pi+1),2*(pi+Rational(1,2)),pi+2,oo]
+V Taqriban $2+6,283=8,283$ va $2(3,1416+1)=8,283$.
+E Nolning ildizini "mavjud emas" deb, D ni tanlash. $\sqrt0=0$ mavjud.
+B $\sqrt4+\sqrt0+2\pi=2(\pi+1)$
+@1a27
+S Hisoblang. $$(\sin2025\pi+\cos2026\pi+\tg2027\pi)^{\sqrt{\log_{2026}\sin(x)}}+2026$$
+O 2026::2027::2028::aniqlab bo'lmaydi
+T trigonometriya, aniqlanish sohasi, logarifm
+G Ko'rsatkichda noma'lum $x$ bor. Asosni topsak, ko'rsatkich qanday ta'sir qilishini ko'ramiz.
+H Avval qavs ichidagi asosni hisoblang.
+M Butun $\pi$ karralarining qiymatlari va ko'rsatkichning aniqlanish sohasi.
+- $\sin2025\pi=0$, $\tg2027\pi=0$, $\cos2026\pi=1$ :: $\pi$ ning butun karralarida sinus va tangens nol; juft karrada kosinus 1. :: $2026\pi=1013\cdot2\pi$ — 1013 ta to'liq aylana, boshlang'ich nuqtaga qaytamiz.
+- $0+1+0=1$ :: Asos 1 ga teng. :: 1 ning istalgan haqiqiy darajasi 1.
+- $\log_{2026}\sin x\ge0\Rightarrow\sin x\ge1\Rightarrow\sin x=1$ :: Ildiz mavjud bo'lishi uchun shunday bo'lishi shart. Demak ifoda aniqlangan nuqtalarda ko'rsatkich $\sqrt0=0$. :: Sinus 1 dan katta bo'la olmaydi, shuning uchun yagona imkoniyat 1.
+- $1^0+2026=2027$ :: Ifoda ma'noga ega bo'lgan har qanday $x$ da qiymat bir xil. :: $x$ ni bilish shart emas ekan.
+R B
+C b=sin(2025*pi)+cos(2026*pi)+tan(2027*pi); e=sqrt(log(Integer(1),2026)); r=b**e+2026; o=[2026,2027,2028,oo]
+V $x=\frac\pi2$ da: $\sin x=1$, $\log_{2026}1=0$, $1^0+2026=2027$.
+E $x$ noma'lum bo'lgani uchun "aniqlab bo'lmaydi" deyish. Asos 1 bo'lgani uchun ko'rsatkich natijani o'zgartirmaydi.
+B asos $0+1+0=1$; $1^{0}+2026=2027$
+@1a28
+S Hisoblang: $$\tg\frac\pi{24}+\ctg\frac{3\pi}8-\ctg\frac\pi{24}-\tg\frac{3\pi}8-4\cos\frac{7\pi}6+\left(\sqrt[3]5\right)^{\frac3{\log_75}}+\frac{9^{2^{-1}}+36^{2^{-1}}+125^{3^{-1}}}{4^{2^{-1}}}$$
+O 10::6::7::8
+T tg va ctg ayirmasi, logarifm, kasr daraja
+G Uch mustaqil qism bor: trigonometrik yig'indi, logarifmli daraja va kasr.
+H $\ctg\alpha-\tg\alpha=2\ctg2\alpha$ ni eslang.
+M Qismlarga bo'lib hisoblash.
+- $\tg\frac\pi{24}-\ctg\frac\pi{24}=-2\ctg\frac\pi{12}=-2(2+\sqrt3)$ :: Bir xil burchakli tangens va kotangensni juftladik. :: $\frac{\sin}{\cos}-\frac{\cos}{\sin}=-\frac{\cos2\alpha}{\frac12\sin2\alpha}=-2\ctg2\alpha$. $\ctg15^\circ=2+\sqrt3$.
+- $\ctg\frac{3\pi}8-\tg\frac{3\pi}8=2\ctg\frac{3\pi}4=-2$ :: Xuddi shu formula, $2\alpha=\frac{3\pi}4$. :: $\ctg135^\circ=-1$.
+- $-4\cos\frac{7\pi}6=2\sqrt3$, $-4-2\sqrt3-2+2\sqrt3=-6$ :: Trigonometrik qism yig'indisi $-6$. :: $\cos210^\circ=-\frac{\sqrt3}2$, minus bilan minus plus beradi.
+- $\left(5^{\frac13}\right)^{3\log_57}=5^{\log_57}=7$ :: $\frac1{\log_75}=\log_57$. :: Asos va argument o'rin almashsa logarifm teskari son bo'ladi: $\log_28=3$, $\log_82=\frac13$.
+- $\frac{3+6+5}2=7$, $-6+7+7=8$ :: $a^{2^{-1}}=\sqrt a$, $a^{3^{-1}}=\sqrt[3]a$. :: $\sqrt9=3$, $\sqrt{36}=6$, $\sqrt[3]{125}=5$, $\sqrt4=2$.
+R D
+V Taqriban: $0,1317+0,4142-7,5958-2,4142+3,4641+7+7=8,000$.
+E $9^{2^{-1}}$ ni $(9^2)^{-1}$ deb hisoblash. Daraja yuqoridan pastga o'qiladi: avval $2^{-1}$.
+B $-6+7+7=8$
+@1a29
+S Hisoblang: $$\sin^6\frac\pi8+\cos^6\frac\pi8+2\left(\sin^6\frac{7\pi}{12}+\cos^6\frac{7\pi}{12}\right)+3\left(\log_232+27^{\log_34}\right)^{\log_{69}14}+\frac{\frac{18}{14}\cdot\frac{21}{36}:\frac12}{\frac53+\frac23-\frac43}+1+\frac12$$
+O $1\frac58$::$\frac14$::47::$47\frac14$
+T darajani pasaytirish, logarifm, kasrlar
+G To'rt mustaqil bo'lak: ikki trigonometrik, bitta logarifmli va bitta kasr ifoda.
+H $\sin^6\alpha+\cos^6\alpha=1-\frac34\sin^22\alpha$.
+M Kublar yig'indisi formulasi va asosiy logarifmik ayniyat.
+- $\sin^6\frac\pi8+\cos^6\frac\pi8=1-\frac34\cdot\frac12=\frac58$ :: $\sin^2\frac\pi4=\frac12$. :: $a^3+b^3=(a+b)^3-3ab(a+b)$, bunda $a=\sin^2,b=\cos^2,a+b=1$. $ab=\frac14\sin^22\alpha$.
+- $2\left(1-\frac34\cdot\frac14\right)=\frac{13}8$ :: $\sin^2\frac{7\pi}6=\frac14$. :: $\sin210^\circ=-\frac12$, kvadrati $\frac14$.
+- $5+27^{\log_34}=5+4^3=69$, $3\cdot69^{\log_{69}14}=3\cdot14=42$ :: $27=3^3$ va $a^{\log_ab}=b$. :: $3^{\log_34}$ — "3 ni qaysi darajaga ko'tarsak 4 chiqadi" va o'sha darajaga ko'taramiz, demak 4.
+- $\frac{\frac34:\frac12}1=\frac32$ :: $\frac{18}{14}\cdot\frac{21}{36}=\frac34$, maxraj esa $\frac33=1$. :: 36 ichida 18 ikki marta, $\frac{21}{14}=\frac32$, demak $\frac12\cdot\frac32$.
+- $\frac58+\frac{13}8+42+\frac32+\frac32=47\frac14$ :: Hammasini qo'shamiz. :: $\frac58+\frac{13}8=\frac{18}8=2\frac14$, $\frac32+\frac32=3$.
+R D
+V O'nlida: $0,625+1,625+42+1,5+1+0,5=47,25$.
+E $\sin^6\alpha+\cos^6\alpha=1$ deb olish. Bu faqat kvadratlar uchun to'g'ri.
+B $\frac58+\frac{13}8+3\cdot14+\frac32+1\frac12=47\frac14$
+@1a30
+S Hisoblang: $$\frac{2^3\cdot2^{-1}+5^{-3}\cdot5^4}{(0,25)^0-10^{-3}:10^{-2}}+2\sqrt[3]{100}\cdot\sqrt[3]{62,5}\cdot\sqrt[3]{0,16}+2\sin30^\circ-3\cdot\sin60^\circ\cdot\tg30^\circ$$
+O 27,5::28,5::29,5::31,5
+T daraja, kub ildiz, trigonometrik jadval
+G Daraja, ildiz va trigonometriya aralash. Har qo'shiluvchi alohida topiladi.
+H Uchta kub ildizni bitta ildiz ostiga kiriting.
+M Daraja xossalari, $\sqrt[3]a\sqrt[3]b=\sqrt[3]{ab}$, jadval qiymatlari.
+- $2^3\cdot2^{-1}+5^{-3}\cdot5^4=2^2+5^1=9$ :: Bir xil asosda ko'rsatkichlar qo'shiladi. :: $3+(-1)=2$, $-3+4=1$.
+- $(0,25)^0-10^{-3}:10^{-2}=1-10^{-1}=0,9$, $9:0,9=10$ :: Bo'lishda ko'rsatkichlar ayriladi. :: $-3-(-2)=-1$ va $10^{-1}=0,1$.
+- $2\sqrt[3]{100\cdot62,5\cdot0,16}=2\sqrt[3]{1000}=20$ :: Ildiz ostida 1000 yig'ildi. :: $100\cdot0,16=16$, $16\cdot62,5=1000$.
+- $2\cdot\frac12-3\cdot\frac{\sqrt3}2\cdot\frac{\sqrt3}3=1-\frac32=-\frac12$ :: Jadval qiymatlari. :: $\sqrt3\cdot\sqrt3=3$, demak $3\cdot\frac3{6}=\frac32$.
+- $10+20-0,5=29,5$ :: Topilgan qiymatlarni qo'shdik. :: $30$ dan yarimta kam.
+R C
+V Variantlar 0,5 bilan tugaydi — trigonometrik qism $-0,5$ ekaniga mos. $10+20+1-1,5=29,5$.
+E $10^{-3}:10^{-2}=10^{-5}$ deb hisoblash (ko'rsatkichlarni ayirish o'rniga qo'shish).
+B $\frac9{0,9}+2\cdot10+1-1,5=29,5$

@@ -1,0 +1,402 @@
+@6v1
+T foiz, eritma suyultirish
+G 3 l sharbatda 16% shakar. Suv qo'shib 12% ga tushiramiz.
+H Suv qo'shilganda shakar miqdori o'zgaradimi?
+M Shakar miqdori saqlanadi.
+- $3\cdot0,16=0,48$ :: Shakar miqdori. :: Suvda shakar yo'q, shuning uchun bu miqdor o'zgarmaydi.
+- $0,48:0,12=4$ l :: Yangi hajm. :: 12% i 0,48 bo'lgan butunni topdik.
+- $4-3=1$ l :: Qo'shilgan suv. :: Yangi hajmdan eskisini ayiramiz.
+R B
+C r=Rational(3*16,12)-3
+V $\frac{0,48}4=0,12$.
+E Yangi hajm 4 ni javob deb qidirish yoki $16-12=4$ foizni hajm deb olish.
+B $3\cdot0,16=0,12(3+x)$; $x=1$
+@6v2
+T foiz, nisbat
+G 2 kvadrokopter printerdan 70% arzon. 5 tasi necha foiz arzon?
+H Printerni 100 deb oling.
+M Bitta kvadrokopter narxini topish.
+- $2k=30$ :: 70% arzon — 30% qoladi. :: $100-70=30$.
+- $k=15$, $5k=75$ :: 5 ta kvadrokopter. :: 5 marta ko'paytirdik.
+- $100-75=25$ :: 25% arzon. :: Asos — printer narxi.
+R C
+C r=100-Rational(30,2)*5
+V $75$ — 100 dan 25 ga kam.
+E $70\cdot\frac52=175$ kabi foizni proporsional ko'paytirish.
+B $2k=30$; $5k=75$; 25%
+@6v3
+T chegirma, ketma-ket foiz
+G Avval 30%, keyin qolgan narxdan 20% chegirma. Umumiy chegirma?
+H Narx 100 bo'lsin.
+M Qolgan qismlarni ko'paytirish.
+- $100\cdot0,7=70$ :: Birinchi chegirmadan keyin. :: 30 kamaydi.
+- $70\cdot0,8=56$ :: Ikkinchi chegirma 70 dan. :: 70 ning 20% i 14.
+- $100-56=44$ :: Umumiy chegirma 44%. :: 56% — to'lanadigan qism.
+R B
+C r=(1-Rational(7,10)*Rational(8,10))*100
+V $30+14=44$.
+E $30+20=50$ (A) yoki to'lanadigan 56 ni (C) belgilash.
+B $0,7\cdot0,8=0,56$; 44%
+@6v4
+T foiz, chiziqli tenglama
+G Sonning 70% idan 28 ayrilsa, 18% idan 50 ga katta son chiqadi.
+H Sonni $x$ deb tenglama tuzing.
+M Matnni tenglamaga o'tkazish.
+- $0,7x-28=0,18x+50$ :: "50 ortig'i" — 50 qo'shilgan. :: Ikkala foiz ham bir xil $x$ dan.
+- $0,52x=78$ :: $x$ larni chapga, sonlarni o'ngga. :: $0,7-0,18=0,52$, $50+28=78$.
+- $x=78:0,52=150$ :: Bo'ldik. :: $7800:52=150$.
+R A
+C r=solve(Rational(7,10)*x-28-Rational(18,100)*x-50,x)[0]
+V $105-28=77$, $27+50=77$.
+E 50 ni noto'g'ri tomonga qo'shish.
+B $0,52x=78$; $x=150$
+@6v5
+T foiz, ketma-ket o'zgarish
+G Narx 15% arzonlashib, yangi narx 10% qimmatladi.
+H Koeffitsiyentlarni ko'paytiring.
+M Ketma-ket ko'paytirish.
+- $1-0,15=0,85$ :: Subsidiyadan keyin. :: 85% qoladi.
+- $0,85\cdot1,1=0,935$ :: Qimmatlashgach. :: 85 ning 10% i 8,5; $85+8,5=93,5$.
+- 93,5% :: Asl narxga nisbatan. :: Savol "necha foizini tashkil qiladi" — ayirmani emas, qismni so'raydi.
+R A
+C r=Rational(85*110,100)
+V $100\to85\to93,5$.
+E $100-15+10=95$ hisoblash (B variant).
+B $0,85\cdot1,1=93,5\%$
+@6v6
+T foiz, qoldiq
+G 65 kg guruchning 60% i va yana 8 kg sotilgan. Qolgani kerak.
+H Avval 60% ni toping.
+M Foiz → sotilgan → qoldiq.
+- $65\cdot0,6=39$ :: 60% i. :: 65 ning 10% i 6,5.
+- $39+8=47$ :: Jami sotilgan. :: "8 kg ortig'ini" — 39 dan 8 kg ko'p.
+- $65-47=18$ :: Qolgan. :: Jami — sotilgan.
+R A
+C r=65-(Rational(65*60,100)+8)
+V $18+47=65$.
+E Qolgan $26$ ga 8 ni qo'shish.
+B $65-(39+8)=18$
+@6v7
+T oddiy foiz
+G 200 lira, yillik 30%, 4 yil. Foizi bilan jami.
+H Bir yillik foiz 60 lira.
+M $A\left(1+\frac{pt}{100}\right)$.
+- $200\cdot0,3=60$ :: Yillik foiz. :: Oddiy foizda har yil bir xil.
+- $60\cdot4=240$ :: 4 yillik foiz. :: 60 lira 4 yil davomida har yili qo‘shiladi.
+- $200+240=440$ :: Qismlarni qo'shib, umumiy qiymatni topdik. :: "Foizi bilan birga" — asosiy pul ham qo'shiladi.
+R D
+C r=200*(1+Rational(30*4,100))
+V $1+1,2=2,2$; $200\cdot2,2=440$.
+E Faqat foiz 240 ni belgilash (B variant).
+B $200+200\cdot0,3\cdot4=440$
+@6v8
+T oddiy foiz, teskari hisob
+G Yillik 50%, 2 yil, foizi bilan 2000 lira.
+H 2 yilda necha foiz qo'shiladi?
+M Qismdan butunni topish.
+- $50\cdot2=100$ :: 2 yilda 100% foiz. :: Oddiy foizlar qo'shiladi.
+- $x+x=2000$ :: Asosiy pul ikki baravar bo'ldi. :: 100% — pulning o'ziga teng foiz.
+- $x=1000$ :: Dastlabki pul. :: 2 ga bo'ldik.
+R D
+C r=Rational(2000)/(1+Rational(50*2,100))
+V $1000+500+500=2000$.
+E Foizni bir yillik deb $2000:1,5$ olish.
+B $2x=2000$; $x=1000$
+@6v9
+T foiz, asosni almashtirish
+G Anvar yoshi otasi yoshining 40% i. Otasi Anvardan necha foiz katta?
+H Endi foiz asosi — Anvarning yoshi.
+M Qulay son: ota 100.
+- Ota 100, Anvar 40, farq 60 :: Shartdan. :: Haqiqiy yosh emas, birlik sifatida oldik.
+- $\frac{60}{40}=1,5$ :: Kasrni foizga aylantirdik: 150%. :: "Anvarning yoshidan" — demak 40 ga bo'lamiz.
+R B
+C r=Rational(100-40,40)*100
+V $40+40\cdot1,5=100$.
+E $100-40=60$% deb otaning yoshiga nisbatan olish.
+B $\frac{100-40}{40}=150\%$
+@6v10
+S Jamshidni pulining 50% i Davronning pulining 40% iga teng. Jamshid Davronga 120 \$ berganidan so'ng, Davronning puli Jamshidning pulidan 1,5 baravar ko'p bo'ladi. Bunga ko'ra, ularning jami puli necha \$?
+O 2520::2700::2880::3060
+T foiz, tenglama
+G $0,5J=0,4D$. 120 berilgach $D+120=1,5(J-120)$.
+H $J:D$ nisbatini toping.
+M Nisbat orqali bitta noma'lum.
+- $0,5J=0,4D\Rightarrow J=4k$, $D=5k$ :: Nisbat 4:5. :: $0,5\cdot4k=2k$, $0,4\cdot5k=2k$.
+- $5k+120=1,5(4k-120)$ :: Pul berilgandan keyin. :: Jamshidda kamayadi, Davronda ko'payadi.
+- $5k+120=6k-180\Rightarrow k=300$ :: Tenglamani yechdik. :: $1,5\cdot120=180$.
+- $9k=2700$ :: Jami pul. :: Pul berilganda yig'indi o'zgarmaydi.
+R B
+C s_=solve([Rational(1,2)*x-Rational(2,5)*y,y+120-Rational(3,2)*(x-120)],[x,y]); r=s_[x]+s_[y]
+V $J=1200,D=1500$: keyin 1080 va 1620; $1620:1080=1,5$.
+E 120 ni faqat bir tomonga hisobga olish.
+B $J=4k,D=5k$; $k=300$; $9k=2700$
+@6v11
+T foiz, tenglama
+G Qishda oshxona 10%. Yozda yana 200 xodim, ularning 30% i oshxonaga. Endi oshxona ulushi 18%.
+H Oshxona xodimlari sonini ikki yo'l bilan yozing.
+M Tenglama.
+- $0,1x+200\cdot0,3=0,18(x+200)$ :: Chapda — sanab, o'ngda — yangi ulush orqali. :: $x$ — qishdagi xodimlar soni.
+- $0,1x+60=0,18x+36$ :: Qavsni ochdik. :: $0,18\cdot200=36$.
+- $0,08x=24\Rightarrow x=300$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: $24:0,08=300$.
+R C
+C r=solve(Rational(1,10)*x+60-Rational(18,100)*(x+200),x)[0]
+V $30+60=90$, $500\cdot0,18=90$.
+E Yangi jamini $x+200$ emas, $x$ deb olish.
+B $0,1x+60=0,18(x+200)$; $x=300$
+@6v12
+S Bir miqdor pul yillik 70% oddiy foiz stavkasi bilan 5 yilga bankka qo'yilgan. Agar shu pul yillik 80% oddiy foiz stavkasi bilan 4 yilga qo'yilganida, 90 \$ kamroq foiz daromadi keltirar edi. Shunga ko'ra, dastlab bankka qo'yilgan pul qancha \$ ekanligini toping.
+O 100::200::250::300
+T oddiy foiz, tenglama
+G Bir xil pul, ikki shart: 70% 5 yil va 80% 4 yil. Farq 90.
+H Umumiy foizlarni solishtiring.
+M Foizlar farqi.
+- $70\cdot5=350$, $80\cdot4=320$ :: Umumiy foizlar. :: Oddiy foizda foiz × yil.
+- $350-320=30$ foiz $=90$ :: So'ralgani ikki qiymat farqi, shuning uchun ayirdik. :: Pul bir xil bo'lgani uchun foizlarni ayirish mumkin.
+- $90:0,3=300$ :: Dastlabki pul. :: 10% i 30.
+R D
+C r=Rational(90)/Rational(350-320,100)
+V $300\cdot3,5=1050$, $300\cdot3,2=960$, farq 90.
+E 30% o'rniga $80-70=10$ foizni olish.
+B $30\%\to90$; $x=300$
+@6v13
+T oddiy foiz
+G 40% o'rniga 60% bo'lsa, 1 yilda 20 lira ko'p daromad.
+H Foizlar farqi nechaga teng pul?
+M Foizlar farqi.
+- $60-40=20$ foiz $=20$ lira :: Bir xil pul, bir xil vaqt. :: Faqat stavka farqi daromad farqini beradi.
+- $20:0,2=100$ :: Pul. :: 20% i 20 bo'lgan son.
+R D
+C r=Rational(20)/Rational(20,100)
+V $60-40=20$ lira.
+E $20:0,4=50$ yoki $20:0,6$ hisoblash.
+B $0,2x=20$; $x=100$
+@6v14
+S $A$ \$ yillik 10% oddiy foiz stavkasi bilan 2 yilga bankka qo'yiladi. Agar bu pulning 2 yillik foiz daromadi $(A-8000)$ \$ bo'lsa, $A$ nechaga teng?
+O 50::80::100::10 000
+T oddiy foiz, tenglama
+G 2 yillik foiz daromadi $A-8000$ ga teng.
+H 2 yillik foiz $0,2A$.
+M Tenglama.
+- $A\cdot0,1\cdot2=0,2A$ :: Foiz daromadi. :: 2 yilda 20%.
+- $0,2A=A-8000\Rightarrow0,8A=8000$ :: Shart. :: $A$ larni bir tomonga yig'dik.
+- $A=10000$ :: Bo'ldik. :: $8000:0,8$.
+R D
+C r=solve(x/5-x+8000,x)[0]
+V $10000\cdot0,2=2000$, $10000-8000=2000$.
+E $A-8000$ ni jami pul deb tushunish.
+B $0,2A=A-8000$; $A=10000$
+@6v15
+T oddiy foiz, oylik foiz
+G Yillik 60%, 4 oy.
+H 4 oy — yilning uchdan biri.
+M Vaqtga proporsional.
+- $\frac4{12}=\frac13$ :: Yil ulushi. :: 12 oy — to'liq yil.
+- $60\cdot\frac13=20$ :: Kasrni foizga aylantirdik: 20%. :: Oyiga 5%, 4 oyda 20%.
+R C
+C r=60*Rational(4,12)
+V $5\cdot4=20$.
+E 60 ni 4 ga bo'lib 15 olish (B variant).
+B $60\cdot\frac4{12}=20\%$
+@6v16
+T oddiy foiz, teskari hisob
+G Yillik 40%, bir yildan keyin jami 700 lira.
+H 700 — dastlabki pulning necha foizi?
+M Qismdan butunni topish.
+- $1,4x=700$ :: 100% + 40%. :: Hisob yopilganda asosiy pul ham qaytadi.
+- $x=500$ :: Dastlabki pul. :: $700:1,4=7000:14$.
+R B
+C r=Rational(700)/Rational(14,10)
+V $500+200=700$.
+E 700 ning 40% ini ayirib 420 olish.
+B $1,4x=700$; $x=500$
+@6v17
+T oddiy foiz, teskari hisob
+G Yillik 20%, 6 oy, jami 1100.
+H 6 oyda 10%.
+M Qismdan butunni topish.
+- $20\cdot\frac6{12}=10$ foiz :: Yarim yillik foiz. :: Vaqt ikki marta kam — foiz ham.
+- $1,1x=1100\Rightarrow x=1000$ :: Dastlabki pul. :: 110% i 1100.
+R C
+C r=Rational(1100)/(1+Rational(20,100)*Rational(6,12))
+V $1000+100=1100$.
+E Yillik foizni to'liq olib $1100:1,2$ hisoblash.
+B $1,1x=1100$; $x=1000$
+@6v18
+S $x$ \$ pul yillik $x$% oddiy foiz stavkasi bilan $x$ yilga bankka qo'yilganda, $12x^2$ lira foiz daromadi keltiradi. Shunga ko'ra, $x$ nechaga teng?
+O 600::750::900::1200
+T oddiy foiz, tenglama
+G Pul, foiz va vaqt — hammasi $x$.
+H $I=\frac{A\cdot p\cdot t}{100}$ ga qo'ying.
+M Formula va qisqartirish.
+- $\frac{x\cdot x\cdot x}{100}=12x^2$ :: Formulaga qo'ydik. :: Uchala kattalik bir xil harf.
+- $\frac x{100}=12$ :: $x^2$ ga bo'ldik. :: $x\ne0$, chunki pul bor.
+- $x=1200$ :: Bu savolda so'ralgan kattalikning o'zi. :: 100 ga ko'paytirdik.
+R D
+C X=symbols('X',positive=True); r=solve(X**3/100-12*X**2,X)[0]
+V $\frac{1200^3}{100}=17280000=12\cdot1200^2$.
+E 100 ga bo'lishni unutib 12 topish.
+B $\frac{x^3}{100}=12x^2$; $x=1200$
+@6v19
+T foiz, birlik narx
+G Yong'oq 280 so'mga olingan, tozalangach massaning 70% i qoldi. 1 kg tozalangan yong'oq necha so'mga tushadi?
+H 1 kg yong'oq olingan deb faraz qiling.
+M Birlik narx.
+- 1 kg yong'oqdan 0,7 kg tozalangan chiqadi :: 280 so'm shu 0,7 kg uchun to'langan. :: Po'choq uchun ham pul to'langan.
+- $280:0,7=400$ :: 1 kg uchun. :: 0,1 kg uchun 40 so'm.
+R C
+N ! Shartda necha kg yong'oq olingani yozilmagan. Yechim "280 so'm — 1 kg yong'oq narxi" degan tabiiy faraz bilan bajarildi, faqat shunda javob yagona (400).
+C r=Rational(280)/Rational(7,10)
+V $0,7\cdot400=280$.
+E 280 ning 70% ini (196) olish — B variant.
+B $280:0,7=400$
+@6v20
+O $\frac{325}8$::10::40::$\frac{75}8$
+T foiz, tushum
+G Chipta 50 so'm. Narx tushgach tomoshabin 60% ga, tushum 30% ga oshdi. Narx qanchaga arzonlashgan?
+H Tushum = narx × tomoshabinlar soni.
+M Koeffitsiyentlar.
+- Yangi narx $=50\cdot\frac{1,3}{1,6}$ :: Tushum 1,3 marta, son 1,6 marta oshdi. :: Narx = tushum : son.
+- $50\cdot\frac{13}{16}=\frac{325}8$ :: Yangi narx, taxminan 40,6 so'm. :: $\frac{650}{16}$ ni 2 ga qisqartirdik.
+- $50-\frac{325}8=\frac{400-325}8=\frac{75}8$ :: Arzonlashish. :: Savol yangi narx emas, farq haqida.
+R D
+C r=50-50*Rational(130,160)
+V $\frac{325}8\cdot1,6=65=50\cdot1,3$.
+E Yangi narx $\frac{325}8$ ni belgilash (A variant).
+B $50\cdot\frac{1,3}{1,6}=\frac{325}8$; $50-\frac{325}8=\frac{75}8$
+@6v21
+S Ketma-ket joylashgan ikki bekat orasidagi masofa 10 km bo'lgan va 11 ta bekatdan iborat metro yo'nalishida metro birinchi bekat A dan yo'lga chiqib, oxirgi bekat K gacha boradi va ortga qaytadi. Sudenaz A bekatidan metroga chiqadi, ammo uxlab qolgani sababli tushishi kerak bo'lgan bekatdan o'tib ketadi. Natijada u rejalashtirgan masofaga nisbatan 300% ko'proq yo'l bosib, qaytish yo'nalishidagi bir bekatda tushadi. Bunga ko'ra, Sudenaz qaysi bekatda tushgan? (Rasmda bekatlar tartibi: A, B, C, D, E, F, G, H, I, J, K.)
+O D::E::F::G
+T foiz, masofa, chizmali masala
+G Chizmada 11 bekat, A dan K gacha $10\cdot10=100$ km. Rejadagi masofa $d$, haqiqiy yo'l 300% ko'p.
+H 300% ko'proq — necha marta?
+M Haqiqiy yo'lni ikki usulda yozish.
+- $d+3d=4d$ :: Haqiqiy yo'l rejadagidan 4 marta uzun. :: 300% — uch baravar, unga asl 100% qo'shiladi.
+- Qaytishda A dan $200-4d$ km masofada tushadi :: Borib-qaytish yo'li 200 km. :: K dan keyin har 10 km A ga yaqinlashtiradi.
+- $d=40$: $4d=160$, $200-160=40$ — E bekati :: $d$ 10 ga karrali, $100<4d<200$: faqat 30 va 40 mumkin. :: $d=30$ da 80 km — I bekati, u variantlarda yo'q.
+- E bekati — rejadagi bekatning o'zi :: Qaytishda kerakli bekatiga tushgan. :: Bu holda $200-d=4d$, ya'ni $d=40$.
+R B
+C S={'ABCDEFGHIJK'[(200-4*d_)//10] for d_ in range(10,101,10) if 100<4*d_<200}; pick={l:v in S for l,v in zip('ABCD','DEFG')}
+V $40+120=160$ km: K gacha 100 km va orqaga 60 km — K dan 6 bekat orqada E.
+E 300% ko'pni 3 marta deb olish.
+B $4d=200-d$; $d=40$ km — E
+@6v22
+T foiz, tenglama
+G 6 sahifa, har sahifada $q$ savol. 2-sahifada 3 ta savolga javob berganda 20% tugagan.
+H 20% — necha sahifa?
+M Sahifadagi savollar sonini topish.
+- $q+3=0,2\cdot6q=1,2q$ :: 1-sahifa to'liq va 3 ta savol. :: 6 sahifaning 20% i 1,2 sahifa.
+- $0,2q=3\Rightarrow q=15$ :: Sahifadagi savollar. :: 0,2 sahifa — 3 ta savol.
+- $4\cdot15+3=63$, $\frac{63}{90}=0,7$ :: 5-sahifada 3 ta savol. :: Oldingi 4 sahifa to'liq; jami $6\cdot15=90$.
+R D
+C q=solve(x+3-Rational(6,5)*x,x)[0]; r=(4*q+3)/(6*q)*100
+V $\frac{18}{90}=0,2$.
+E 5 ta to'liq sahifa olib $\frac{78}{90}$ hisoblash.
+B $q=15$; $\frac{63}{90}=70\%$
+@6v23
+T doira yuzi, foiz
+G Kichik tanga 5 aylanishda katta tanganing 2 aylanishicha yo'l o'tadi.
+H Radiuslar nisbati aylanishlar nisbatiga teskari.
+M Radiuslar → yuzalar.
+- $5r=2R\Rightarrow\frac rR=0,4$ :: $5\cdot2\pi r=2\cdot2\pi R$. :: Kichik tanga ko'proq aylanadi.
+- $0,4^2=0,16$ :: Yopilgan ulush 16%. :: Yuza radius kvadratiga proporsional.
+- $100-16=84$ :: Ochiq qismi. :: Savol ochiq qoladigan foiz haqida.
+R C
+C r=(1-Rational(2,5)**2)*100
+V $R=5,r=2$: $\frac{25-4}{25}=0,84$.
+E Radiuslar nisbatidan $100-40=60$ olish.
+B $1-0,4^2=84\%$
+@6v24
+T foiz, ketma-ket o'zgarish
+G +10%, +20%, −25%. (Asosiy bo'limdagi 27-misol bilan bir xil shart.)
+H Koeffitsiyentlarni ko'paytiring.
+M Ketma-ket ko'paytirish.
+- $100\to110\to132$ :: Birinchi ikki yil. :: 110 ning 20% i 22.
+- $132\cdot0,75=99$ :: Uchinchi yil. :: 132 ning choragi 33.
+- $99-100=-1$ :: 1% kamaygan. :: Boshlang'ich 100 bilan solishtirdik.
+R B
+C v=100*Rational(11,10)*Rational(12,10)*Rational(3,4); pick={'A':v==102,'B':v==99,'C':v==100,'D':v==101}
+V $1,1\cdot1,2\cdot0,75=0,99$.
+E Foizlarni qo'shib $+5$ olish.
+B $132\cdot0,75=99$; $-1\%$
+@6v25
+T foiz, nisbat
+G 20% bajarmadi, 24 ta chala bajardi, bajarmagan : to'liq = 3 : 8.
+H To'liq bajarganlar necha foiz?
+M Hammasini foizda yozish.
+- Bajarmaganlar 20% — 3 qism, bir qism $\frac{20}3$ foiz :: Nisbat 3:8. :: 20 ni 3 ga bo'lamiz.
+- To'liq bajarganlar $8\cdot\frac{20}3=\frac{160}3$ foiz :: 8 qism. :: Taxminan 53,3%.
+- Chala: $100-20-\frac{160}3=\frac{80}3$ foiz $=24$ :: Qolgan qism. :: $\frac{240-160}3$.
+- $24:\frac{80}{300}=90$ :: Jami o'quvchi. :: $24\cdot\frac{300}{80}$.
+R B
+C r=solve(x-Rational(1,5)*x-Rational(1,5)*x*Rational(8,3)-24,x)[0]
+V $18+24+48=90$, $18:48=3:8$.
+E 3:8 dan jami 11 qism deb, chala bajarganlarni unutish.
+B $\frac x5+24+\frac{8x}{15}=x$; $x=90$
+@6v26
+S Quyidagi jadvalda har bir o'quvchi faqat bitta kursda qatnashadigan san'at to'garagidagi kurs turlari, kurs ishtirokchilari soni va ularning ulushlari berilgan. Jadval: Haykaltaroshlik — $x-3$ kishi, 10%; Rassomchilik — bo'sh; Teatr — bo'sh; Vokal — $2x+3$ kishi, 26%. Rassomchilik kursidagi ishtirokchilar soni teatr kursidagi ishtirokchilar sonining 60% ini tashkil etsa, vokal kursidagi ishtirokchilar soni rassomchilik kursidagi ishtirokchilar sonidan nechta ko'p?
+O 2::3::4::5
+T foiz, jadval, proporsiya
+G Jadvalda haykaltaroshlik $x-3$ (10%), vokal $2x+3$ (26%). Rassomchilik — teatrning 60% i.
+H Avval $x$ ni ikki kurs nisbatidan toping.
+M Proporsiya va qolgan foizni bo'lish.
+- $\frac{x-3}{10}=\frac{2x+3}{26}\Rightarrow26x-78=20x+30\Rightarrow x=18$ :: 1% ga to'g'ri keladigan kishi soni bir xil. :: $6x=108$.
+- $x-3=15$ — 10%, jami 150 :: Vokal $2\cdot18+3=39$. :: 150 ning 26% i 39 — mos.
+- $150-15-39=96$, $0,6t+t=96\Rightarrow t=60$ :: Teatr 60, rassomchilik 36. :: $96:1,6=60$.
+- $39-36=3$ :: So'ralgani ikki qiymat farqi, shuning uchun ayirdik. :: Vokal ko'proq.
+R B
+C X=solve((x-3)*26-(2*x+3)*10,x)[0]; N_=(X-3)*10; T_=(N_-(X-3)-(2*X+3))/Rational(16,10); r=(2*X+3)-Rational(6,10)*T_
+V $15+36+60+39=150$.
+E Qolgan 64% ni teng ikkiga bo'lish.
+B $x=18$; jami 150; $39-36=3$
+@6v27
+S Quyidagi jadvalda bir avtobusdagi katta yoshli erkaklar (13), katta yoshli ayollar (14) va bolalar (18) soni berilgan. Shunga ko'ra, avtobusdagi yo'lovchilarning necha foizini bolalar tashkil etadi?
+O 30::32::35::40
+T foiz, jadval
+G Jadvalda: 13 erkak, 14 ayol, 18 bola.
+H Jami yo'lovchini toping.
+M Qism : butun.
+- $13+14+18=45$ :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Uch ustunni qo'shdik.
+- $\frac{18}{45}=0,4$ :: Kasrni foizga aylantirdik: 40%. :: 9 ga qisqartirsak $\frac25$.
+R D
+C r=Rational(18,13+14+18)*100
+V 45 ning 40% i 18.
+E 18 ni kattalar soni 27 ga bo'lish.
+B $\frac{18}{45}=40\%$
+@6v28
+T foiz, ketma-ket o'zgarish
+G +25%, keyin yangi narxdan −25%.
+H 100 deb oling.
+M Ketma-ket ko'paytirish.
+- $100\cdot1,25=125$ :: Oshirilgan narx. :: Chorak qismi qo'shildi.
+- $125\cdot0,75=93,75$ :: "Chegirma" dan keyin. :: 125 ning choragi 31,25.
+- $100-93,75=6,25$ :: 6,25% past. :: Kattaroq asosdan ayrilgan.
+R B
+C v=100-Rational(125*75,100); pick={'A':v==0,'B':v==Rational(25,4),'C':v==-Rational(25,4),'D':v==Rational(25,2)}
+V $1-0,25^2=0,9375$.
+E "Bir xil foiz — narx o'zgarmaydi" deyish.
+B $1,25\cdot0,75=0,9375$; $-6,25\%$
+@6v29
+T foiz, ketma-ket o'zgarish
+G 2000 kkal: −20%, keyin yangi miqdordan +20%.
+H Ikkinchi 20% kichikroq sondan olinadi.
+M Ketma-ket ko'paytirish.
+- $2000\cdot0,8=1600$ :: Kamaytirilgach. :: 400 ga kamaydi.
+- $1600\cdot1,2=1920$ :: Oshirilgach. :: 1600 ning 20% i 320.
+- $\frac{80}{2000}=0,04$ :: 4% kam. :: 400 kamayib, faqat 320 qaytdi.
+R B
+C v=2000*Rational(8,10)*Rational(12,10); pick={'A':v==2000,'B':v==1920,'C':v==1080,'D':v==2080}
+V $0,8\cdot1,2=0,96$.
+E O'zgarmagan deb A ni tanlash.
+B $2000\cdot0,8\cdot1,2=1920$
+@6v30
+T foiz, qoldiqdan foiz
+G 45% Instagram, qolganining 60% i Google Ads, qolgani TikTok.
+H Instagramdan keyin necha foiz qoldi?
+M Qolgan qismlarni ko'paytirish.
+- $100-45=55$ :: Instagramdan qolgani. :: Umumiy byudjetga nisbatan.
+- $55\cdot0,4=22$ :: TikTok — qolganning 40% i. :: Google 60% ni oldi, 40% i qoldi.
+R B
+C r=(100-45)*Rational(4,10)
+V $45+33+22=100$.
+E Google Ads ulushi 33 ni belgilash (D variant).
+B $55\cdot0,4=22\%$

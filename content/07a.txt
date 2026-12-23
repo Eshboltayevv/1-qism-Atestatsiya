@@ -1,0 +1,399 @@
+@7a1
+T aralashma, foiz
+G 15 kg suv va 5 kg tuz. Suvning foizi so'ralgan.
+H Avval umumiy massani toping.
+M Qism : butun.
+- $15+5=20$ kg :: Aralashma massasi. :: Butun — ikkala moddaning yig'indisi.
+- $\frac{15}{20}=0,75$ :: 75% suv. :: Tuz esa $\frac5{20}=0,25$, ya'ni 25%.
+R D
+C r=Rational(15,20)*100
+V $75+25=100$.
+E Tuzning foizi 25 ni belgilash (A) yoki 5 ni 15 ga bo'lish.
+B $\frac{15}{15+5}=75\%$
+@7a2
+T aralashma narxi, o'rtacha vaznli
+G 6 kg — 15 liradan, 4 kg — 20 liradan. 1 kg aralashma narxi?
+H Umumiy pul : umumiy massa.
+M O'rtacha vaznli qiymat.
+- $6\cdot15+4\cdot20=170$ lira :: Umumiy qiymat. :: $90+80$.
+- $6+4=10$ kg, $170:10=17$ :: 1 kg narxi. :: Arzonidan ko'proq olingani uchun narx 17,5 dan kam.
+R C
+C r=Rational(6*15+4*20,10)
+V 17 soni 15 va 20 orasida.
+E Oddiy o'rtacha 17,5 ni hisoblab yaxlitlash.
+B $\frac{90+80}{10}=17$
+@7a3
+T konsentratsiya
+G 40 g 25% li va 10 g 50% li shakarli suv.
+H Har biridagi shakarni toping.
+M Shakar : jami massa.
+- $40\cdot0,25=10$, $10\cdot0,5=5$ :: Shakar (g). :: 40 ning choragi, 10 ning yarmi.
+- $\frac{15}{50}=0,3$ :: Kasrni foizga aylantirdik: 30%. :: Shakarlar ham, massalar ham qo'shiladi.
+R B
+C r=Rational(40*25+10*50,50)
+V 30 soni 25 ga yaqin, chunki birinchi eritma 4 marta ko'p.
+E $\frac{25+50}2=37,5$ ni olib 38 ni tanlash.
+B $\frac{10+5}{50}=30\%$
+@7a4
+T konsentratsiya, teng miqdorlar
+G 30% li va 50% li eritmalar teng miqdorda.
+H Har biridan 100 g oling.
+M Teng miqdorda — oddiy o'rtacha.
+- $30+50=80$ g shakar, 200 g eritma :: Qulay son tanladik. :: Miqdor teng bo'lsa, uning qiymati natijaga ta'sir qilmaydi.
+- $\frac{80}{200}=0,4$ :: Kasrni foizga aylantirdik: 40%. :: $\frac{30+50}2=40$.
+R C
+C r=Rational(30+50,2)
+V Har biri $x$ g: $\frac{0,3x+0,5x}{2x}=0,4$.
+E Foizlarni qo'shib 80% deyish.
+B $\frac{30+50}2=40\%$
+@7a5
+S A va B idishlarida tuzli suv aralashmasi mavjud. A idishi: 8 litr suv, 12 litr tuz. B idishi: 14 litr suv, 16 litr tuz. A va B idishlaridagi aralashmalar bir-biriga qo'shilganda hosil bo'lgan yangi aralashmadagi tuz miqdori necha foiz bo'ladi?
+O 38::45::56::70
+T aralashma, foiz
+G A: 8 suv, 12 tuz. B: 14 suv, 16 tuz.
+H Tuzlarni va hajmlarni alohida qo'shing.
+M Qism : butun.
+- $12+16=28$ :: Jami tuz. :: Ikki idishdagi tuz qo'shiladi.
+- $8+12+14+16=50$ :: Jami aralashma. :: Suvni ham unutmaymiz.
+- $\frac{28}{50}=0,56$ :: Kasrni foizga aylantirdik: 56%. :: 100 ga kengaytirsak $\frac{56}{100}$.
+R C
+C r=Rational(12+16,8+12+14+16)*100
+V Suv 22 l — 44%; $56+44=100$.
+E 28 ni suvga (22) bo'lish.
+B $\frac{28}{50}=56\%$
+@7a6
+T aralashma, almashtirish
+G 30% li aralashmaning 40% i to'kildi, o'rniga yarmi suv, yarmi spirt quyildi.
+H Aralashma 100 l bo'lsin.
+M Spirt miqdorini kuzatish.
+- To'kilgach $60$ l qoladi, unda $60\cdot0,3=18$ l spirt :: Aralashma bir jinsli, foizi o'zgarmaydi. :: Spirt ham, suv ham bir xil ulushda to'kiladi.
+- $18+20=38$ l spirt :: 40 l ning yarmi — 20 l spirt qo'shildi. :: Yana 20 l suv qo'shildi.
+- $\frac{38}{100}=38\%$ :: Hajm yana 100 l. :: To'kilgancha quyilgan.
+R D
+C r=60*Rational(3,10)+20
+V Suv: $60\cdot0,7+20=62$; $38+62=100$.
+E Qo'shilgan spirtni hisobga olmay 18% deyish.
+B $0,6\cdot30+20=38\%$
+@7a7
+T aralashma, almashtirish, tenglama
+G 4 l 20% li antifriz. $x$ l to'kib, $x$ l toza antifriz quyilsa 30% bo'ladi.
+H Sof antifriz miqdoriga tenglama tuzing.
+M Sof modda balansi.
+- $4\cdot0,2=0,8$ l :: Boshlang'ich sof antifriz. :: Kerakli: $4\cdot0,3=1,2$ l.
+- $0,8-0,2x+x=1,2$ :: To'kilganda $0,2x$ kamayadi, quyilganda $x$ qo'shiladi. :: Hajm 4 l bo'lib qoladi.
+- $0,8x=0,4\Rightarrow x=0,5$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: Har litr almashtirish sof moddani 0,8 l oshiradi.
+R C
+C r=solve(Rational(8,10)-x/5+x-Rational(12,10),x)[0]
+V $3,5\cdot0,2+0,5=1,2$; $1,2:4=0,3$.
+E To'kilgan eritmadagi antifrizni hisobga olmay $x=0,4$ topish (B variant).
+B $0,8-0,2x+x=1,2$; $x=0,5$
+@7a8
+T aralashma narxi, foyda
+G Guruchlar 2000 va 3000 so'mdan, nisbati 3:2. 40% foyda kerak.
+H Avval 1 kg aralashma tannarxini toping.
+M O'rtacha narx, so'ng foiz.
+- $\frac{3\cdot2000+2\cdot3000}5=2400$ :: 1 kg tannarxi. :: 5 kg aralashmada 3 kg arzoni, 2 kg qimmati.
+- $2400\cdot1,4=3360$ :: Sotish narxi. :: 40% foyda tannarxdan olinadi.
+R D
+C r=Rational(3*2000+2*3000,5)*Rational(14,10)
+V $3360-2400=960$, bu 2400 ning 40% i.
+E Oddiy o'rtacha 2500 ni olib 3500 topish.
+B $2400\cdot1,4=3360$
+@7a9
+T konsentratsiya, narx
+G 1 l 36% li eritma 900 so'm, suv tekin.
+H 900 so'm necha litr sof spirt uchun?
+M Birlik narx.
+- 1 l eritmada $0,36$ l sof spirt :: Qolgani suv, u tekin. :: Butun pul spirt uchun to'langan.
+- $900:0,36=2500$ :: 1 l sof spirt narxi. :: $90000:36=2500$.
+R D
+C r=Rational(900*100,36)
+V $2500\cdot0,36=900$.
+E $900\cdot0,36=324$ yoki $900\cdot3,6=3240$ hisoblash.
+B $900:0,36=2500$
+@7a10
+T aralashma, almashtirish
+G Eritmaning yarmi to'kilib, o'rniga 20% li quyilgach 40% bo'ldi.
+H Endi eritma ikki teng qismdan iborat.
+M Teng miqdorlar o'rtachasi.
+- $\frac{b+20}2=40$ :: Yarmi $b$%, yarmi 20%. :: $a$ ning qiymati ahamiyatsiz, u qisqaradi.
+- $b+20=80\Rightarrow b=60$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: O'rtacha 40, biri 20 kam — ikkinchisi 20 ko'p.
+R A
+C r=solve((b+20)/2-40,b)[0]
+V $\frac{60+20}2=40$.
+E $b=40-20=20$ deb ayirish.
+B $\frac{b+20}2=40$; $b=60$
+@7a11
+T aralashma, foiz
+G 270 g un, 180 g shakar.
+H Jami massani toping.
+M Qism : butun.
+- $270+180=450$ g :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Idish bo'sh bo'lgan.
+- $\frac{180}{450}=0,4$ :: Kasrni foizga aylantirdik: 40%. :: 90 ga qisqartirsak $\frac25$.
+R D
+C r=Rational(180,450)*100
+V Un $60$%: $\frac{270}{450}=0,6$.
+E 180 ni 270 ga bo'lish.
+B $\frac{180}{450}=40\%$
+@7a12
+T aralashma, foiz
+G 50 g 20% li tuzli suvga 10 g tuz va 20 g suv qo'shildi.
+H Yangi tuz va yangi massani toping.
+M Qism : butun.
+- $50\cdot0,2+10=20$ g :: Yangi tuz. :: Boshida 10 g tuz bor edi.
+- $50+10+20=80$ g :: Yangi massa. :: Qo'shilgan suv ham massaga kiradi.
+- $\frac{20}{80}=0,25$ :: Kasrni foizga aylantirdik: 25%. :: Chorak qism.
+R C
+C r=Rational(10+10,80)*100
+V Suv: $40+20=60$; $60:80=0,75$.
+E Suv massasini qo'shmay $\frac{20}{60}$ hisoblash.
+B $\frac{10+10}{80}=25\%$
+@7a13
+S A, B va C moddalardan tashkil topgan aralashmada ularning nisbatlari $\frac AB=\frac32$ va $\frac BC=\frac35$ ko'rinishida berilgan. Bunga ko'ra, aralashmadagi B moddasining ulushi necha foizni tashkil etadi?
+O 18::20::24::28
+T nisbat, foiz
+G Ikki nisbat umumiy B orqali bog'langan.
+H B ni ikkala nisbatda bir xil songa keltiring.
+M Zanjir nisbat.
+- $A:B=3:2=9:6$, $B:C=3:5=6:10$ :: 2 va 3 uchun EKUK 6. :: B bir xil bo'lsagina nisbatlarni birlashtirish mumkin.
+- $A:B:C=9:6:10$ :: Jami $9+6+10=25$ qism. :: Hamma qismni qo'shamiz.
+- $\frac6{25}=0,24$ :: Kasrni foizga aylantirdik: 24%. :: 4 ga kengaytirsak $\frac{24}{100}$.
+R C
+C r=Rational(6,25)*100
+V $9:6=3:2$, $6:10=3:5$.
+E B ni moslamay $3:2:5$ deb, 20% topish (B variant).
+B $9:6:10$; $\frac6{25}=24\%$
+@7a14
+T konsentratsiya
+G 120 g 30% li va 180 g 40% li.
+H Shakar miqdorlarini toping.
+M Sof modda : jami.
+- $120\cdot0,3=36$, $180\cdot0,4=72$ :: Shakar (g). :: Har foiz o'z eritmasidan.
+- $\frac{108}{300}=0,36$ :: Kasrni foizga aylantirdik: 36%. :: Jami massa $120+180$.
+R D
+C r=Rational(120*30+180*40,300)
+V $120:180=2:3$, shuning uchun $\frac{2\cdot30+3\cdot40}5=36$.
+E 35 ni (oddiy o'rtacha) tanlash.
+B $\frac{36+72}{300}=36\%$
+@7a15
+S $\frac27$ qismi sutdan iborat bo'lgan 63 gramm sut-suv aralashmasiga, $\frac35$ qismi suvdan iborat bo'lgan sut-suv aralashmasidan necha gramm qo'shib aralashtirilganda, hosil bo'lgan yangi aralashmaning $\frac3{10}$ qismi sutdan iborat bo'ladi?
+O 13::12::11::9
+T aralashma, tenglama
+G Birinchisida sut $\frac27$, ikkinchisida suv $\frac35$ (sut $\frac25$!). Natijada sut $\frac3{10}$.
+H Ikkinchi aralashmadagi sut ulushini toping.
+M Sut balansi.
+- $63\cdot\frac27=18$ g sut; ikkinchisida sut $1-\frac35=\frac25$ :: Shartda ikkinchisi uchun suv berilgan. :: Hammasini bitta modda — sut bo'yicha yozamiz.
+- $18+0,4x=0,3(63+x)$ :: Yangi aralashmadagi sut. :: Jami massa $63+x$.
+- $18+0,4x=18,9+0,3x\Rightarrow0,1x=0,9\Rightarrow x=9$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: $63\cdot0,3=18,9$.
+R D
+C r=solve(18+Rational(2,5)*x-Rational(3,10)*(63+x),x)[0]
+V $\frac{18+3,6}{72}=0,3$.
+E $\frac35$ ni sut ulushi deb olish (3 g chiqadi).
+B $18+0,4x=0,3(63+x)$; $x=9$
+@7a16
+T aralashma, almashtirish
+G 60% li aralashmaning 30% i ishlatildi, o'rniga yarmi spirt, yarmi suv quyildi.
+H 100 l deb oling.
+M Spirt miqdorini kuzatish.
+- $70\cdot0,6=42$ :: Qolgan aralashmadagi spirt. :: 30 l ishlatilgan.
+- $42+15=57$ :: 15 l sof spirt qo'shildi. :: 30 ning yarmi 15.
+- $\frac{57}{100}=57\%$ :: Hajm tiklandi. :: 15 l suv ham quyildi.
+R A
+C r=70*Rational(6,10)+15
+V Suv: $28+15=43$; $57+43=100$.
+E Ishlatilgan 30% faqat spirtdan deb o'ylash.
+B $0,7\cdot60+15=57\%$
+@7a17
+T suyultirish, foiz
+G 60% li kislotaga aralashmaning yarmicha suv qo'shildi.
+H 100 l ga 50 l suv.
+M Kislota saqlanadi.
+- 100 l da 60 l kislota, yangi hajm 150 l :: Suvda kislota yo'q. :: Faqat butun kattalashdi.
+- $\frac{60}{150}=0,4$ :: Kasrni foizga aylantirdik: 40%. :: Hajm 1,5 marta oshdi, foiz 1,5 marta kamaydi.
+R D
+C r=Rational(60,150)*100
+V $60:1,5=40$.
+E "Yarmi" ni ko'rib 60 ni 2 ga bo'lish (30).
+B $\frac{60}{150}=40\%$
+@7a18
+S Hajman 10% i tuzdan iborat bo'lgan $a$ litr tuzli suvning $\frac25$ qismi bilan hajman 32% i shakardan iborat bo'lgan $b$ litr shakarli suvning $\frac14$ qismi aralashtirildi. Hosil bo'lgan aralashmaning 80% i suvdan iborat bo'lsa, $\frac ab$ nisbatini toping.
+O $\frac14$::$\frac12$::$\frac35$::$\frac34$
+T aralashma, tenglama
+G Umumiy modda — suv: birinchisida 90%, ikkinchisida 68%. Natijada 80%.
+H Suv bo'yicha tenglama tuzing.
+M Suv balansi.
+- Olingan hajmlar: $0,4a$ va $0,25b$ :: $\frac25$ va $\frac14$ qismlar. :: Butun $a$ va $b$ emas, faqat qismlari aralashtirildi.
+- $0,9\cdot0,4a+0,68\cdot0,25b=0,8(0,4a+0,25b)$ :: Suv miqdori. :: Tuz va shakar har xil, lekin suv ikkalasida umumiy.
+- $0,36a+0,17b=0,32a+0,2b\Rightarrow0,04a=0,03b$ :: Soddalashtirdik. :: $0,8\cdot0,25=0,2$.
+- $\frac ab=\frac34$ :: Birini ikkinchisiga bo'lib, nisbatni topdik. :: $0,03:0,04$.
+R D
+C r=solve(Rational(36,100)*x+Rational(17,100)-Rational(32,100)*x-Rational(20,100),x)[0]
+V $a=3,b=4$: hajmlar 1,2 va 1; suv $1,08+0,68=1,76=0,8\cdot2,2$.
+E Qismlarni hisobga olmay $a$ va $b$ ning o'zini aralashtirish.
+B $0,04a=0,03b$; $\frac ab=\frac34$
+@7a19
+T aralashma, tenglama
+G $m$ g aralashmada 60% findiq. $n$ g findiq yeyilgach findiq 44%. $m-n=400$.
+H Yer yong'oq miqdori o'zgarmaydi.
+M O'zgarmas modda balansi.
+- Qolgan 400 g da yer yong'oq $100-44=56$ foiz, ya'ni $400\cdot0,56=224$ g :: Yangi massa $m-n=400$. :: Anvar yer yong'oqqa tegmagan.
+- Boshida yer yong'oq 40%: $0,4m=224$ :: Miqdor bir xil. :: $100-60=40$.
+- $m=560$ :: Bu savolda so'ralgan kattalikning o'zi. :: $224:0,4$.
+R B
+C s_=solve([x-y-400,Rational(6,10)*x-y-Rational(44,100)*400],[x,y]); r=s_[x]
+V $n=160$: findiq $336-160=176$, $176:400=0,44$.
+E $m=400:0,6$ kabi noto'g'ri asos olish.
+B $0,4m=0,56\cdot400$; $m=560$
+@7a20
+S Saodat xonim, pomidor va qizil qalampir aralashtirib tayyorlagan ikki xil turshakni ikki xil bankaga solib, bankalar ustiga pomidor nisbatlari va turshaklarning massasi yozilgan yorliqlar yopishtirgan (rasmda: 80%, 3 kg va 64%, 5 kg). Bu ikki bankani bo'sh bir idishda birlashtirganda turshakning ta'mi yoqmay, pomidor nisbatini 20% ga oshirish uchun turshakka bir miqdor pomidor qo'shilgan. Bunga ko'ra, necha kg pomidor qo'shilgan?
+O 12::13::14::16
+T aralashma, foiz punkt, chizmali masala
+G Rasmda: 3 kg (80% pomidor) va 5 kg (64% pomidor). Birlashtirib, pomidor ulushi 20 foiz birligiga oshiriladi.
+H Birlashtirilganda ulush necha foiz?
+M Qalampir miqdori saqlanadi.
+- $3\cdot0,8+5\cdot0,64=2,4+3,2=5,6$ kg pomidor :: 8 kg turshakda. :: Yorliqdagi foiz har bankaning o'z massasidan.
+- $\frac{5,6}8=0,7$, kerakli ulush $70+20=90$ foiz :: 20% ga oshirish — foiz birligida. :: 70 ning 20% i (84% gacha) deb olinsa javob 7 kg bo'lardi, u variantlarda yo'q.
+- Qalampir $8-5,6=2,4$ kg — endi 10% :: Pomidor qo'shganda qalampir o'zgarmaydi. :: $100-90=10$.
+- $2,4:0,1=24$ kg, $24-8=16$ :: Qo'shilgan pomidor. :: Yangi massadan eskisini ayirdik.
+R D
+N "20% ga oshirish" bu yerda 70% dan 90% ga (foiz birligi) deb tushunildi: nisbiy 20% olinsa 7 kg chiqadi va variantlarda yo'q.
+C r=solve(Rational(56,10)+x-Rational(9,10)*(8+x),x)[0]
+V $\frac{5,6+16}{24}=\frac{21,6}{24}=0,9$.
+E Yangi jami massa 24 ni yoki nisbiy oshirishni olish.
+B $5,6+x=0,9(8+x)$; $x=16$
+@7a21
+S Bir do'kon kilosi 20 so'm bo'lgan $x$ kg portoqal bilan kilosi 30 so'm bo'lgan $y$ kg portoqalni alohida-alohida sotish o'rniga bir-biriga aralashtirib, kilosini 24 so'mdan sotganda ko'proq foyda ko'rgan. Ikkala portoqalning tannarxi bir xil bo'lganiga ko'ra, $x$ bilan $y$ orasidagi munosabat quyidagilardan qaysi biri bo'ladi?
+O $4x<3y$::$3y<2x$::$x<2y$::$3x<4y$
+T tengsizlik, aralashma narxi
+G Aralashtirib 24 so'mdan sotilgandagi tushum alohida sotilgandagidan ko'p.
+H Ikki tushumni solishtiring.
+M Tengsizlik tuzish.
+- $24(x+y)>20x+30y$ :: Tannarx bir xil, foydani tushum hal qiladi. :: Xarajat ikkala holda ham teng.
+- $4x>6y$ :: O'xshash hadlar. :: $24x-20x$ va $30y-24y$.
+- $2x>3y$, ya'ni $3y<2x$ :: 2 ga bo'ldik. :: Arzon portoqal ko'p bo'lsa, aralashtirish foydali.
+R B
+C S=[(p,q) for p in range(1,60) for q in range(1,60)]; f=lambda c_:all((24*(p+q)>20*p+30*q)==c_(p,q) for p,q in S); pick={'A':f(lambda p,q:4*p<3*q),'B':f(lambda p,q:3*q<2*p),'C':f(lambda p,q:p<2*q),'D':f(lambda p,q:3*p<4*q)}
+V $x=2,y=1$: $72>70$ va $3<4$.
+E Tengsizlik yo'nalishini teskari qo'yish.
+B $24(x+y)>20x+30y$; $3y<2x$
+@7a22
+T qotishma, nisbat
+O 11 : 14::14 : 11::1 : 1::2 : 3
+G 75% li va 37,5% li tillalardan 58,5% li qotishma.
+H Har foizdan natijagacha masofani toping.
+M "Xoch" (diagonal) usuli yoki tenglama.
+- $75x+37,5y=58,5(x+y)$ :: Oltin balansi. :: $x$ — 750 probali, $y$ — 375 probali massasi.
+- $16,5x=21y$ :: Hadlarni yig'dik. :: $75-58,5=16,5$; $58,5-37,5=21$.
+- $\frac xy=\frac{21}{16,5}=\frac{14}{11}$ :: 1,5 ga qisqartirdik. :: Natijaga yaqin foizlisidan ko'proq olinadi.
+R B
+C r=solve(75*x+Rational(75,2)-Rational(117,2)*(x+1),x)[0]
+V $\frac{14\cdot75+11\cdot37,5}{25}=\frac{1050+412,5}{25}=58,5$.
+E Nisbatni teskari yozish (A variant).
+B $(58,5-37,5):(75-58,5)=21:16,5=14:11$
+@7a23
+T konsentratsiyani oshirish, tenglama
+G 500 ml 30% li eritmaga $x$ ml sof spirt qo'shilib 50% qilinadi.
+H Suv miqdori o'zgarmaydi.
+M Suv balansi.
+- Suv: $500\cdot0,7=350$ ml :: Sof spirtda suv yo'q. :: O'zgarmas modda orqali yechish oson.
+- Yangi hajm: $350:0,5=700$ ml :: Endi suv 50%. :: 350 — butunning yarmi.
+- $700-500=200$ ml :: Qo'shilgan spirt. :: Hajm faqat spirt hisobiga oshgan.
+R B
+C r=solve(150+x-(500+x)/2,x)[0]
+V $\frac{150+200}{700}=0,5$.
+E $500\cdot0,2=100$ ml deb foizlar farqini hisoblash (D variant).
+B $150+x=0,5(500+x)$; $x=200$
+@7a24
+T konsentratsiya
+G 600 l 3,2% li sut va 400 l 6% li qaymoq.
+H Yog' miqdorini toping.
+M Sof modda : jami.
+- $600\cdot0,032=19,2$, $400\cdot0,06=24$ :: Yog' (l). :: Foizni 100 ga bo'lib ko'paytirdik.
+- $\frac{43,2}{1000}=0,0432$ :: Kasrni foizga aylantirdik: 4,32%. :: $19,2+24=43,2$.
+R B
+C r=Rational(600*32+400*60,10000)
+V 4,32 soni 3,2 va 6 orasida.
+E Oddiy o'rtacha 4,6 ni olish (C variant).
+B $\frac{19,2+24}{1000}=4,32\%$
+@7a25
+O 4 : 1::1 : 4::3 : 1::1 : 3
+T aralashma nisbati
+G 95 va 80 oktanli benzindan 92 oktanli aralashma.
+H Natija qaysi biriga yaqin?
+M Diagonal usul.
+- $95x+80y=92(x+y)$ :: Oktan balansi. :: O'rtacha vaznli qiymat.
+- $3x=12y$ :: $95-92=3$, $92-80=12$. :: Hadlarni guruhladik.
+- $x:y=4:1$ :: 95 li benzin 4 marta ko'p. :: 92 soni 95 ga yaqin.
+R A
+C r=solve(95*x+80-92*(x+1),x)[0]
+V $\frac{4\cdot95+80}5=\frac{460}5=92$.
+E Nisbatni teskari yozish.
+B $12:3=4:1$
+@7a26
+O 3 : 2::2 : 3::1 : 2::3 : 1
+T aralashma narxi, nisbat
+G Robusta 40 000, Arabika 60 000, aralashma 52 000 so'm.
+H Narx farqlarini toping.
+M Diagonal usul.
+- $40x+60y=52(x+y)$ (ming so'mda) :: Narx balansi. :: Nollarni qisqartirib hisobni yengillashtirdik.
+- $8y=12x$ :: $60-52=8$, $52-40=12$. :: $x$ — Robusta, $y$ — Arabika.
+- $x:y=8:12=2:3$ :: Robusta : Arabika. :: 52 soni 60 ga yaqin, demak Arabika ko'p.
+R B
+C r=solve(40*x+60-52*(x+1),x)[0]
+V $\frac{2\cdot40+3\cdot60}5=\frac{260}5=52$.
+E Tartibni almashtirib $3:2$ yozish (A variant).
+B $8:12=2:3$
+@7a27
+T qotishma, tenglama
+G 50% va 15% nikelli qotishmalardan 175 kg 25% li. Massalar farqi kerak.
+H Birinchisini $x$ deb oling.
+M Nikel balansi.
+- $0,5x+0,15(175-x)=0,25\cdot175$ :: Nikel miqdori. :: Ikkinchi massa — qolgani.
+- $0,35x=17,5\Rightarrow x=50$ :: $43,75-26,25=17,5$. :: $0,5-0,15=0,35$.
+- $175-50=125$, $125-50=75$ :: So'ralgani ikki qiymat farqi, shuning uchun ayirdik. :: Savolda "necha kg kam" so'ralgan.
+R D
+C q=solve(Rational(1,2)*x+Rational(15,100)*(175-x)-Rational(175,4),x)[0]; r=175-2*q
+V $25+18,75=43,75$.
+E Birinchi massa 50 ni javob deb belgilash (A variant).
+B $x=50$, $125$; farq 75
+@7a28
+S Ho'l gubka 80% suvni o'z ichiga olgan, siqib chiqarilgandan keyin esa atigi 20%. Agar siqib chiqarilgandan keyin gubka massasi 100 gramm bo'lgan bo'lsa, ho'l gubka massasi qanchaga teng bo'lgan?
+O 300 g::350 g::400 g::450 g
+T quruq modda, foiz
+G Oldin 80% suv, keyin 20% suv, keyingi massa 100 g.
+H Quruq gubka massasi o'zgarmaydi.
+M Quruq modda balansi.
+- $100\cdot0,8=80$ g :: Quruq qism. :: $100-20=80$ foiz.
+- $80:0,2=400$ g :: Ho'l gubkada quruq qism 20%. :: 20% i 80 bo'lsa, butuni 5 marta katta.
+R C
+C r=Rational(80)/Rational(2,10)
+V 400 g da suv 320 g — 80%.
+E Suvni solishtirib $20:0,8=25$ hisoblash.
+B $0,2x=80$; $x=400$ g
+@7a29
+T takroriy almashtirish
+G 16 kg aralashma, azot 84% (kislorod 16%). Ikki marta bir xil massa chiqarilib, azot qo'shilgach azot 91% (kislorod 9%).
+H Kislorodni kuzating: u faqat kamayadi.
+M $16\%\cdot\left(1-\frac x{16}\right)^2=9\%$.
+- Kislorod: $16\to9$ foiz :: $100-84=16$, $100-91=9$. :: Qo'shilgan azotda kislorod yo'q.
+- $16\left(1-\frac x{16}\right)^2=9$ :: Har safar kislorodning bir xil qismi qoladi. :: $x$ kg chiqarilsa, $\frac{16-x}{16}$ qismi qoladi.
+- $1-\frac x{16}=\frac34\Rightarrow x=4$ :: Musbat ildiz. :: $\sqrt{\frac9{16}}=\frac34$.
+R C
+C X=symbols('X'); r=[v for v in solve(16*(1-X/16)**2-9,X) if v<16][0]
+V $16\to12\to9$: har safar to'rtdan uch qismi qoladi.
+E Azot bo'yicha to'g'ridan-to'g'ri tenglama tuzib adashish yoki bir marta almashtirish deb olish.
+B $16\left(1-\frac x{16}\right)^2=9$; $x=4$ kg
+@7a30
+T takroriy almashtirish
+G 8 l idishda 16% kislorod. "Har safar" bir xil miqdor chiqarilib, kislorodsiz gaz quyiladi; oxirida 9%.
+H Oldingi misolga o'xshash: jarayon ikki marta takrorlangan.
+M $16\left(1-\frac x8\right)^2=9$.
+- $16\left(1-\frac x8\right)^2=9$ :: Ikki marta almashtirish. :: Shartdagi "har safar" so'zi jarayon takrorlanganini bildiradi.
+- $1-\frac x8=\frac34$ :: Kvadrat ildiz oldik. :: Qolgan ulush musbat.
+- $x=2$ :: Har safar 2 l. :: $8\cdot\frac14$.
+R B
+N Shartda takrorlar soni aniq yozilmagan. Bir marta almashtirilsa $x=3,5$ l chiqadi va variantlarda yo'q; ikki marta bo'lganda javob 2 l.
+C X=symbols('X'); r=[v for v in solve(16*(1-X/8)**2-9,X) if v<8][0]
+V $1,28\cdot\frac34\cdot\frac34=0,72$ l; $0,72:8=0,09$.
+E Bir martalik jarayon deb hisoblash.
+B $16\cdot\left(\frac34\right)^2=9$; $x=2$ l

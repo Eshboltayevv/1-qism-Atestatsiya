@@ -1,0 +1,401 @@
+@7v1
+T aralashma, foiz
+G 80 g 20% li tuzli suvga 20 g tuz qo'shildi.
+H Tuz ham, umumiy massa ham ortadi.
+M Yangi tuz : yangi massa.
+- $80\cdot0,2+20=36$ g :: Yangi tuz. :: Boshida 16 g tuz bor edi.
+- $80+20=100$ g :: Yangi massa. :: Qo'shilgan tuz aralashmaning bir qismi.
+- $\frac{36}{100}=36\%$ :: Bu savolda so'ralgan kattalikning o'zi. :: Massa 100 bo'lgani uchun foiz darrov ko'rinadi.
+R D
+C r=Rational(16+20,100)*100
+V Suv 64 g: $64+36=100$.
+E Massani 80 deb qoldirib $\frac{36}{80}=45$% olish.
+B $\frac{16+20}{100}=36\%$
+@7v2
+T konsentratsiyani oshirish
+G 20 kg 40% li shakarli suv, shakar qo'shib 76% ga yetkaziladi.
+H Suv massasi o'zgarmaydi.
+M Suv balansi.
+- $20\cdot0,6=12$ kg suv :: 60% suv. :: Faqat shakar qo'shiladi.
+- $12:0,24=50$ kg :: Endi suv 24%. :: $100-76=24$.
+- $50-20=30$ kg :: Qo'shilgan shakar. :: Massa shakar hisobiga oshdi.
+R D
+C r=solve(8+x-Rational(76,100)*(20+x),x)[0]
+V $\frac{8+30}{50}=0,76$.
+E $76-40=36$ foizni 20 ga ko'paytirish.
+B $8+x=0,76(20+x)$; $x=30$
+@7v3
+T aralashma, foiz
+G 70 g 30% li aralashmaga 20 g spirt va 10 g suv qo'shildi.
+H Yangi massa 100 g.
+M Qism : butun.
+- $70\cdot0,3+20=41$ g spirt :: Boshida 21 g edi. :: Faqat spirt qo'shiluvchisi suratga kiradi.
+- $70+20+10=100$ g :: Yangi massa. :: Suv ham massaga kiradi.
+- $\frac{41}{100}=41\%$ :: Bu savolda so'ralgan kattalikning o'zi. :: Maxraj 100 — foiz tayyor.
+R A
+C r=Rational(21+20,100)*100
+V Suv: $49+10=59$; $41+59=100$.
+E Suvni massaga qo'shmaslik.
+B $\frac{21+20}{100}=41\%$
+@7v4
+S Limon miqdori 40% bo'lgan limonli suv aralashmasining $\frac14$ qismi olinib, uning o'rniga xuddi shuncha miqdorda suv qo'shiladi. Shunga ko'ra, hosil bo'lgan yangi aralashmadagi limon miqdori necha foiz bo'ladi?
+O 20::23::27::30
+T aralashma, almashtirish
+G 40% li aralashmaning choragi suvga almashtirildi.
+H Limonning qancha qismi qoladi?
+M Qolgan ulush.
+- $1-\frac14=\frac34$ :: Aralashmaning qolgan qismi. :: Limon ham shu ulushda qoladi, chunki aralashma bir jinsli.
+- $40\cdot\frac34=30$ :: Kasrni foizga aylantirdik: 30%. :: Suv qo'shilib hajm tiklandi, limon qo'shilmadi.
+R D
+C r=40*Rational(3,4)
+V 100 l: 75 l da 30 l limon, 25 l suv bilan yana 100 l.
+E Foizdan 25 ni ayirib 15 olish.
+B $40\cdot\frac34=30\%$
+@7v5
+T aralashma, foiz
+G 80 g 20% li tuzli suvga 20 g shakar (tuz emas!) qo'shildi.
+H Tuz miqdori o'zgaradimi?
+M Tuz saqlanadi, massa ortadi.
+- $80\cdot0,2=16$ g tuz :: O'zgarmaydi. :: Shakar tuz emas.
+- $80+20=100$ g :: Yangi massa. :: Shakar aralashmaga qo'shildi.
+- $\frac{16}{100}=16\%$ :: Bu savolda so'ralgan kattalikning o'zi. :: Foiz 20 dan kamaydi — mantiqan to'g'ri.
+R B
+C r=Rational(16,100)*100
+V $16<20$: begona modda qo'shilsa ulush kamayadi.
+E Shakarni tuz deb o'qib 36% olish.
+B $\frac{16}{100}=16\%$
+@7v6
+T chegirma, foyda va zarar
+G 40% chegirmada 20% zarar, zarar 600 so'm. Chegirmasiz foyda kerak.
+H Zarar foizi tannarxdan, chegirma foizi belgilangan narxdan olinadi.
+M Tannarx → chegirmali narx → belgilangan narx.
+- $600:0,2=3000$ :: Tannarx. :: 20% zarar tannarxga nisbatan.
+- $3000-600=2400$ :: Chegirmali sotish narxi. :: Tannarxdan zararni ayirdik.
+- $2400:0,6=4000$ :: Belgilangan narx. :: 40% chegirmadan keyin 60% qoladi.
+- $4000-3000=1000$ :: Foyda. :: Belgilangan narx − tannarx.
+R A
+C t_=Rational(600)/Rational(2,10); r=(t_-600)/Rational(6,10)-t_
+V $4000\cdot0,6=2400$, $3000-2400=600$.
+E Ikkala foizni bitta asosdan olish.
+B $3000$; $2400$; $4000$; foyda $1000$
+@7v7
+T aralashma nisbati
+G 30% va 10% li eritmalardan 600 g 15% li.
+H 15 soni 10 ga yaqin — qaysi eritmadan ko'p olinadi?
+M Diagonal usul.
+- $(15-10):(30-15)=5:15=1:3$ :: 30% li : 10% li. :: Har foizdan natijagacha masofa ikkinchi eritma miqdorini beradi.
+- $600:4=150$ g :: Bir qism. :: Jami $1+3=4$ qism.
+- 30% li eritma — 1 qism, 150 g :: Bu savolda so'ralgan kattalikning o'zi. :: 10% li 450 g.
+R B
+C r=solve(Rational(3,10)*x+Rational(1,10)*(600-x)-90,x)[0]
+V $45+45=90$, $90:600=0,15$.
+E 10% li eritma massasini (450) belgilash — D variant.
+B $1:3$; $600:4=150$ g
+@7v8
+T quruq modda, foiz
+G Yangi mevada 92% suv, quritilganida 20% suv. 18 kg quritilgan meva kerak.
+H Quruq modda saqlanadi.
+M Quruq modda balansi.
+- $18\cdot0,8=14,4$ kg :: Quruq modda. :: $100-20=80$ foiz.
+- $14,4:0,08=180$ kg :: Yangi meva. :: $100-92=8$ foiz.
+R A
+C r=Rational(18*80,8)
+V 180 kg ning 8% i $14,4$ kg.
+E Suv foizlari nisbatidan $18\cdot92:20$ hisoblash.
+B $0,08x=14,4$; $x=180$
+@7v9
+T bug'latish, konsentratsiya
+G 400 g 10% li eritma qaynatilib 25% ga yetdi.
+H Tuz bug'lanmaydi.
+M Tuz balansi.
+- $400\cdot0,1=40$ g tuz :: O'zgarmaydi. :: Faqat suv bug'lanadi.
+- $40:0,25=160$ g :: Yangi massa. :: 40 g — choragi.
+- $400-160=240$ g :: Bug'langan suv. :: Eski massadan yangisini ayirdik.
+R C
+C r=400-Rational(40*100,25)
+V $\frac{40}{160}=0,25$.
+E Yangi massa 160 ni javob deb qidirish.
+B $40:0,25=160$; $400-160=240$
+@7v10
+T suyultirish
+G 4 l sharbatda 24% shakar, 16% ga tushiriladi.
+H Shakar miqdori saqlanadi.
+M Shakar balansi.
+- $4\cdot0,24=0,96$ :: Shakar. :: Suvda shakar yo'q.
+- $0,96:0,16=6$ l :: Yangi hajm. :: $96:16=6$.
+- $6-4=2$ l :: Qo'shilgan suv. :: Hajm faqat suv hisobiga oshdi.
+R C
+C r=Rational(4*24,16)-4
+V $\frac{0,96}6=0,16$.
+E 6 l ni javob deb olish.
+B $0,96=0,16(4+x)$; $x=2$
+@7v11
+S $a,b,c$ moddalardan 150 g li aralashma tayyorlanmoqchi. Moddalarning aralashmadagi nisbatlari $$\frac ab=\frac23\quad\text{va}\quad\frac ac=\frac45$$ bo'lsa, $c$ moddasi 10 g ga oshirilsa, nisbat buzilmasligi uchun $b$ moddasi necha grammga oshirilishi kerak?
+O 6::8::10::12
+T nisbat, proporsiya
+G $a:b=2:3$, $a:c=4:5$, jami 150 g. $c$ ga 10 g qo'shilsa $b$ ga qancha qo'shiladi?
+H $a$ ni ikkala nisbatda bir xil qiling.
+M Zanjir nisbat, proporsional o'zgarish.
+- $a:b=4:6$, $a:c=4:5\Rightarrow a:b:c=4:6:5$ :: $a$ umumiy. :: 2:3 ni 2 ga kengaytirdik.
+- $b:c=6:5$ :: Nisbat saqlanishi uchun qo'shimchalar ham shu nisbatda. :: $\frac{b+\Delta b}{c+\Delta c}=\frac65$ va $\frac bc=\frac65$.
+- $\Delta b=10\cdot\frac65=12$ :: Bu savolda so'ralgan kattalikning o'zi. :: Massalar 40, 60, 50 edi; endi $c=60$, $b=72$.
+R D
+C r=10*Rational(6,5)
+V $72:60=6:5$.
+E $b$ ga ham 10 g qo'shish kerak deb o'ylash.
+B $a:b:c=4:6:5$; $\Delta b=\frac65\cdot10=12$
+@7v12
+S Tuz miqdori $x$% bo'lgan $x$ gramm tuzli suv bilan tuz miqdori $y$% bo'lgan $y$ gramm tuzli suv aralashtirilmoqda. Hosil bo'lgan yangi aralashmaning tuz foizini ifodalovchi ifoda quyidagilardan qaysi biri?
+O $\frac{x^2+y^2}{x+y}$::$\frac{x+y}2$::$\frac{x^2-y^2}{x+y}$::$\frac{x+y}{x-y}$
+T konsentratsiya, harfiy ifoda
+G Massa va foiz bir xil harf bilan berilgan.
+H $x$ g ning $x$% i nechaga teng?
+M Tuz : massa · 100.
+- Tuz: $\frac{x\cdot x}{100}+\frac{y\cdot y}{100}=\frac{x^2+y^2}{100}$ :: Ikki eritmadagi tuz. :: Masalan, 20 g ning 20% i $\frac{400}{100}=4$ g.
+- Massa: $x+y$ :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Massalar qo'shiladi.
+- $\frac{x^2+y^2}{100}:(x+y)\cdot100=\frac{x^2+y^2}{x+y}$ :: Foizga o'tdik. :: 100 lar qisqaradi.
+R A
+C r=(x*x/100+y*y/100)/(x+y)*100
+V $x=y=20$: $\frac{800}{40}=20$% — bir xil eritmalar foizi o'zgarmaydi.
+E Oddiy o'rtacha $\frac{x+y}2$ ni olish: massalar har xil.
+B $\frac{x^2+y^2}{x+y}$
+@7v13
+T aralashma, tenglama
+G 25 kg 24% li tuzli suvga 40% li qo'shilib 30% li olinadi.
+H Farqlarni toping: $30-24$ va $40-30$.
+M Diagonal usul.
+- $25\cdot6=x\cdot10$ :: Yetishmagan tuz qo'shilganidagi ortiqcha tuz bilan qoplanadi. :: Birinchida har 100 kg da 6 kg kam, ikkinchida 10 kg ko'p.
+- $x=15$ kg :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: $150:10$.
+R B
+C r=solve(6+Rational(4,10)*x-Rational(3,10)*(25+x),x)[0]
+V $\frac{6+6}{40}=0,3$.
+E Foizlar farqini teskari qo'yish.
+B $25\cdot6=10x$; $x=15$
+@7v14
+T suyultirish, foyda
+G 40% li spirtning litri 1000 so'm. Suv qo'shib 20% li qilinadi, u ham 1000 so'mdan sotiladi.
+H 1 l dan necha litr 20% li spirt chiqadi?
+M Hajm o'zgarishi.
+- $1\cdot0,4:0,2=2$ l :: Sof spirt saqlanadi. :: Konsentratsiya 2 marta kamaysa, hajm 2 marta oshadi.
+- $2\cdot1000=2000$ so'm tushum :: Xarajat 1000 so'm. :: Suv tekin.
+- $\frac{2000-1000}{1000}=100\%$ :: Foyda. :: Foyda xarajatga nisbatan olinadi.
+R B
+C r=(Rational(40,20)*1000-1000)/1000*100
+V Foyda 1000 so'm — xarajatning o'ziga teng.
+E Tushum xarajatning 200% i ekanini foyda deb olish (C variant).
+B $1$ l $\to2$ l; $+100\%$
+@7v15
+T konsentratsiya, narx
+G 1 l 30% li eritma 240 so'm, suv tekin.
+H 0,3 l sof spirt 240 so'm.
+M Birlik narx.
+- $240:0,3=800$ :: 1 l sof spirt. :: 0,1 l spirt 80 so'm.
+- $800\cdot0,3=240$ :: Tekshirdik. :: Qolgan 0,7 l suv tekin.
+R D
+C r=Rational(240*10,3)
+V $800\cdot0,3+0=240$.
+E $240\cdot0,3=72$ hisoblash.
+B $240:0,3=800$
+@7v16
+T ketma-ket foiz
+G Har kuni bor suvning 10% i bug'lanadi. 1 l dan 3 kundan keyin qancha qoladi?
+H Har kuni 90% i qoladi.
+M Ketma-ket ko'paytirish.
+- $1000\cdot0,9=900$ ml :: 1-kun. :: 1 l = 1000 ml.
+- $900\cdot0,9=810$, $810\cdot0,9=729$ :: 2- va 3-kun. :: Har safar 10% kamroq suvdan olinadi.
+R C
+C r=1000*Rational(9,10)**3
+V $1000\cdot0,9^3=729$.
+E $3\cdot10=30$% bug'landi deb 700 olish (A variant).
+B $1000\cdot0,9^3=729$
+@7v17
+S $x$ gramm shakar bilan $y$ gramm suv aralashtirilmoqda. Hosil bo'lgan aralashmada shakar miqdori 40% bo'lsa, $\frac xy$ nisbati nechaga teng?
+O $\frac23$::$\frac43$::$\frac37$::$\frac25$
+T nisbat, foiz
+G Shakar 40%, suv 60%.
+H 100 g aralashma oling.
+M Foizlar nisbati.
+- $x=40$, $y=60$ :: 100 g uchun. :: $100-40=60$ foiz suv.
+- $\frac{40}{60}=\frac23$ :: Birini ikkinchisiga bo'lib, nisbatni topdik. :: Miqdor o'zgarsa ham nisbat o'zgarmaydi.
+R A
+C r=solve(x/(x+1)-Rational(4,10),x)[0]
+V $\frac2{2+3}=0,4$.
+E $\frac{40}{100}=\frac25$ ni (shakarning butunga nisbati) olish — D variant.
+B $40:60=2:3$
+@7v18
+T aralashma, tenglama
+G 13-misol bilan bir xil shart: 25 kg 24% li, 40% li qo'shilib 30% li.
+H Bu safar tuz miqdoriga tenglama tuzing.
+M Tuz balansi (13-misoldan boshqa usul).
+- $25\cdot0,24+0,4x=0,3(25+x)$ :: Tuz miqdori ikki yo'l bilan. :: Chapda alohida, o'ngda aralashmada.
+- $6+0,4x=7,5+0,3x$ :: Ko'paytmalarni hisoblab, qavslarni ochdik. :: $25\cdot0,3=7,5$.
+- $0,1x=1,5\Rightarrow x=15$ :: Bu savolda so'ralgan kattalikning o'zi. :: 10 ga ko'paytirsak $x=15$.
+R B
+C r=solve(6+Rational(4,10)*x-Rational(3,10)*(25+x),x)[0]
+V $6+6=12$, $40\cdot0,3=12$.
+E Yangi massani 25 deb qoldirish.
+B $6+0,4x=0,3(25+x)$; $x=15$
+@7v19
+S 120 litr, tuz miqdori 40% bo'lgan tuzli suv aralashmasining $\frac13$ qismi to'kib tashlanadi, uning o'rniga 20 litr toza suv qo'shiladi. Hosil bo'lgan yangi aralashmadagi tuz miqdori necha foiz bo'ladi?
+O 20::25::28::32
+T aralashma, foiz
+G 120 l dan $\frac13$ i to'kildi, faqat 20 l suv qo'shildi.
+H Hajm tiklanmaydi — yangi hajmni hisoblang.
+M Tuz : yangi hajm.
+- $120\cdot\frac23=80$ l qoldi, tuz $80\cdot0,4=32$ l :: Foiz o'zgarmaydi. :: 40 l to'kilgan.
+- $80+20=100$ l :: Yangi hajm. :: 40 l o'rniga faqat 20 l quyildi.
+- $\frac{32}{100}=32\%$ :: Bu savolda so'ralgan kattalikning o'zi. :: Suvda tuz yo'q.
+R D
+C r=Rational(80*40,100)
+V Suv $48+20=68$; $68+32=100$.
+E Hajmni 120 deb olish ($\approx26,7\%$).
+B $\frac{80\cdot0,4}{80+20}=32\%$
+@7v20
+T foiz, butunni topish
+G Suv 45%, tuz suvdan 90 g ko'p.
+H Tuz necha foiz?
+M Foizlar farqi.
+- Tuz $100-45=55$ foiz :: Qolgani. :: Aralashmada faqat ikki modda bor.
+- $55-45=10$ foiz $=90$ g :: So'ralgani ikki qiymat farqi, shuning uchun ayirdik. :: Ikkala foiz bir xil massadan.
+- $90:0,1=900$ g :: Umumiy massa. :: 10% i 90 g.
+R D
+C r=Rational(90)/Rational(55-45,100)
+V $495-405=90$.
+E 90 ni 55% ga bo'lish.
+B $10\%\to90$; $900$ g
+@7v21
+T foiz, teskari hisob
+G Reaksiyada har modda hajmining 20% ini yo'qotdi. Hosil bo'lgan 1200 ml da A 40%, C 10%.
+H Avval hozirgi hajmlarni, keyin boshlang'ichini toping.
+M Teskari hisob.
+- A: $1200\cdot0,4=480$, C: $1200\cdot0,1=120$ :: Hozirgi hajmlar. :: Foizlar hosil bo'lgan aralashmadan.
+- $480:0,8=600$, $120:0,8=150$ :: Boshlang'ich hajmlar. :: 20% yo'qolgach 80% qolgan.
+- $600-150=450$ ml :: So'ralgani ikki qiymat farqi, shuning uchun ayirdik. :: Yoki $(480-120):0,8$.
+R D
+C r=Rational(480-120)/Rational(8,10)
+V $600\cdot0,8=480$, $150\cdot0,8=120$.
+E Hozirgi farq 360 ni olish yoki uni 1,2 ga ko'paytirib 432 topish.
+B $(480-120):0,8=450$
+@7v22
+S Quyidagi jadvalda ikki xil idishdagi shakarli suv aralashmalariga oid ayrim ma'lumotlar berilgan: 1-idish — 560 g, 30% shakar; 2-idish — 600 g, 60% suv. Bunga ko'ra, ushbu ikki idishdagi suvning umumiy massasi necha gramm?
+O 752::762::772::782
+T foiz, jadval
+G Jadvalda birinchi idish uchun shakar, ikkinchisi uchun suv foizi berilgan.
+H Birinchi idishda suv necha foiz?
+M Har idishdagi suv.
+- $560\cdot0,7=392$ g :: $100-30=70$ foiz suv. :: Jadvaldagi 30% — shakar.
+- $600\cdot0,6=360$ g :: Suv foizi berilgan. :: To'g'ridan-to'g'ri hisoblanadi.
+- $392+360=752$ g :: Qismlarni qo'shib, umumiy qiymatni topdik. :: Ikki idishdagi suvni qo'shdik.
+R A
+C r=Rational(560*70+600*60,100)
+V Shakar: $168+240=408$; $408+752=1160=560+600$.
+E 30% ni suv deb olish.
+B $392+360=752$
+@7v23
+S Tuz miqdori 20% bo'lgan 150 gramm tuzli suv aralashmasi bilan tuz miqdori 50% bo'lgan $x$ gramm tuzli suv aralashmasi bo'sh bir idishda aralashtirildi. Hosil bo'lgan yangi aralashmaning tuz miqdori 25% ni tashkil etsa, $x$ ning qiymatini toping.
+O 25::30::35::40
+T aralashma, tenglama, chizmali masala
+G Chizmada chapda 150 g (20%), o'ngda $x$ g (50%), o'rtada aralashma (25%).
+H Natijadan farqlar: 5 va 25.
+M Diagonal usul.
+- $150\cdot(25-20)=x\cdot(50-25)$ :: Yetishmagan tuz = ortiqcha tuz. :: Natija 20 ga yaqin, demak $x$ kichik.
+- $750=25x\Rightarrow x=30$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: $750:25$.
+R B
+C r=solve(30+x/2-Rational(1,4)*(150+x),x)[0]
+V $\frac{30+15}{180}=0,25$.
+E $x$ ni 150 ga teng deb o'rtacha olish.
+B $150\cdot5=25x$; $x=30$
+@7v24
+T aralashma, almashtirish
+G 600 g da kunjut 20%. 40% i yeyildi, yeyilganning yarmicha sof kunjut pastasi qo'shildi.
+H Yangi massa 600 emas.
+M Bosqichma-bosqich.
+- $600\cdot0,4=240$ g yeyildi, $360$ g qoldi :: Qolganida kunjut $360\cdot0,2=72$ g. :: Aralashma foizi o'zgarmaydi.
+- $240:2=120$ g sof kunjut qo'shildi :: Endi $72+120=192$ g. :: Yeyilgan qismning yarmi.
+- $360+120=480$ g, $\frac{192}{480}=0,4$ :: Kasrni foizga aylantirdik: 40%. :: Yangi massaga bo'ldik.
+R D
+C r=Rational(72+120,480)*100
+V Shinni: $360\cdot0,8=288$; $288+192=480$.
+E Massani 600 deb olib 32% topish.
+B $\frac{72+120}{480}=40\%$
+@7v25
+T bug'lanish, konsentratsiya
+G 900 g da suv 70%, bug'langach tuz 40%.
+H Tuz miqdori saqlanadi.
+M Tuz balansi.
+- $900\cdot0,3=270$ g tuz :: $100-70=30$ foiz. :: Shartda suv foizi berilgan — e'tibor.
+- $270:0,4=675$ g :: Yangi massa. :: 40% i 270 g.
+- $900-675=225$ g :: Bug'langan suv. :: Massa faqat suv hisobiga kamaydi.
+R B
+C r=900-Rational(270*10,4)
+V $\frac{270}{675}=0,4$.
+E Tuzni 70% deb olish.
+B $270:0,4=675$; $225$
+@7v26
+S Quyidagi jadvalda A va B moddalari aralashmasidan hosil qilingan uch xil aralashma haqidagi ma'lumotlar berilgan (A : B nisbati): 1-aralashma — 2 : 3; 2-aralashma — 1 : 4; 3-aralashma — 9 : 1. Bu aralashmalardan teng miqdorlarda olinib, bo'sh bir idishda aralashtirilganda hosil bo'lgan yangi aralashmadagi A : B nisbati quyidagilardan qaysi biri bo'ladi?
+O 1 : 1::1 : 2::2 : 1::1 : 3
+T nisbat, aralashma, jadval
+G Uch aralashmadan teng miqdorda olinadi.
+H Har biridan 10 g oling: $2+3=5$, $1+4=5$, $9+1=10$ qism.
+M Qulay umumiy miqdor.
+- 10 g dan: A $=4, 2, 9$; B $=6, 8, 1$ :: 2:3 → 4 va 6; 1:4 → 2 va 8. :: Qismlar yig'indisi 10 ga keltirildi.
+- A: $4+2+9=15$; B: $6+8+1=15$ :: Yig'indilar. :: Bir xil moddalarni qo'shdik.
+- $15:15=1:1$ :: Bu savolda so'ralgan kattalikning o'zi. :: Teng miqdorda chiqdi.
+R A
+C A_=Rational(2,5)+Rational(1,5)+Rational(9,10); r=A_/(3-A_)
+V Jami 30 g: $15+15$.
+E Nisbat sonlarini to'g'ridan-to'g'ri qo'shish: $(2+1+9):(3+4+1)=3:2$.
+B $(4+2+9):(6+8+1)=1:1$
+@7v27
+T foiz, butunni topish
+G 4 shisha × 300 ml ko'k, kulrang bilan to'ldiriladi. Oxirida kulrang 75%.
+H Ko'k bo'yoq miqdori o'zgarmaydi.
+M O'zgarmas qism orqali butun.
+- $4\cdot300=1200$ ml ko'k :: Keyin faqat kulrang qo'shilgan. :: Kulrangning aniq miqdorini bilish shart emas.
+- $100-75=25$ foiz $=1200$ ml :: Ko'kning ulushi. :: Butunning choragi.
+- $1200\cdot4=4800$ ml :: Idish hajmi. :: Idish to'la.
+R A
+C r=Rational(4*300*100,25)
+V Kulrang $4800-1200=3600$, $3600:4800=0,75$.
+E Kulrang 1500 ml dan hisoblab, to'ldirilganini unutish.
+B $1200=25\%$; $4800$
+@7v28
+S Quyida A va B tuzli suv aralashmalarining tuz va suv miqdorlari grafikda berilgan: A — 36 gramm suvga 44 gramm tuz, B — 36 gramm suvga 24 gramm tuz. A dan 120 gramm, B dan 80 gramm olinib tayyorlangan aralashmaning tuz nisbati necha foiz bo'ladi?
+O 49::50::51::52
+T grafik o'qish, konsentratsiya
+G Grafikda A nuqta (36; 44), B nuqta (36; 24): gorizontal — suv, vertikal — tuz.
+H Har birida tuz foizini toping.
+M Grafikdan foiz → aralashma.
+- A: $\frac{44}{44+36}=0,55$ :: 55% tuz. :: Butun — tuz va suv yig'indisi 80 g.
+- B: $\frac{24}{24+36}=0,4$ :: 40% tuz. :: Butun 60 g.
+- $120\cdot0,55+80\cdot0,4=66+32=98$ g :: Jami tuz. :: Olingan massalarga ko'paytirdik.
+- $\frac{98}{200}=49\%$ :: Bu savolda so'ralgan kattalikning o'zi. :: Jami massa $120+80$.
+R A
+C r=(120*Rational(44,80)+80*Rational(24,60))/200*100
+V 49 soni 40 va 55 orasida, 55 ga yaqinroq.
+E Tuzni suvga bo'lish: $\frac{44}{36}$.
+B $\frac{66+32}{200}=49\%$
+@7v29
+T aralashma, almashtirish, tenglama
+G To'la finjon 30% li choydan 30 cl ichilib, 30 cl suv quyildi, 18% bo'ldi.
+H Finjon hajmi $V$ bo'lsin.
+M Shakar balansi.
+- $0,3(V-30)=0,18V$ :: Qolgan shakar yangi finjonda 18%. :: Suv quyilgach finjon yana to'la.
+- $0,12V=9\Rightarrow V=75$ :: Noma'lumni bir tomonga yig'ib, qiymatini topdik. :: $0,3\cdot30=9$.
+R B
+C r=solve(Rational(3,10)*(x-30)-Rational(18,100)*x,x)[0]
+V $45\cdot0,3=13,5$; $13,5:75=0,18$.
+E Hajmni $V-30$ deb qoldirish.
+B $0,3(V-30)=0,18V$; $V=75$ cl
+@7v30
+T foiz, qoldiq
+G Sig'imi 800 l, suv 500 l. Sig'imning 70% i bo'sh qolishi kerak.
+H Necha litr suv qolishi kerak?
+M Kerakli qoldiqni topish.
+- $800\cdot0,3=240$ l :: Qoladigan suv. :: 70% bo'sh — 30% to'la.
+- $500-240=260$ l :: Ishlatiladigan suv. :: Bor suvdan kerakli qoldiqni ayirdik.
+R C
+C r=500-Rational(800*30,100)
+V Bo'sh joy: $800-240=560=800\cdot0,7$.
+E 500 ning 70% ini hisoblash.
+B $500-0,3\cdot800=260$

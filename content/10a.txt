@@ -1,0 +1,213 @@
+@10a1
+T arifmetik progressiya, yig'indi
+G $S_{100}=750$, $a_2=7$, $a_{99}$ kerak.
+H 2 va 99-hadlar boshidan va oxiridan teng uzoqlikda.
+M $a_1+a_n=a_2+a_{n-1}$.
+- $S_{100}=\frac{a_1+a_{100}}2\cdot100=750\Rightarrow a_1+a_{100}=15$ :: Yig'indi formulasi. :: 50 ta juftlik, har biri 15.
+- $a_2+a_{99}=a_1+a_{100}=15$ :: Teng uzoqlikdagi hadlar yig'indisi teng. :: Biri $d$ ga ortadi, ikkinchisi $d$ ga kamayadi.
+- $a_{99}=15-7=8$ :: Bu savolda so'ralgan kattalikning o'zi. :: $a_1$ va $d$ ni topish shart emas.
+R B
+C s_=solve([x+y-7,50*(2*x+99*y)-750],[x,y]); r=s_[x]+98*s_[y]
+V $50\cdot(7+8)=750$.
+E $a_1+a_{100}$ ni $750:100=7,5$ deb olish.
+B $a_2+a_{99}=15$; $a_{99}=8$
+@10a2
+S Arifmetik progressiyaning to'qqizinchi hadi o'ninchi hadidan 2 marta katta, oltinchi va o'n ikkinchi hadlari yig'indisi esa 8 ga teng. Progressiyaning birinchi hadi va ayirmasini toping.
+O $a_1=20,\ d=-2$::$a_1=2,\ d=-20$::$a_1=-20,\ d=3$::$a_1=10,\ d=-1$
+T arifmetik progressiya, o'rta had
+G $a_9=2a_{10}$, $a_6+a_{12}=8$.
+H 6 va 12 ning o'rtasi 9.
+M O'rta had xossasi.
+- $a_6+a_{12}=2a_9=8\Rightarrow a_9=4$ :: 9 — 6 va 12 ning o'rtasi. :: Teng uzoqlikdagi hadlar yig'indisi o'rta hadning ikki barobari.
+- $a_{10}=2$, $d=a_{10}-a_9=-2$ :: Birinchi shart. :: 4 soni 2 dan 2 marta katta.
+- $a_1=a_9-8d=4+16=20$ :: Birinchi had. :: $a_9=a_1+8d$.
+R A
+C s_=solve([x+8*y-2*(x+9*y),2*x+16*y-8],[x,y]); q=(s_[x],s_[y]); pick={l:q==v for l,v in zip('ABCD',((20,-2),(2,-20),(-20,3),(10,-1)))}
+V $a_6=10$, $a_{12}=-2$, yig'indi 8.
+E $a_9=\frac12a_{10}$ deb teskari yozish.
+B $a_9=4$, $a_{10}=2$; $d=-2$, $a_1=20$
+@10a3
+T arifmetik progressiya, o'rta had
+G $a_3+a_5=8$, $S_7$ kerak.
+H 4-had — 3 va 5 ning, hamda 1..7 ning o'rtasi.
+M $S_7=7a_4$.
+- $a_3+a_5=2a_4=8\Rightarrow a_4=4$ :: O'rta had. :: $a_4-d$ va $a_4+d$ yig'indisi $2a_4$.
+- $S_7=7a_4=28$ :: Toq sondagi hadlar yig'indisi. :: Yetti hadning o'rtachasi — to'rtinchisi.
+R B
+C r=simplify((7*(2*x+6*y)/2).subs(x,solve(2*x+6*y-8,x)[0]))
+V $d=1$ holi: $1+2+3+4+5+6+7=28$; bunda $a_3+a_5=3+5=8$.
+E $S_7=\frac{8\cdot7}2=28$ ni tasodifan emas, $a_1+a_7=8$ ekanini asoslamay yozish.
+B $a_4=4$; $S_7=7\cdot4=28$
+@10a4
+T arifmetik progressiya, indekslar yig'indisi
+G $a_3+a_7+a_{14}+a_{18}=10$, $S_{20}$ kerak.
+H Indekslarni juftlang: $3+18$, $7+14$.
+M $i+j=21$ bo'lsa $a_i+a_j=a_1+a_{20}$.
+- $3+18=7+14=21=1+20$ :: Indekslar yig'indisi bir xil. :: Yig'indi faqat indekslar yig'indisiga bog'liq.
+- $2(a_1+a_{20})=10\Rightarrow a_1+a_{20}=5$ :: Ikki juftlik. :: Har juftlik $a_1+a_{20}$ ga teng.
+- $S_{20}=\frac52\cdot20=50$ :: Topilgan qiymatlarni qo'shdik. :: 10 ta juftlik, har biri 5.
+R C
+C r=simplify((10*(2*x+19*y)).subs(x,solve(4*x+38*y-10,x)[0]))
+V $4a_1+38d=10\Rightarrow2a_1+19d=5$.
+E 10 ni $a_1+a_{20}$ deb olib 100 topish (B variant).
+B $a_1+a_{20}=5$; $S_{20}=50$
+@10a5
+T geometrik progressiya, indekslar
+G $b_1\cdot b_3\cdot b_{11}=8$, $b_2\cdot b_8$ kerak.
+H Hammasini $b_1$ va $q$ orqali yozing.
+M $b_n=b_1q^{n-1}$.
+- $b_1\cdot b_1q^2\cdot b_1q^{10}=b_1^3q^{12}=8$ :: Topilgan qiymatlarni ko'paytirdik. :: Ko'rsatkichlar qo'shiladi.
+- $(b_1q^4)^3=8\Rightarrow b_5=b_1q^4=2$ :: Kub ildiz. :: $q^{12}=(q^4)^3$.
+- $b_2b_8=b_1^2q^8=(b_1q^4)^2=4$ :: Kvadrat. :: $1+7=8$ ko'rsatkich.
+R A
+C b1,q=symbols('b1 q',real=True); w=root(8,3); assert expand((b1*q**4)**3-b1*(b1*q**2)*(b1*q**10))==0 and expand((b1*q**4)**2-(b1*q)*(b1*q**7))==0; r=w**2
+V $q=1,b_1=2$: $2\cdot2\cdot2=8$, $2\cdot2=4$.
+E 8 ni uchdan ikki qismga bo'lish.
+B $b_5^3=8$; $b_5=2$; $b_2b_8=b_5^2=4$
+@10a6
+S O'suvchi geometrik progressiya $a_1,a_2,a_3,\ldots$ quyidagi shartlarni qanoatlantiradi: $$a_3-a_1=3,\quad a_7-a_3=60$$ Progressiyaning dastlabki yettita hadi yig'indisini toping.
+O 127::63::128::254
+T geometrik progressiya, yig'indi
+G O'suvchi, ikki ayirma berilgan. $S_7$ kerak.
+H Ikki tenglamani bo'ling.
+M $a_1$ va $q$ ni topish.
+- $a_1(q^2-1)=3$, $a_1q^2(q^4-1)=60$ :: Hadlarni yozdik. :: $a_7-a_3=a_1q^6-a_1q^2$.
+- $q^2(q^2+1)=20\Rightarrow q^2=4$ :: Bo'ldik. :: $q^4-1=(q^2-1)(q^2+1)$; $4\cdot5=20$.
+- $q=2$, $a_1=1$ :: O'suvchi bo'lgani uchun $q>0$. :: $q=-2$ da ishoralar almashinadi.
+- $S_7=\frac{2^7-1}{2-1}=127$ :: Topilgan qiymatlarni qo'shdik. :: $1+2+4+8+16+32+64$.
+R A
+C s_=[(u,v) for u,v in solve([x*(y**2-1)-3,x*y**2*(y**4-1)-60],[x,y]) if v.is_real and v>0][0]; r=sum(s_[0]*s_[1]**i for i in range(7))
+V $a_3-a_1=4-1=3$, $a_7-a_3=64-4=60$.
+E $2^7=128$ ni belgilash (C variant).
+B $q^2(q^2+1)=20$; $q=2,a_1=1$; $127$
+@10a7
+T geometrik progressiya
+O 2::$\frac12$::$\frac1{16}$::$\frac14$
+G $S_5-S_3=\frac32$, $b_5=4b_3$, $q>0$. $b_4$ kerak.
+H $S_5-S_3$ qaysi hadlar yig'indisi?
+M Maxraj va hadni topish.
+- $S_5-S_3=b_4+b_5=\frac32$ :: Birinchi uch had yo'qoladi. :: Besh haddan uchtasini oldik.
+- $b_5=b_3q^2=4b_3\Rightarrow q=2$ :: $q>0$. :: $-2$ shartga zid.
+- $b_4+2b_4=\frac32\Rightarrow b_4=\frac12$ :: $b_5=b_4q$. :: $3b_4=\frac32$.
+R B
+C r=solve(x+2*x-Rational(3,2),x)[0]
+V $b_1=\frac1{16}$: $\frac1{16},\frac18,\frac14,\frac12,1$; $\frac12+1=\frac32$.
+E $b_1=\frac1{16}$ ni belgilash (C variant).
+B $q=2$; $3b_4=\frac32$; $b_4=\frac12$
+@10a8
+T geometrik progressiya, butun sonlar
+G $k,n,m$ — butun, maxraj $q$ butun, $m-k=39$, progressiya o'suvchi emas.
+H $k(q^2-1)=39$.
+M 39 ning bo'luvchilarini sinash.
+- $m-k=kq^2-k=k(q^2-1)=39$ :: $m=kq^2$. :: Uchinchi had.
+- $q^2-1$ — 39 ning bo'luvchisi: 1, 3, 13, 39 dan faqat 3 mos, $q=\pm2$, $k=13$ :: $q^2=4$. :: $q^2$ to'liq kvadrat bo'lishi kerak: 2, 14, 40 yaramaydi. $q^2-1=-1$ da ($q=0$) progressiya bo'lmaydi.
+- O'suvchi emas: $q=-2$: $13, -26, 52$ :: $q=2$ da $13,26,52$ — o'suvchi. :: Ishoralar almashinadi.
+- $13-26+52=39$ :: Topilgan qiymatlarni qo'shdik. :: Uch hadni qo'shdik.
+R C
+C S={p*(1+w+w*w) for p in range(-60,61) for w in range(-12,13) if p and w and p*w*w-p==39 and not(p<p*w<p*w*w)}; assert len(S)==1; r=S.pop()
+V $52-13=39$.
+E $q=2$ ni olib 91 topish yoki shartni o'qimaslik.
+B $k(q^2-1)=39$; $q=-2,k=13$; $39$
+@10a9
+S Shunday $a_n$ arifmetik progressiya va $b_n$ geometrik progressiya berilganki, $a_1=b_1$, $a_4=b_3$, $a_2\cdot a_3-b_2^2=8$. Arifmetik progressiyaning ayirmasini toping.
+O 2 yoki $-2$::faqat 2::8 yoki $-8$::4 yoki $-4$
+T arifmetik va geometrik progressiya
+G $a_1=b_1$, $a_4=b_3$, $a_2a_3-b_2^2=8$. $d$ kerak.
+H $b_2^2=b_1b_3$.
+M Hammasini $a_1$ va $d$ orqali yozish.
+- $b_2^2=b_1b_3=a_1a_4=a_1(a_1+3d)$ :: Geometrik progressiya xossasi. :: O'rta had kvadrati qo'shnilar ko'paytmasiga teng.
+- $(a_1+d)(a_1+2d)-a_1^2-3a_1d=2d^2$ :: $a_1$ yo'qoladi. :: $a_1^2+3a_1d+2d^2$ dan ayirdik.
+- $2d^2=8\Rightarrow d=\pm2$ :: Ikki ildiz. :: $d^2=4$, manfiysi ham mumkin.
+R A
+C S=set(solve(expand((a+x)*(a+2*x)-a*(a+3*x))-8,x)); pick={'A':S=={2,-2},'B':S=={2},'C':S=={8,-8},'D':S=={4,-4}}
+V $d=2,a_1=2$: 2,4,6,8; $b$: 2,4,8 — $4\cdot6-16=8$. $d=-2,a_1=8$: 8,6,4,2; $b$: 8,4,2 — $6\cdot4-16=8$.
+E Manfiy ildizni tashlab yuborish.
+B $2d^2=8$; $d=\pm2$
+@10a10
+T arifmetik progressiya, o'rta had
+G $337<S_{15}<393$, $a_8$ 4 ga bo'linadi, hadlar natural.
+H $S_{15}=15a_8$.
+M O'rta had xossasi va tengsizlik.
+- $S_{15}=15a_8$ :: 8 — 15 hadning o'rtasi. :: $a_1+a_{15}=2a_8$.
+- $337<15a_8<393\Rightarrow22,4<a_8<26,2$ :: 15 ga bo'ldik. :: $337:15\approx22,47$, $393:15=26,2$.
+- $a_8\in\{23, 24, 25, 26\}$, 4 ga bo'linadigani 24 :: Yagona. :: 23, 25 toq; $26=4\cdot6+2$.
+R A
+C S=[v for v in range(1,100) if 337<15*v<393 and v%4==0]; assert len(S)==1; r=S[0]
+V $15\cdot24=360$ — oraliqda.
+E 20 yoki 28 ni tekshirmasdan tanlash: $300$ va $420$ oraliqdan tashqarida.
+B $15a_8\in(337;393)$; $a_8=24$
+@10a11
+O faqat 3::0 yoki 1::faqat 0::0 yoki 3
+T arifmetik progressiya, kvadrat tenglama
+G $(a_3+a_4)^2=a_2+a_5$. $S_6$ kerak.
+H $3+4=2+5=1+6$.
+M Bir xil yig'indini belgilash.
+- $a_3+a_4=a_2+a_5=a_1+a_6=s$ :: Indekslar yig'indisi 7. :: Teng uzoqlikdagi hadlar.
+- $s^2=s\Rightarrow s=0$ yoki $s=1$ :: Shart. :: $s(s-1)=0$; $s$ ga qisqartirib yubormaslik kerak.
+- $S_6=3s$: 0 yoki 3 :: Uch juftlik. :: $\frac{a_1+a_6}2\cdot6$.
+R D
+C S={3*v for v in solve(x**2-x,x)}; pick={'A':S=={3},'B':S=={0,1},'C':S=={0},'D':S=={0,3}}
+V $d=0$, $a=\frac12$: $s=1$, $S_6=3$; $a=0$: $S_6=0$.
+E $s=0$ ildizni yo'qotish (A variant) yoki $s$ ning o'zini yig'indi deb olish (B variant).
+B $s^2=s$; $S_6=3s$: 0 yoki 3
+@10a12
+S $a_1,a_2,a_3$ sonlari arifmetik progressiyani, $a_1-1,\ a_2+1,\ a_3+15$ sonlari esa geometrik progressiyani tashkil qiladi. Agar $a_1+a_2+a_3=24$ bo'lsa, $a_1$ ni toping.
+O 4 yoki 28::faqat 4::4 yoki 20::8 yoki 28
+T arifmetik va geometrik progressiya
+G Uch son arifmetik progressiya, o'zgartirilgani geometrik progressiya, yig'indi 24.
+H $a_2$ ni yig'indidan toping.
+M O'rta had xossalari.
+- $3a_2=24\Rightarrow a_2=8$, $a_1=8-d$, $a_3=8+d$ :: Arifmetik progressiya. :: Yig'indi o'rta hadning uch barobari.
+- $(7-d)(23+d)=9^2=81$ :: Geometrik progressiya: o'rta had kvadrati. :: $a_1-1=7-d$, $a_3+15=23+d$, $a_2+1=9$.
+- $d^2+16d-80=0\Rightarrow d=4$ yoki $d=-20$ :: Kvadrat tenglama. :: $161-16d-d^2=81$; $4\cdot(-20)=-80$.
+- $a_1=4$ yoki $a_1=28$ :: Ikki javob. :: $8-4$ va $8+20$.
+R A
+C S={8-v for v in solve((7-x)*(23+x)-81,x)}; pick={'A':S=={4,28},'B':S=={4},'C':S=={4,20},'D':S=={8,28}}
+V $4,8,12\to3,9,27$; $28,8,-12\to27,9,3$ — ikkalasi geometrik.
+E Kamayuvchi holatni tashlab, faqat 4 ni olish.
+B $a_2=8$; $(7-d)(23+d)=81$; $a_1=4$ yoki 28
+@10a13
+S Cheksiz kamayuvchi geometrik progressiya $b_n=\frac18$ hadga ega. $b_n$ dan oldingi hadlar yig'indisining $b_n$ dan keyingi hadlar yig'indisiga nisbati 14 ga teng. Agar butun progressiya yig'indisi 2 ga teng bo'lsa, $n$ ni toping.
+O 5::8::4::3
+T cheksiz kamayuvchi geometrik progressiya
+G $S=2$, $b_n=\frac18$, oldingilar : keyingilar = 14.
+H Butun yig'indi = oldingi + $b_n$ + keyingi.
+M Qismlarga ajratish.
+- Keyingilar $x$, oldingilar $14x$: $14x+\frac18+x=2\Rightarrow x=\frac18$ :: Yig'indini uch qismga bo'ldik. :: $15x=\frac{15}8$.
+- $\frac{b_nq}{1-q}=\frac18\Rightarrow\frac q{1-q}=1\Rightarrow q=\frac12$ :: Keyingi hadlar ham progressiya. :: Birinchi hadi $b_nq$.
+- $\frac{b_1}{1-\frac12}=2\Rightarrow b_1=1$ :: Butun yig'indi. :: $2b_1=2$.
+- $\frac1{2^{n-1}}=\frac18\Rightarrow n=4$ :: Bu savolda so'ralgan kattalikning o'zi. :: $1,\frac12,\frac14,\frac18$.
+R C
+C X=(2-Rational(1,8))/15; q=solve(Rational(1,8)*x/(1-x)-X,x)[0]; b1=2*(1-q); r=1+log(Rational(1,8)/b1)/log(q); r=simplify(r)
+V Oldingilar: $1+\frac12+\frac14=\frac74$; $\frac74:\frac18=14$.
+E $n-1=3$ ni $n$ deb olish (D variant).
+B $x=\frac18$; $q=\frac12$; $b_1=1$; $n=4$
+@10a14
+T cheksiz kamayuvchi geometrik progressiya
+O 2 marta::3 marta::4 marta::1,5 marta
+G $S=4b_2$, hadlar musbat. $\frac{b_1}{b_2}$ kerak.
+H $S=\frac{b_1}{1-q}$, $b_2=b_1q$.
+M $q$ ga nisbatan tenglama.
+- $\frac{b_1}{1-q}=4b_1q\Rightarrow4q(1-q)=1$ :: $b_1$ ga qisqartirdik. :: $b_1>0$, bo'lish mumkin.
+- $4q^2-4q+1=0\Rightarrow(2q-1)^2=0\Rightarrow q=\frac12$ :: To'liq kvadrat. :: Yagona ildiz.
+- $\frac{b_1}{b_2}=\frac1q=2$ :: Ikkinchi had 2 marta kichik. :: $b_2=b_1\cdot\frac12$.
+R A
+C q=solve(4*x*(1-x)-1,x); assert len(q)==1; r=1/q[0]
+V $1+\frac12+\frac14+\ldots=2=4\cdot\frac12$.
+E 4 ni to'g'ridan-to'g'ri javob deb olish (C variant).
+B $(2q-1)^2=0$; $q=\frac12$; 2 marta
+@10a15
+S Agar $b_1,b_2,\ldots$ geometrik progressiya bo'lsa, $\log(b_1\cdot b_2\cdots b_{60})$ ifodaning $b_{11}\cdot b_{50}$ asosiga nisbatan qanday qiymatlar qabul qilishi mumkinligini toping.
+O 15::30::60::10
+T geometrik progressiya, logarifm
+G $\log_{b_{11}b_{50}}(b_1b_2\cdots b_{60})$ qiymati kerak. (Asos musbat va 1 dan farqli.)
+H $11+50=61=1+60$.
+M Teng uzoqlikdagi hadlar ko'paytmasi.
+- $b_1b_{60}=b_2b_{59}=\ldots=b_{11}b_{50}$ :: Indekslar yig'indisi 61. :: $b_ib_j=b_1^2q^{i+j-2}$ faqat $i+j$ ga bog'liq.
+- $b_1b_2\cdots b_{60}=(b_{11}b_{50})^{30}$ :: 60 had — 30 juftlik. :: Har juftlik ko'paytmasi bir xil.
+- $\log_A A^{30}=30$ :: Bu savolda so'ralgan kattalikning o'zi. :: Logarifm ta'rifi: $A$ ni 30-darajaga ko'tardik.
+R B
+C e=(sum(range(60)),60); c2=(10+49,2); assert Rational(e[1],c2[1])==Rational(e[0],c2[0]); r=Rational(e[1],c2[1])
+V Ko'rsatkichlar: $q^{0+1+\ldots+59}=q^{1770}$, $q^{10+49}=q^{59}$; $1770:59=30$, $60:2=30$.
+E Juftliklar sonini 60 deb olish (C variant).
+B $(b_{11}b_{50})^{30}$; $\log=30$

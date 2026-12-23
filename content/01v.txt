@@ -1,0 +1,458 @@
+@1v1
+S $x,y$ va $z$ musbat butun sonlar bo'lib, $$x+\frac2{y+\frac1z}=3\frac4{15}$$ shartni qanoatlantiradi. $x+y+z$ ning qiymatini toping.
+O 10::11::12::13
+T zanjir kasr, natural sonlar
+G $x,y,z$ — natural sonlar. Tenglikning butun va kasr qismlaridan ularni birma-bir ajratamiz.
+H Avval $x=3$ ni sinang: qolgan qism $\frac4{15}$ ga teng bo'ladi.
+M Zanjir kasrni "ag'darib" butun qismini ajratish.
+- $x=3$, $\frac2{y+\frac1z}=\frac4{15}$ :: Butun qism 3 ni $x$ ga berdik. $x\ge4$ bo'lolmaydi, chunki chap tomon katta bo'lib ketadi. :: Ikkinchi qo'shiluvchi musbat, demak $x<3\frac4{15}$.
+- $y+\frac1z=2:\frac4{15}=\frac{15}2=7\frac12$ :: Kasr maxrajini topdik. :: $\frac2A=\frac4{15}$ bo'lsa, $A=\frac{2\cdot15}4$.
+- $y=7$, $z=2$ :: $z\ge2$ da $\frac1z$ — to'g'ri kasr, shuning uchun u $\frac12$ ga teng. $z=1$ bo'lsa $\frac1z$ butun, yig'indi yarimli chiqmaydi. :: 7,5 ni "butun + bitta ulush" ko'rinishida yozish yagona: $7+\frac12$.
+- $x=2$: $y+\frac1z=\frac{30}{19}$; $x=1$: $y+\frac1z=\frac{15}{17}$ :: Bu hollar yaramaydi: $\frac{11}{19}$ ning surati 1 emas, $\frac{15}{17}<1$ esa $y\ge1$ ga zid. :: Yechim yagona ekanini shu tekshiruv ko'rsatadi.
+- $3+7+2=12$ :: So'ralgan yig'indi. :: Uchala qiymatni qo'shamiz.
+R C
+C S={p+q+w for p in range(1,4) for q in range(1,60) for w in range(1,60) if p+F(2)/(q+F(1,w))==F(49,15)}; assert len(S)==1; r=S.pop()
+V $7+\frac12=\frac{15}2$, $2:\frac{15}2=\frac4{15}$, $3+\frac4{15}=3\frac4{15}$.
+E $\frac4{15}$ ni ag'darganda suratdagi 2 ni unutib, $y+\frac1z=\frac{15}4$ deb yozish.
+B $x=3$; $y+\frac1z=\frac{15}2=7+\frac12$; $3+7+2=12$
+@1v2
+S $x$ ni toping. $$\frac{\left(4-3,5\left(2\frac17-1\frac15\right)\right):0,16}x=\frac{3\frac27-\frac3{14}:\frac16}{41\frac{23}{84}-40\frac{49}{60}}$$
+O 3::2::1::0.5
+T proporsiya, aralash son
+G Proporsiyada bitta noma'lum bor — chap kasrning maxraji $x$.
+H O'ng tomonni hisoblang, keyin chap suratni unga bo'ling.
+M Har qismni sonli hisoblab, $x=\frac{\text{chap surat}}{\text{o'ng kasr}}$.
+- $\frac{15}7-\frac65=\frac{33}{35}$, $3,5\cdot\frac{33}{35}=3,3$ :: Ichki qavs va ko'paytma. :: $\frac{75-42}{35}$; 35 ning o'ndan biri 3,5, shuning uchun $33:10$.
+- $(4-3,3):0,16=0,7:0,16=4,375$ :: Chap surat. :: $70:16=\frac{35}8$.
+- $\frac{23}7-\frac3{14}\cdot6=\frac{23}7-\frac97=2$ :: O'ng surat: avval bo'lish, keyin ayirish. :: $\frac{18}{14}=\frac97$.
+- $41\frac{23}{84}-40\frac{49}{60}=1+\frac{115-343}{420}=\frac{192}{420}=\frac{16}{35}$ :: O'ng maxraj, umumiy maxraj 420. :: Kasr qismi yetmagani uchun 1 butundan qarz olamiz: $420+115-343=192$.
+- $2:\frac{16}{35}=\frac{35}8$, $x=\frac{35}8:\frac{35}8=1$ :: Ikki tomonda bir xil son, demak $x=1$. :: $\frac Ax=A$ faqat $x=1$ da to'g'ri.
+R C
+C p=tex(r'\left(4-3,5\left(2\frac17-1\frac15\right)\right):0,16'); q=tex(r'\frac{3\frac27-\frac3{14}:\frac16}{41\frac{23}{84}-40\frac{49}{60}}'); r=p/q
+V $x=1$ da chap tomon $4,375$, o'ng tomon $\frac{35}8=4,375$.
+E $3\frac27-\frac3{14}$ ni oldin ayirib, keyin $\frac16$ ga bo'lish.
+B $\frac{0,7:0,16}x=\frac{2}{16/35}$; $\frac{4,375}x=4,375$; $x=1$
+@1v3
+S Ifodani hisoblang. $$\lg\sqrt5+\lg\sqrt2-\lg(0,1)$$
+O $-\frac12$::0::$\frac12$::$\frac32$
+T o'nli logarifm, logarifm xossalari
+G Asosi 10 bo'lgan uchta logarifm. Son qiymati kerak.
+H Birinchi ikki logarifmni bitta logarifmga birlashtiring.
+M $\lg a+\lg b=\lg ab$ va $\lg10^k=k$.
+- $\lg\sqrt5+\lg\sqrt2=\lg\sqrt{10}=\frac12$ :: Yig'indi ko'paytmaning logarifmiga aylanadi. :: $\sqrt{10}=10^{\frac12}$ — 10 ni yarim darajaga ko'targanmiz.
+- $\lg(0,1)=\lg10^{-1}=-1$ :: 0,1 — 10 ning $-1$ darajasi. :: $\frac1{10}=10^{-1}$.
+- $\frac12-(-1)=\frac32$ :: Manfiy sonni ayirish — qo'shish. :: Qarzni ayirsak, boylik oshadi: $0,5+1$.
+R D
+V Bitta logarifmda: $\lg\frac{\sqrt{10}}{0,1}=\lg10^{\frac32}=\frac32$.
+E $-\lg0,1$ da ikki minusni bitta deb olib $-\frac12$ chiqarish (A variant).
+B $\lg\sqrt{10}-\lg10^{-1}=\frac12+1=\frac32$
+@1v4
+S Hisoblang. $$\tg\frac{17\pi}6\cdot\sin\left(3\arctg\sqrt3+2\arccos\frac12\right)$$
+O 1::$\frac12$::$\sqrt3$::$\sqrt2$
+T keltirish formulasi, teskari trigonometrik funksiya
+G Tangens va sinus ko'paytmasi. Burchaklarni sodda ko'rinishga keltiramiz.
+H $\arctg\sqrt3$ va $\arccos\frac12$ bir xil burchak.
+M Davriylik va jadval qiymatlari.
+- $\tg\frac{17\pi}6=\tg\left(3\pi-\frac\pi6\right)=-\tg\frac\pi6=-\frac{\sqrt3}3$ :: Tangens davri $\pi$, $3\pi$ ni tashlaymiz. :: Uch marta yarim aylansak, tangens o'zgarmaydi; tangens toq funksiya.
+- $3\cdot\frac\pi3+2\cdot\frac\pi3=\frac{5\pi}3$ :: Ikkala arkfunksiya $\frac\pi3$ ga teng. :: $\tg60^\circ=\sqrt3$, $\cos60^\circ=\frac12$.
+- $\sin\frac{5\pi}3=-\frac{\sqrt3}2$ :: To'rtinchi chorak, sinus manfiy. :: $300^\circ=360^\circ-60^\circ$.
+- $\left(-\frac{\sqrt3}3\right)\cdot\left(-\frac{\sqrt3}2\right)=\frac12$ :: Minuslar musbat natija beradi. :: $\sqrt3\cdot\sqrt3=3$, $\frac36=\frac12$.
+R B
+V Taqriban: $(-0,57735)\cdot(-0,86603)=0,5$.
+E Ikki ko'paytuvchidan birining ishorasini yo'qotish — variantlarda $-\frac12$ yo'qligi ham buni ko'rsatadi.
+B $-\frac{\sqrt3}3\cdot\sin300^\circ=-\frac{\sqrt3}3\cdot\left(-\frac{\sqrt3}2\right)=\frac12$
+@1v5
+S Hisoblang. $$\frac{\cos^237^\circ-\sin^223^\circ}{\cos194^\circ}$$
+O $-0,5$::1,5::$\frac{5\sqrt3}3$::$-\frac{2\sqrt3}3$
+T darajani pasaytirish, yig'indini ko'paytmaga keltirish
+G Suratda har xil burchaklar kvadratlarining ayirmasi, maxrajda $194^\circ$ kosinusi.
+H Kvadratlarni ikkilangan burchak orqali yozing.
+M $\cos^2\alpha=\frac{1+\cos2\alpha}2$, $\sin^2\beta=\frac{1-\cos2\beta}2$.
+- $\cos^237^\circ-\sin^223^\circ=\frac{\cos74^\circ+\cos46^\circ}2$ :: $\frac{1+\cos74^\circ}2-\frac{1-\cos46^\circ}2$ da 1 lar yo'qoladi. :: Ikkilangan burchakka o'tsak, kvadrat yo'qoladi va qo'shish formulasi ishlaydi.
+- $\frac{\cos74^\circ+\cos46^\circ}2=\cos60^\circ\cos14^\circ=\frac12\cos14^\circ$ :: Kosinuslar yig'indisi ko'paytmaga aylanadi. :: Yarim yig'indi $\frac{74+46}2=60$, yarim ayirma $\frac{74-46}2=14$.
+- $\cos194^\circ=\cos(180^\circ+14^\circ)=-\cos14^\circ$ :: Maxrajda ham $\cos14^\circ$ paydo bo'ldi. :: $180^\circ$ ga burilganda nuqta qarama-qarshi tomonga o'tadi.
+- $\frac{\frac12\cos14^\circ}{-\cos14^\circ}=-0,5$ :: Qisqartiramiz. :: $\cos14^\circ\ne0$, bo'lish mumkin.
+R A
+V Taqriban: $\frac{0,6378-0,1527}{-0,9703}=-0,5$.
+E $\cos^237^\circ-\sin^223^\circ$ ni $\cos^2\alpha-\sin^2\alpha$ kabi bitta burchak formulasi bilan yechish.
+B $\frac{\cos60^\circ\cos14^\circ}{-\cos14^\circ}=-\frac12$
+@1v6
+S Hisoblang. $$\cos\left(\frac{10\pi}9\right)-2\cos\left(\frac{10\pi}9\right)\cos\left(\frac{20\pi}9\right)$$
+O 1::0,5::$-1,75$::$-0,5$
+T ko'paytmani yig'indiga keltirish
+G $\alpha=\frac{10\pi}9$ deb olsak, ifoda $\cos\alpha-2\cos\alpha\cos2\alpha$.
+H $2\cos A\cos B$ ni yig'indiga aylantiring.
+M $2\cos A\cos B=\cos(A+B)+\cos(A-B)$.
+- $2\cos\alpha\cos2\alpha=\cos3\alpha+\cos\alpha$ :: Ko'paytma yig'indiga o'tdi. :: $\cos(\alpha-2\alpha)=\cos(-\alpha)=\cos\alpha$, kosinus juft.
+- $\cos\alpha-\cos3\alpha-\cos\alpha=-\cos3\alpha$ :: $\cos\alpha$ lar qisqardi. :: Shuning uchun noqulay burchak yo'qoladi.
+- $3\alpha=\frac{10\pi}3$, $\cos\frac{10\pi}3=\cos\frac{4\pi}3=-\frac12$ :: $2\pi=\frac{6\pi}3$ ni tashladik. :: $\frac{4\pi}3=240^\circ$ — uchinchi chorak.
+- $-\left(-\frac12\right)=0,5$ :: Oldidagi minusni unutmaymiz. :: Ikki minus — plus.
+R B
+V Taqriban: $-0,9397+2\cdot0,9397\cdot0,7660=0,5$.
+E Oxirida $\cos3\alpha$ ning o'zini javob deb, $-0,5$ ni tanlash.
+B $\cos\alpha-(\cos3\alpha+\cos\alpha)=-\cos\frac{10\pi}3=\frac12$
+@1v7
+S Hisoblang: $$\frac{\sqrt{21+8\sqrt5}}{4+\sqrt5}\cdot\sqrt{9-4\sqrt5}$$
+O $\sqrt5-2$::$\sqrt5$::2::$4\sqrt5$
+T murakkab ildiz, modul
+G Ikki murakkab ildizni to'liq kvadrat qilib ochamiz.
+H Maxrajdagi $4+\sqrt5$ ni kvadratga ko'tarib ko'ring.
+M $\sqrt{a^2\pm2ab+b^2}=|a\pm b|$.
+- $21+8\sqrt5=(4+\sqrt5)^2$ :: $16+5=21$, $2\cdot4\cdot\sqrt5=8\sqrt5$. :: $a^2+b^2=21$ va $ab=4\sqrt5$ — 4 va $\sqrt5$ mos.
+- $\frac{4+\sqrt5}{4+\sqrt5}=1$ :: Birinchi ko'paytuvchi 1. :: Surat va maxraj aynan teng.
+- $9-4\sqrt5=(\sqrt5-2)^2$, $\sqrt{(2-\sqrt5)^2}=|2-\sqrt5|=\sqrt5-2$ :: Ildiz manfiy bo'lmaydi, katta sondan kichigini ayiramiz. :: $\sqrt5\approx2,236>2$.
+R A
+V Taqriban: $\sqrt{9-8,9443}=0,2360$; $\sqrt5-2=0,2361$.
+E $2-\sqrt5$ (manfiy son) deb yozish. Modul shuni oldini oladi.
+B $\frac{4+\sqrt5}{4+\sqrt5}\cdot|2-\sqrt5|=\sqrt5-2$
+@1v8
+S Ifodasini hisoblang. $$\log_4\sqrt2+\log_{\frac13}3-\log_5\sqrt5$$
+O $-\frac18$::$-\frac54$::0::$\frac12$
+T logarifm ta'rifi, kasr daraja
+G Uch logarifmning har biri alohida son.
+H "Asosni qaysi darajaga ko'tarsak son chiqadi?" deb so'rang.
+M Logarifm ta'rifi va $\log_{a^k}b^m=\frac mk\log_ab$.
+- $\log_4\sqrt2=\log_{2^2}2^{\frac12}=\frac14$ :: Ko'rsatkichlarni bo'lamiz: $\frac12:2$. :: $4^{\frac14}=\sqrt{\sqrt4}=\sqrt2$.
+- $\log_{\frac13}3=-1$ :: Teskari songa o'tish uchun $-1$ daraja kerak. :: $\left(\frac13\right)^{-1}=3$.
+- $\log_5\sqrt5=\frac12$ :: Kvadrat ildiz — yarim daraja. :: $5^{\frac12}=\sqrt5$.
+- $\frac14-1-\frac12=-\frac54$ :: Ishoralarga ehtiyot bo'lamiz. :: Choraklarda: $1-4-2=-5$.
+R B
+V O'nlida: $0,25-1-0,5=-1,25$.
+E $\log_4\sqrt2=\frac12:\frac12$ yoki $\frac12\cdot2=1$ deb olish: asos darajasi maxrajga tushadi.
+B $\frac14-1-\frac12=-\frac54$
+@1v9
+S Hisoblang: $$\frac{(0,6)^0-(0,1)^{-1}}{\left(\frac3{2^3}\right)^{-1}\cdot\left(\frac32\right)^3+\left(-\frac13\right)^{-1}}$$
+O $-2$::2::$-1,5$::1,5
+T manfiy daraja, nolinchi daraja
+G Surat va maxrajda manfiy darajalar bor.
+H Manfiy daraja — kasrni ag'darish.
+M $a^0=1$, $a^{-1}=\frac1a$.
+- $(0,6)^0-(0,1)^{-1}=1-10=-9$ :: Surat. :: $0,1=\frac1{10}$, uning teskarisi 10.
+- $\left(\frac38\right)^{-1}\cdot\left(\frac32\right)^3=\frac83\cdot\frac{27}8=9$ :: Maxrajdagi ko'paytma, 8 lar qisqaradi. :: $\frac{27}3=9$.
+- $\left(-\frac13\right)^{-1}=-3$, $9-3=6$ :: Ag'darishda ishora saqlanadi. :: $-\frac13\cdot(-3)=1$ — teskari sonlar.
+- $\frac{-9}6=-1,5$ :: Bo'lamiz. :: 9 ning 6 ga nisbati bir yarim, ishora minus.
+R C
+V $-1,5\cdot6=-9$ — suratga teng.
+E $\left(-\frac13\right)^{-1}=3$ deb olish: u holda maxraj 12, javob $-0,75$ bo'lib qoladi.
+B $\frac{1-10}{9-3}=-1,5$
+@1v10
+S Hisoblang: $$\left(6-4\cdot\left(\frac5{16}\right)^0\right)^{-2}+\left(\frac23\right)^{-1}-\frac34$$
+O 10::1::5::100
+T manfiy daraja, amallar tartibi
+G Uch had: qavsli daraja, teskari kasr va $\frac34$.
+H $\left(\frac5{16}\right)^0$ — juda sodda son.
+M Avval ichki daraja, keyin ko'paytirish, ayirish va tashqi daraja.
+- $6-4\cdot1=2$ :: Nolinchi daraja 1; ko'paytirish ayirishdan oldin. :: $6-4$ ni oldin ayirib bo'lmaydi, chunki 4 qavsli songa ko'paytirilgan.
+- $2^{-2}=\frac14$, $\left(\frac23\right)^{-1}=\frac32$ :: Manfiy darajalarni teskari son qilamiz. :: $2^{-2}=\frac1{2^2}$.
+- $\frac14+\frac32-\frac34=\frac{1+6-3}4=1$ :: Umumiy maxraj 4. :: 1 chorak + 6 chorak − 3 chorak = 4 chorak.
+R B
+V $0,25+1,5-0,75=1$.
+E $2^{-2}=-4$ deb hisoblash.
+B $2^{-2}+\frac32-\frac34=1$
+@1v11
+S Hisoblang: $$\left(\sqrt{\left(\sqrt5-\frac52\right)^2}-\sqrt[3]{\left(\frac32-\sqrt5\right)^3}\right)^{1/2}-\sqrt2\sin\frac{7\pi}4$$
+O 4::2::3::0
+T modul, juft va toq darajali ildiz
+G Kvadrat ildiz va kub ildiz yonma-yon — ularning qoidasi har xil.
+H $\sqrt{u^2}=|u|$, lekin $\sqrt[3]{u^3}=u$.
+M Ildizlarni modul qoidasi bilan ochish.
+- $\sqrt{\left(\sqrt5-2,5\right)^2}=2,5-\sqrt5$ :: $\sqrt5<2,5$, shuning uchun modul ishorani almashtiradi. :: $\sqrt5\approx2,24$; $2,24-2,5$ manfiy, modul uni musbat qiladi.
+- $\sqrt[3]{\left(1,5-\sqrt5\right)^3}=1,5-\sqrt5$ :: Kub ildiz ishorani saqlaydi. :: $\sqrt[3]{-8}=-2$ — manfiy natija mumkin.
+- $(2,5-\sqrt5)-(1,5-\sqrt5)=1$, $1^{1/2}=1$ :: Ildizlar qisqaradi. :: Minus qavs ichidagi ikkala ishorani almashtiradi: $-1,5+\sqrt5$.
+- $-\sqrt2\cdot\left(-\frac{\sqrt2}2\right)=1$, $1+1=2$ :: $\sin315^\circ=-\frac{\sqrt2}2$. :: $\sqrt2\cdot\sqrt2=2$, $\frac22=1$.
+R B
+V Taqriban: $\sqrt{0,2639+0,7361}+1=2$.
+E Birinchi ildizdan modulsiz $\sqrt5-2,5$ ni chiqarish.
+B $\sqrt{(2,5-\sqrt5)-(1,5-\sqrt5)}+1=2$
+@1v12
+S Hisoblang: $$\left(7^{\frac13}\cdot3^{-\log_{27}7}\cdot\tg\frac{5\pi}3+3^{\frac12}+2\right)^{1/2}\cdot\cos\frac{7\pi}4$$
+O 2::7::49::1
+T asosiy logarifmik ayniyat, trigonometriya
+G Qavs ichida logarifmli daraja va tangens, tashqarida kosinus.
+H $\log_{27}7=\frac13\log_37$.
+M $a^{\log_ab}=b$ ayniyati.
+- $3^{-\log_{27}7}=3^{-\frac13\log_37}=7^{-\frac13}$ :: $27=3^3$, asosdagi 3-daraja maxrajga tushadi. :: $3^{\log_37}=7$, uni $-\frac13$ darajaga ko'taramiz.
+- $7^{\frac13}\cdot7^{-\frac13}=7^0=1$ :: Ikki ko'paytuvchi bir-birini yo'q qiladi. :: Ko'rsatkichlar yig'indisi nol.
+- $\tg\frac{5\pi}3=-\sqrt3$, $-\sqrt3+\sqrt3+2=2$ :: Qavs ichi 2 ga teng. :: $300^\circ$ — to'rtinchi chorak, tangens manfiy.
+- $\sqrt2\cdot\cos\frac{7\pi}4=\sqrt2\cdot\frac{\sqrt2}2=1$ :: $315^\circ$ da kosinus musbat. :: To'rtinchi chorakda $x$ koordinata musbat.
+R D
+V Taqriban: $1,9129\cdot0,5228=1$; $\sqrt{-1,732+1,732+2}\cdot0,7071=1$.
+E Tangens ishorasini yo'qotib, qavs ichida $2\sqrt3+2$ hosil qilish.
+B $(1\cdot(-\sqrt3)+\sqrt3+2)^{1/2}\cdot\frac{\sqrt2}2=1$
+@1v13
+S $x^3=y^4$ bo'lsa, $\log_xy+\log_yx$ ifodasining qiymatini toping.
+O $\frac{13}{12}$::$\frac7{12}$::$\frac{25}{12}$::$\frac16$
+T logarifm, o'zaro teskari logarifmlar
+G $x$ va $y$ darajalari orqali bog'langan. ($x,y>0$, 1 dan farqli.)
+H $y$ ni $x$ ning darajasi qilib yozing.
+M $y=x^p$ bo'lsa $\log_xy=p$, $\log_yx=\frac1p$.
+- $y^4=x^3\Rightarrow y=x^{\frac34}$ :: To'rtinchi darajali ildiz oldik. :: Musbat sonlarda bu amal bir qiymatli.
+- $\log_xy=\frac34$ :: Ta'rif bo'yicha: $x$ ni $\frac34$ darajaga ko'tarsak $y$. :: Misol: $x=16,y=8$: $16^3=8^4=4096$ va $\log_{16}8=\frac34$.
+- $\log_yx=\frac43$ :: Asos va son o'rin almashsa, logarifm teskarisiga aylanadi. :: $\log_ab\cdot\log_ba=1$.
+- $\frac34+\frac43=\frac{9+16}{12}=\frac{25}{12}$ :: Umumiy maxraj 12. :: $3\cdot3=9$, $4\cdot4=16$.
+R C
+C q=symbols('q',positive=True); X,Y=16,8; assert X**3==Y**4; r=simplify(log(Integer(Y),X)+log(Integer(X),Y))
+V $x=16$, $y=8$ da $\frac34+\frac43=\frac{25}{12}$. Umumiy hol $y=x^{3/4}$ dan kelib chiqadi.
+E $\log_xy$ ni $\frac43$ deb olish yig'indiga ta'sir qilmaydi, ammo ayirma so'ralsa xato bo'ladi.
+B $y=x^{3/4}$; $\frac34+\frac43=\frac{25}{12}$
+@1v14
+S Hisoblang. $$\sqrt{13+30\sqrt{2+\sqrt{9+4\sqrt2}}}$$
+O $5+2\sqrt2$::$3+5\sqrt2$::$5+2\sqrt3$::$5+3\sqrt2$
+T ichma-ich ildiz, to'liq kvadrat
+G Uch qavatli ildiz, eng ichkaridan boshlaymiz.
+H $9+4\sqrt2$: $a^2+b^2=9$, $ab=2\sqrt2$.
+M Har qavatda yig'indi kvadratini ajratish.
+- $9+4\sqrt2=(2\sqrt2+1)^2$ :: $8+1=9$, $2\cdot2\sqrt2\cdot1=4\sqrt2$. :: $4\sqrt2$ ni 2 ga bo'lsak $ab=2\sqrt2$.
+- $2+2\sqrt2+1=3+2\sqrt2=(1+\sqrt2)^2$ :: O'rtadagi ildiz ham ochiladi va $1+\sqrt2$ beradi. :: $1+2=3$, $1\cdot\sqrt2=\sqrt2$.
+- $13+30(1+\sqrt2)=43+30\sqrt2$ :: Qavsni ochamiz. :: $30\cdot1=30$, $13+30=43$.
+- $43+30\sqrt2=(5+3\sqrt2)^2$ :: $25+18=43$, $2\cdot5\cdot3\sqrt2=30\sqrt2$. :: $ab=15\sqrt2$: 5 va $3\sqrt2$ ni sinaymiz, kvadratlari yig'indisi mos.
+R D
+V Taqriban: $\sqrt{13+30\cdot2,41421}=\sqrt{85,4264}=9,2426$; $5+3\cdot1,41421=9,2426$.
+E $43+30\sqrt2$ uchun $3+5\sqrt2$ ni olish: $ab=15\sqrt2$ to'g'ri, ammo $9+50=59\ne43$.
+B $\sqrt{43+30\sqrt2}=5+3\sqrt2$
+@1v15
+S Hisoblang. $$20\sqrt{245}-\sqrt5+\sqrt{125}-2,5\sqrt{180}+\sqrt{(x^2-2)^2}-\sqrt[4]{(2-x^2)^4}$$
+O $29\sqrt5$::$129\sqrt5$::$109\sqrt5$::$19\sqrt5$
+T ildizdan chiqarish, modul
+G To'rtta sonli ildiz va $x$ li ikki had bor.
+H Hamma sonni $\sqrt5$ orqali yozing, $x$ li hadlarni solishtiring.
+M $\sqrt{a^2b}=a\sqrt b$ va $\sqrt{u^2}=|u|$.
+- $20\sqrt{245}=140\sqrt5$, $\sqrt{125}=5\sqrt5$, $2,5\sqrt{180}=15\sqrt5$ :: $245=49\cdot5$, $125=25\cdot5$, $180=36\cdot5$. :: $20\cdot7=140$, $2,5\cdot6=15$.
+- $|x^2-2|-|2-x^2|=0$ :: Qarama-qarshi sonlarning modullari teng. :: $|3|=|-3|$ kabi.
+- $140\sqrt5-\sqrt5+5\sqrt5-15\sqrt5=129\sqrt5$ :: $140-1+5-15=129$. :: O'xshash hadlarda faqat koeffitsiyentlar qo'shiladi.
+R B
+C r=20*sqrt(245)-sqrt(5)+sqrt(125)-Rational(5,2)*sqrt(180)
+V $x$ li hadlar ayirmasi har qanday $x$ da 0, chunki $(x^2-2)^2=(2-x^2)^2$.
+E $\sqrt[4]{(2-x^2)^4}=2-x^2$ deb, javobda $x$ ni qoldirish.
+B $(140-1+5-15)\sqrt5=129\sqrt5$
+@1v16
+S Agar $a=5-\frac{20}{13}+\frac8{17}-\frac{66}{19}$ va $b=2+\frac6{13}-\frac9{17}-\frac9{19}$ bo'lsa, $a-b=?$
+O $-4$::$-3$::$-2$::$-1$
+T kasrlarni guruhlash
+G Ikki uzun ifodaning ayirmasi. Maxrajlari bir xil hadlar bor.
+H $a$ va $b$ ni alohida hisoblamang, bir xil maxrajlarni juftlang.
+M Mos hadlarni ayirish.
+- $5-2=3$ :: Butun qismlar. :: Ayirishda $b$ ning har bir hadi ishorasini almashtiradi.
+- $-\frac{20}{13}-\frac6{13}=-\frac{26}{13}=-2$ :: 13 maxrajli hadlar. :: $+\frac6{13}$ ayrilganda minus bo'ladi.
+- $\frac8{17}+\frac9{17}=1$, $-\frac{66}{19}+\frac9{19}=-\frac{57}{19}=-3$ :: 17 va 19 maxrajlilar. :: Minusni ayirish — qo'shish.
+- $3-2+1-3=-1$ :: Yig'amiz. :: Kasrlar to'liq yo'qoldi, chunki misol shunday tanlangan.
+R D
+C r=(5-Rational(20,13)+Rational(8,17)-Rational(66,19))-(2+Rational(6,13)-Rational(9,17)-Rational(9,19))
+V Taqriban: $a\approx0,4585$, $b\approx1,4585$; $0,4585-1,4585=-1$.
+E $b$ ni ayirishda faqat birinchi had ishorasini almashtirish.
+B $(5-2)-\frac{26}{13}+\frac{17}{17}-\frac{57}{19}=-1$
+@1v17
+S Agar $\overline{a,bc}+\overline{b,ca}+\overline{c,ab}=15,54$ bo'lsa, $a+b+c$ ning qiymatini toping.
+O 12::13::14::15
+T xona birliklari, raqamlar yig'indisi
+G $\overline{a,bc}$ — birlar xonasi $a$, o'ndan birlar $b$, yuzdan birlar $c$ bo'lgan o'nli kasr.
+H Har raqam uchala xonada bir martadan uchraydi.
+M Xona birliklari yig'indisi: $a+0,1b+0,01c$.
+- $\overline{a,bc}=a+0,1b+0,01c$ :: Sonni xonalarga yoyamiz. :: Masalan, $3,47=3+0,4+0,07$.
+- $1,11(a+b+c)=15,54$ :: $a$ bir marta birlar, bir marta yuzdan birlar, bir marta o'ndan birlar xonasida: $1+0,01+0,1$. $b,c$ uchun ham shunday. :: Uch sonni ustun qilib yozsangiz, har ustunda $a,b,c$ bor.
+- $a+b+c=15,54:1,11=14$ :: Ikkala sonni 100 ga ko'paytirib bo'lamiz. :: $1554:111=14$, chunki $111\cdot14=1554$.
+R C
+C S={i+j+q for i in range(10) for j in range(10) for q in range(10) if (100*i+10*j+q)+(100*j+10*q+i)+(100*q+10*i+j)==1554}; assert len(S)==1; r=S.pop()
+V $a=4,b=5,c=5$: $4,55+5,54+5,45=15,54$.
+E Verguldan keyingi $bc$ ni ko'paytma deb tushunish. Ustidagi chiziq raqamlardan tuzilgan sonni bildiradi.
+B $1,11(a+b+c)=15,54$; $a+b+c=14$
+@1v18
+S Agar $a=0,(1326)$, $b=0,13(26)$ va $c=0,132(6)$ bo'lsa, quyidagi munosabatlardan qaysi biri o'rinli?
+O $b<a<c$::$a<b<c$::$c<b<a$::$b<c<a$
+T davriy kasr, taqqoslash
+G Uchala son 0,1326 bilan boshlanadi, farq keyingi raqamlarda.
+H Har birini kamida 6 xonagacha yozing.
+M Birinchi farq qiladigan raqam bo'yicha taqqoslash.
+- $a=0,13261326\ldots$ :: Davr 1326. :: Qavs ichidagi to'rt raqam ketma-ket takrorlanadi.
+- $b=0,13262626\ldots$, $c=0,13266666\ldots$ :: Davrlar 26 va 6. :: $c$ da 132 dan keyin faqat 6 lar.
+- beshinchi raqam: $1<2<6$ :: Birinchi to'rt raqam bir xil, beshinchisi hal qiladi. :: Lug'atda so'zlarni birinchi farqli harf bo'yicha tartiblagandek.
+R B
+C p,q,w=Rational(1326,9999),Rational(1326-13,9900),Rational(1326-132,9000)
+pick={'A':q<p<w,'B':p<q<w,'C':w<q<p,'D':q<w<p}
+V $a=\frac{1326}{9999}\approx0,1326133$, $b=\frac{1313}{9900}\approx0,1326263$, $c=\frac{1194}{9000}\approx0,1326667$.
+E Davri uzun kasrni kattaroq deb o'ylash.
+B $0,1326\underline1..<0,1326\underline2..<0,1326\underline6..$
+@1v19
+S Hisoblang: $$\sqrt[3]{9\sqrt[3]{9\sqrt[3]{9\ldots}}}$$
+O 1::3::9::27
+T cheksiz ildiz, tenglama tuzish
+G Cheksiz davom etadigan musbat ifoda.
+H Birinchi ildiz ostidagi "9 dan keyingi" qism ham butun ifodaning o'zi.
+M Qiymatni $x$ deb, o'z-o'ziga o'xshashlikdan tenglama tuzish.
+- $x=\sqrt[3]{9x}$ :: Ifoda cheksiz, bitta qavatni olib tashlasak ham o'zgarmaydi. :: Ko'zguga qaragan ko'zgudagidek: ichidagi tasvir butunning o'zi.
+- $x^3=9x\Rightarrow x^2=9$ :: Kubga ko'tarib, $x>0$ ga bo'ldik. :: $x=0$ bo'lolmaydi, chunki ildiz ostida musbat sonlar.
+- $x=3$ :: Musbat ildiz. :: $-3$ musbat ifodaning qiymati emas.
+R B
+C e=summation(Rational(1,3)**n,(n,1,oo)); r=simplify(9**e)
+V Darajalar bilan: $9^{\frac13+\frac19+\frac1{27}+\ldots}=9^{\frac12}=3$ (cheksiz kamayuvchi progressiya yig'indisi $\frac{1/3}{1-1/3}=\frac12$).
+E Kub ildiz bo'lgani uchun $\sqrt[3]{27}$ kabi taxmin qilib qo'yish; tenglama tuzish kerak.
+B $x^3=9x$; $x=3$
+@1v20
+S Agar $a=1+\sqrt3$ va $b=\frac{\sqrt3a+\sqrt{a^2}}{a\sqrt2}$ bo'lsa, $\frac{a+2b}{\sqrt2+1}$ ning qiymatini toping.
+O $\sqrt2$::$\sqrt3+1$::$\sqrt3$::$\sqrt3-1$
+T ildizli ifoda, umumiy ko'paytuvchi
+G $a>0$. Avval $b$ ni soddalashtirib, keyin qiymatni topamiz.
+H $a>0$ bo'lgani uchun $\sqrt{a^2}=a$, demak $b$ da $a$ qisqaradi.
+M Qisqartirish va qavsdan chiqarish.
+- $b=\frac{a(\sqrt3+1)}{a\sqrt2}=\frac{\sqrt3+1}{\sqrt2}$ :: Suratda $a$ ni qavsdan chiqardik. :: $a$ ning aniq qiymatini qo'yib ko'paytirish shart emas.
+- $2b=\sqrt2(\sqrt3+1)$ :: $\frac2{\sqrt2}=\sqrt2$. :: $2=\sqrt2\cdot\sqrt2$.
+- $a+2b=(1+\sqrt3)(1+\sqrt2)$ :: Umumiy ko'paytuvchi $1+\sqrt3$. :: $1\cdot(1+\sqrt3)+\sqrt2\cdot(1+\sqrt3)$.
+- $\frac{(1+\sqrt3)(1+\sqrt2)}{\sqrt2+1}=\sqrt3+1$ :: Maxraj qisqaradi. :: $\sqrt2+1\ne0$.
+R B
+C A=1+sqrt(3); Bb=(sqrt(3)*A+sqrt(A**2))/(A*sqrt(2)); r=(A+2*Bb)/(sqrt(2)+1)
+V Taqriban: $b\approx1,9319$; $\frac{2,7321+3,8637}{2,4142}=2,7321$, bu $\sqrt3+1$.
+E $\sqrt{a^2}$ o'rniga $a^2$ yozish.
+B $\frac{(1+\sqrt3)(1+\sqrt2)}{1+\sqrt2}=1+\sqrt3$
+@1v21
+S Berilgan ifodani 4 asosga ko'ra logarifmini toping? $$64\sqrt[3]4a^2:b^{-\frac37}$$
+O $3\frac13-2\log_4a+\frac37\log_4b$::$3\frac23-2\log_4a+\frac37\log_4b$::$3\frac13+2\log_4a+\frac37\log_4b$::$3\frac23+2\log_4a-\frac37\log_4b$
+T logarifmlash, daraja xossalari
+G $a,b>0$ uchun ifodaning $\log_4$ ini hadlarga yoyamiz.
+H Manfiy darajaga bo'lish — musbat darajaga ko'paytirish.
+M $\log(xy)=\log x+\log y$, $\log x^k=k\log x$.
+- $a^2:b^{-\frac37}=a^2b^{\frac37}$ :: Bo'lishda ko'rsatkich ishorasi almashadi. :: $1:b^{-n}=b^n$.
+- $\log_4\left(64\sqrt[3]4\right)=\log_44^{3+\frac13}=3\frac13$ :: $64=4^3$, $\sqrt[3]4=4^{\frac13}$. :: Bir xil asos — ko'rsatkichlar qo'shiladi.
+- $3\frac13+2\log_4a+\frac37\log_4b$ :: Ko'paytma logarifmi — logarifmlar yig'indisi, daraja oldinga chiqadi. :: $\log_4a^2=\log_4a+\log_4a$.
+R C
+C A,B_=symbols('A B',positive=True); L=lambda u:log(u)/log(4); r=expand_log(L(64*root(4,3)*A**2/B_**Rational(-3,7)),force=True); T=Rational(10,3); la,lb=L(A),L(B_); q=Rational(3,7)
+o=[T-2*la+q*lb,T+Rational(1,3)-2*la+q*lb,T+2*la+q*lb,T+Rational(1,3)+2*la-q*lb]
+V $a=4$, $b=4^7$ da: ifoda $4^{3+\frac13+2+3}$, logarifmi $8\frac13$; formula: $3\frac13+2+3=8\frac13$.
+E Bo'lish belgisini ko'rib $-\frac37\log_4b$ yozish: ikki minus plus beradi.
+B $4^{3\frac13}a^2b^{\frac37}\to3\frac13+2\log_4a+\frac37\log_4b$
+@1v22
+S Hisoblang. $$\frac1{\sqrt2-1}-2^{0,2}\cdot\frac{1-\sqrt2}{2^{-0,3}}$$
+O 1::2::3::0
+T kasr daraja, qo'shma ifoda
+G Ikki had: ildizli kasr va 2 ning kasr darajalari.
+H $2^{0,2}:2^{-0,3}$ ni bitta daraja qiling.
+M Daraja xossasi va qo'shmaga ko'paytirish.
+- $\frac1{\sqrt2-1}=\sqrt2+1$ :: Qo'shmaga ko'paytirsak maxraj $2-1=1$. :: $(\sqrt2-1)(\sqrt2+1)=1$.
+- $\frac{2^{0,2}}{2^{-0,3}}=2^{0,5}=\sqrt2$ :: $0,2-(-0,3)=0,5$. :: Manfiy ko'rsatkichni ayirish — qo'shish.
+- $\sqrt2(1-\sqrt2)=\sqrt2-2$ :: Qavsni ochamiz. :: $\sqrt2\cdot\sqrt2=2$.
+- $\sqrt2+1-(\sqrt2-2)=3$ :: Ildizlar qisqaradi. :: Ayirishda $-2$ plus 2 ga aylanadi.
+R C
+V Taqriban: $2,4142-1,4142\cdot(-0,4142)=3$.
+E $-(\sqrt2-2)$ ni $-\sqrt2-2$ deb ochish: $-1$ chiqadi.
+B $\sqrt2+1-\sqrt2(1-\sqrt2)=1+2=3$
+@1v23
+S Agar quyidagi berilgan bo'lsa, $\frac a{25}=\frac b{16}=\frac{82}{a+b}$, $a+b$ ni toping.
+O $41\sqrt2$::$14\sqrt2$::$10\sqrt2$::$12\sqrt2$
+T teng nisbatlar, proporsiya
+G Uch nisbat teng. $a+b$ bir vaqtda ham so'ralgan, ham maxrajda.
+H Teng nisbatlarda suratlar yig'indisining maxrajlar yig'indisiga nisbati ham o'sha son.
+M $\frac a{25}=\frac b{16}=\frac{a+b}{41}$.
+- $\frac a{25}=\frac b{16}=\frac{a+b}{25+16}=\frac{a+b}{41}$ :: Teng nisbatlar xossasi. :: $a=25k,b=16k$ bo'lsa $a+b=41k$.
+- $\frac{a+b}{41}=\frac{82}{a+b}\Rightarrow(a+b)^2=41\cdot82$ :: Proporsiyaning asosiy xossasi. :: Diagonal ko'paytmalar teng.
+- $(a+b)^2=41^2\cdot2\Rightarrow a+b=41\sqrt2$ :: $82=2\cdot41$. Manfiy ildiz $-41\sqrt2$ ham tenglamani qanoatlantiradi, lekin variantlarda musbat qiymat berilgan. :: $\sqrt{41^2\cdot2}=41\sqrt2$.
+R A
+C s=symbols('s',positive=True); r=solve(Eq(s/41,82/s),s)[0]
+V $k=\sqrt2$: $\frac{82}{41\sqrt2}=\frac2{\sqrt2}=\sqrt2$ — nisbatga teng.
+E $a+b=41$ yoki $82$ deb, $k$ ni 1 ga teng hisoblash.
+B $\frac s{41}=\frac{82}s$; $s^2=2\cdot41^2$; $s=41\sqrt2$
+@1v24
+S Hisoblang: $$\frac{3\frac13\sqrt{\frac9{80}}-\frac54\sqrt{\frac45}+5\sqrt{\frac15}+\sqrt{20}-10\sqrt{0,2}}{3\frac12\sqrt{32}-\sqrt{4\frac12}+2\sqrt{\frac18}+6\sqrt{\frac29}-140\sqrt{0,02}}\cdot\sqrt{\frac25}$$
+O 1::2::3::4
+T ildizdan chiqarish, o'xshash hadlar
+G Surat $\sqrt5$ ga, maxraj $\sqrt2$ ga karrali hadlardan iborat.
+H Suratdagi har hadni $k\sqrt5$, maxrajdagini $k\sqrt2$ ko'rinishida yozing.
+M Umumiy ildizni ajratib, koeffitsiyentlarni qo'shish.
+- $\frac{10}3\cdot\frac3{4\sqrt5}=\frac{\sqrt5}2$, $\frac54\cdot\frac2{\sqrt5}=\frac{\sqrt5}2$ :: Birinchi ikki had teng va qisqaradi. :: $\sqrt{80}=4\sqrt5$; $\frac{5}{2\sqrt5}=\frac{\sqrt5}2$.
+- $\sqrt5+2\sqrt5-2\sqrt5=\sqrt5$ :: $5\sqrt{\frac15}=\sqrt5$, $10\sqrt{0,2}=2\sqrt5$. Surat $\sqrt5$ ga teng. :: $\sqrt{0,2}=\frac1{\sqrt5}=\frac{\sqrt5}5$.
+- $14\sqrt2-\frac{3\sqrt2}2+\frac{\sqrt2}2+2\sqrt2-14\sqrt2=\sqrt2$ :: Maxraj $\sqrt2$. :: $\sqrt{4,5}=\frac3{\sqrt2}$, $\sqrt{0,02}=\frac{\sqrt2}{10}$, $\sqrt{\frac29}=\frac{\sqrt2}3$.
+- $\frac{\sqrt5}{\sqrt2}\cdot\frac{\sqrt2}{\sqrt5}=1$ :: Teskari sonlar. :: $\sqrt{\frac52}\cdot\sqrt{\frac25}=\sqrt1$.
+R A
+V Koeffitsiyentlar: $0,5-0,5+1+2-2=1$ va $14-1,5+0,5+2-14=1$.
+E $\sqrt{4\frac12}$ ni $4\sqrt{\frac12}$ deb o'qish: aralash son $\frac92$ ga teng.
+B $\frac{\sqrt5}{\sqrt2}\cdot\sqrt{\frac25}=1$
+@1v25
+S Hisoblang: $$\left(\sqrt{2+\sqrt3}+\left(2-2\cos\frac{11\pi}6\right)^{\frac12}\right)\cdot\left(\sqrt{2+2\cos\left(\frac\pi6\right)}-\sqrt{2-\sqrt3}\right)^{-1}$$
+O $2\sqrt3$::$\sqrt3$::$\sqrt6$::$3\sqrt3$
+T qo'shma ildizlar, trigonometriya
+G Kosinuslarni son bilan almashtirsak, faqat $\sqrt{2+\sqrt3}$ va $\sqrt{2-\sqrt3}$ qoladi.
+H $\cos\frac{11\pi}6=\cos\frac\pi6=\frac{\sqrt3}2$.
+M $p=\sqrt{2+\sqrt3}$, $q=\sqrt{2-\sqrt3}$; $\frac{p+q}{p-q}$ ni topish.
+- $2-2\cos\frac{11\pi}6=2-\sqrt3$, $2+2\cos\frac\pi6=2+\sqrt3$ :: Ifoda $\frac{p+q}{p-q}$ ga aylandi. :: $330^\circ$ to'rtinchi chorakda, kosinus musbat.
+- $p^2+q^2=4$, $pq=\sqrt{4-3}=1$ :: Yordamchi qiymatlar. :: Ildizlar kvadratga ko'tarilganda $\sqrt3$ yo'qoladi.
+- $(p+q)^2=4+2=6$, $(p-q)^2=4-2=2$ :: $p>q$, ikkalasi musbat: $p+q=\sqrt6$, $p-q=\sqrt2$. :: $(p\pm q)^2=p^2+q^2\pm2pq$.
+- $\frac{\sqrt6}{\sqrt2}=\sqrt3$ :: $-1$ daraja — bo'lish. :: $\sqrt{\frac62}=\sqrt3$.
+R B
+V Taqriban: $p\approx1,9319$, $q\approx0,5176$; $\frac{2,4495}{1,4142}=1,7321$.
+E $\sqrt{2+\sqrt3}+\sqrt{2-\sqrt3}=\sqrt4$ deb qo'shib yuborish.
+B $\frac{p+q}{p-q}=\frac{\sqrt6}{\sqrt2}=\sqrt3$
+@1v26
+S $x^3+3x-14$ ni hisoblang, bunda $$x=\sqrt[3]{7+5\sqrt2}-\frac1{\sqrt[3]{7+5\sqrt2}}.$$
+O 1::0::10::$-5$
+T ayirma kubi, belgilash kiritish
+G $x=u-\frac1u$, bunda $u=\sqrt[3]{7+5\sqrt2}$.
+H $\left(u-\frac1u\right)^3$ ni yoying — ichida yana $x$ paydo bo'ladi.
+M $(u-v)^3=u^3-v^3-3uv(u-v)$.
+- $x^3=u^3-\frac1{u^3}-3\left(u-\frac1u\right)=u^3-\frac1{u^3}-3x$ :: $u\cdot\frac1u=1$. :: Shuning uchun $x^3+3x=u^3-\frac1{u^3}$ — aynan bizga kerakli qism.
+- $\frac1{7+5\sqrt2}=\frac{7-5\sqrt2}{49-50}=5\sqrt2-7$ :: Qo'shmaga ko'paytirdik. :: Maxraj $-1$ chiqdi, u ishoralarni almashtiradi.
+- $x^3+3x=7+5\sqrt2-5\sqrt2+7=14$ :: Ildizlar qisqardi. :: $-(5\sqrt2-7)=-5\sqrt2+7$.
+- $14-14=0$ :: Bu savolda so'ralgan kattalikning o'zi. :: Ifodadagi $x^3+3x$ qismi 14 ga teng, undan 14 ayrildi.
+R B
+C u=root(7+5*sqrt(2),3); X=u-1/u; r=simplify(expand((7+5*sqrt(2))-radsimp(1/(7+5*sqrt(2)))-14)); assert abs(N(X**3+3*X-14,40))<1e-30
+V $\sqrt[3]{7+5\sqrt2}=1+\sqrt2$, demak $x=1+\sqrt2-(\sqrt2-1)=2$ va $8+6-14=0$.
+E $x^3$ ni $u^3-\frac1{u^3}$ deb olib, $-3x$ hadni tushirib qoldirish.
+B $x=2$; $2^3+3\cdot2-14=0$
+@1v27
+S Hisoblang. $$4^4\cdot3^6:12^4+\sqrt2\sin\frac{13\pi}8\cos\frac{13\pi}8-36^{\log_6\sqrt8}$$
+O $\frac32$::$\frac13$::$\frac12$::$\frac14$
+T daraja, ikkilangan burchak, logarifm
+G Uch had: daraja, trigonometrik ko'paytma, logarifmli daraja.
+H $12^4=4^4\cdot3^4$; $\sin\alpha\cos\alpha=\frac12\sin2\alpha$.
+M Har hadni o'z qoidasi bilan soddalashtirish.
+- $\frac{4^4\cdot3^6}{4^4\cdot3^4}=3^2=9$ :: 12 ni 4·3 ga ajratdik. :: Ko'paytma darajasi — darajalar ko'paytmasi.
+- $\frac{\sqrt2}2\sin\frac{13\pi}4=\frac{\sqrt2}2\cdot\left(-\frac{\sqrt2}2\right)=-\frac12$ :: $\frac{13\pi}4-2\pi=\frac{5\pi}4$. :: $225^\circ$ da sinus $-\frac{\sqrt2}2$.
+- $36^{\log_6\sqrt8}=\left(6^{\log_6\sqrt8}\right)^2=8$ :: $36=6^2$. :: Ichkarida $\sqrt8$ chiqadi, kvadrati 8.
+- $9-\frac12-8=\frac12$ :: Yig'amiz. :: $9-8=1$, yana yarimtani ayiramiz.
+R C
+V $9-0,5-8=0,5$. Sonli hisob: $\sqrt2\cdot(-0,92388)\cdot0,38268\approx-0,5$.
+E $\sin\frac{13\pi}4$ ishorasini musbat olib, $\frac32$ (A variant) ni tanlash.
+B $9-\frac12-8=\frac12$
+@1v28
+S Ifodaning qiymatini toping. $$5^{0,5}\cdot25^{0,25}+\frac{12}{\sin\left(-\frac{43\pi}4\right)\cos\left(\frac{3\pi}4\right)}+\log_{0,25}9\cdot\log_94$$
+O 7::14::21::28
+T daraja, keltirish formulasi, logarifmlar ko'paytmasi
+G Uch had. Oxirgi had — ikki logarifm ko'paytmasi (ko'paytirish belgisi keyingi qatorda).
+H $\log_ab\cdot\log_bc=\log_ac$.
+M Daraja xossasi, davriylik, logarifm zanjiri.
+- $5^{0,5}\cdot5^{0,5}=5$ :: $25^{0,25}=5^{2\cdot0,25}$. :: Yarim daraja ikki marta — butun daraja.
+- $\sin\left(-\frac{43\pi}4\right)=-\sin\frac{3\pi}4=-\frac{\sqrt2}2$ :: $\frac{43\pi}4=10\pi+\frac{3\pi}4$, sinus toq. :: $10\pi$ — besh to'liq aylana.
+- $\frac{12}{\left(-\frac{\sqrt2}2\right)\left(-\frac{\sqrt2}2\right)}=\frac{12}{\frac12}=24$ :: $\cos135^\circ=-\frac{\sqrt2}2$. :: Yarimga bo'lish — ikkiga ko'paytirish.
+- $\log_{0,25}9\cdot\log_94=\log_{0,25}4=-1$, $5+24-1=28$ :: O'rtadagi 9 "qisqaradi". :: $\left(\frac14\right)^{-1}=4$.
+R D
+V $5+24-1=28$; logarifmlar: $\frac{\ln9}{\ln0,25}\cdot\frac{\ln4}{\ln9}=-1$.
+E Manfiy burchakda minusni yo'qotib, 24 o'rniga $-24$ olish.
+B $5+\frac{12}{1/2}-1=28$
+@1v29
+S Hisoblang: $$\log_4\frac18+81^{\frac14-\frac12\log_94}+\frac{\left(5\frac14-0,5\right)\cdot\left(\left(5\frac4{45}-4\frac16\right):5\frac8{15}\right)}{\left(\left(4\frac23+0,75\right)\cdot3\frac9{13}\right):44\frac4{19}}$$
+O 0::1::$-1$::2
+T logarifm, daraja, aralash son
+G Ikki logarifmli had va bitta katta sonli kasr.
+H 81 ni 9 orqali yozing: $81=9^2$.
+M Qismlarga bo'lib hisoblash.
+- $\log_4\frac18=\log_{2^2}2^{-3}=-\frac32$ :: Ko'rsatkichlar nisbati. :: $4^{-1,5}=\frac1{(\sqrt4)^3}=\frac18$.
+- $81^{\frac14}:81^{\frac12\log_94}=3:9^{\log_94}=\frac34$ :: $81^{\frac12}=9$. :: Ko'rsatkichdagi ayirma — bo'linma.
+- $\frac{229}{45}-\frac{25}6=\frac{83}{90}$, $\frac{83}{90}:\frac{83}{15}=\frac16$, $4,75\cdot\frac16=\frac{19}{24}$ :: Suratni topdik. :: $\frac{458-375}{90}$; 83 lar qisqaradi.
+- $\frac{65}{12}\cdot\frac{48}{13}=20$, $20:\frac{840}{19}=\frac{19}{42}$ :: Maxrajni topdik. :: $\frac{14}3+\frac34=\frac{65}{12}$; $65:13=5$, $48:12=4$.
+- $\frac{19}{24}\cdot\frac{42}{19}=\frac74$, $-\frac32+\frac34+\frac74=1$ :: Yig'indi 1. :: Choraklarda: $-6+3+7=4$.
+R B
+V O'nlida: $-1,5+0,75+1,75=1$.
+E $81^{\frac12\log_94}$ ni $\frac12\cdot4=2$ deb olish; to'g'risi 4, chunki $81^{\frac12}=9$ asosga mos keladi.
+B $-\frac32+\frac34+\frac74=1$
+@1v30
+S Hisoblang: $$72\cdot\left(49^{\frac12\log_79-\log_76}+5^{-\log_{\sqrt5}4}\right)$$
+O 22,5::21,5::20,5::19,5
+T asosiy logarifmik ayniyat, daraja
+G Ikki logarifmli darajani son qilib, 72 ga ko'paytiramiz.
+H $49=7^2$ va $\log_{\sqrt5}4=2\log_54$.
+M $a^{\log_ab}=b$, ko'rsatkichdagi ayirma — bo'linma.
+- $49^{\frac12\log_79}=7^{\log_79}=9$ :: $\left(7^2\right)^{\frac12}=7$. :: 2 va $\frac12$ ko'paytmasi 1.
+- $49^{-\log_76}=\left(7^{\log_76}\right)^{-2}=\frac1{36}$, $\frac9{36}=\frac14$ :: Birinchi daraja $\frac14$. :: Minus 2-daraja — kvadratning teskarisi.
+- $5^{-\log_{\sqrt5}4}=5^{-2\log_54}=4^{-2}=\frac1{16}$ :: $\sqrt5=5^{\frac12}$, yarim ko'rsatkich maxrajdan 2 bo'lib chiqadi. :: $\log_{\sqrt5}5=2$, chunki $(\sqrt5)^2=5$.
+- $72\cdot\left(\frac14+\frac1{16}\right)=18+4,5=22,5$ :: 72 ni har hadga ko'paytirdik. :: $72:4=18$, $72:16=4,5$.
+R A
+V $\frac14+\frac1{16}=\frac5{16}$; $72\cdot\frac5{16}=22,5$.
+E $\log_{\sqrt5}4=\frac12\log_54$ deb olish: u holda $5^{-\ldots}=\frac12$ chiqib, javob o'zgaradi.
+B $72\left(\frac9{36}+\frac1{16}\right)=22,5$
