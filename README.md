@@ -2,8 +2,11 @@
 
 “Matematika Maxsus dastur 3.0”, 1-qism bo‘yicha 555 ta misolning asl sharti va bosqichma-bosqich yechimi. Internet, ro‘yxatdan o‘tish va kalit kerak emas.
 
+## Havoladan ochish
+https://eshboltayevv.github.io/1-qism-Atestatsiya/ — telefon, planshet yoki kompyuter brauzerida ochiladi, hech narsa o‘rnatilmaydi. Internetsiz ishlatish uchun quyidagi usuldan foydalaning.
+
 ## Ishga tushirish (Windows)
-1. ZIP arxivni papkaga to‘liq oching (arxiv ichidan ishlatmang).
+1. ZIP arxivni (GitHub’da Code → Download ZIP) papkaga to‘liq oching (arxiv ichidan ishlatmang).
 2. `SOZLASH.bat` ni bir marta bosing: fayllarni tekshiradi va ish stoliga yorliq qo‘yadi.
 3. Keyin yorliqni yoki `ISHGA_TUSHIRISH.bat` ni bosing. Ilova Edge yoki Chrome’da ochiladi.
 
@@ -15,9 +18,6 @@ Boshqa tizimda `app/index.html` faylini brauzerda oching. Papkani ko‘chirsangi
 - “Kitobdan tanlash”da betni ochib, savol ustiga bosing.
 
 Doska rejimida: → keyingi qadam, ← orqaga, Esc chiqish. Saqlanganlar shu kompyuterdagi shu brauzerda qoladi.
-
-## GitHub nusxasi
-Bu repoda kitob PDF’i (`manba/`), sahifa rasmlari (`app/bet/`) va savol kesmalari (`app/img/`) yo‘q. Shart matni, yechim, qidiruv va doska rejimi ishlaydi. Rasmlarni tiklash uchun to‘liq ZIPdagi shu uch papkani shu joylarga ko‘chiring.
 
 ## Papkalar
 | Joy | Nima |
